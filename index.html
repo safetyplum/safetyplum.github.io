@@ -40,7 +40,10 @@ a{color:inherit}
 .menu button{flex:none;font:inherit;font-size:14px;font-weight:700;background:none;border:0;border-bottom:3px solid transparent;padding:9px 11px 6px;min-height:40px;cursor:pointer;color:var(--ink)}
 .menu button[aria-pressed=true]{border-bottom-color:var(--org)}
 /* 분류 카드 */
-.top{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:10px;align-items:start;margin:12px 0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:10px;align-items:stretch;margin:12px 0}
+.top .box{display:flex;flex-direction:column;justify-content:space-between}
+.top .box h3{font-size:14px}.top .box p{font-size:12px}
+.top .stat b{font-size:16px}
 @media(max-width:900px){.top{grid-template-columns:1fr}}
 .cards{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -132,9 +135,7 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
     <aside class="box">
       <h3>🌱 자료실 소개</h3>
       <p>산업현장의 안전을 위한 법령 요약, 교육자료, 점검표, 웹도구를 쉽고 정확하게 공유합니다. 회사명 없는 일반 자료만 올립니다.</p>
-      <p class="promise">안전한 일터, 우리의 약속입니다!</p>
       <div class="stat"><div>등록 자료<b id="cnt">–</b></div><div>웹도구<b id="tcnt">–</b></div><div id="visits" hidden>누적 방문<b id="vcnt"></b></div></div>
-      <a class="btnY" href="https://blog.naver.com/safeplum" target="_blank" rel="noopener">블로그 이웃추가 +</a>
     </aside>
   </div>
 
