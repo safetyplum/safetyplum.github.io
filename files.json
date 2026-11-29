@@ -1,5 +1,230 @@
 [
   {
+    "title": "안전보건표지 근로자교육",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-28",
+    "desc": "금지·경고·지시·안내 표지의 의미와 현장 적용 근로자 교육 (34쪽, 공단 자료 출처·공공누리 표시)",
+    "file": "files/261128_common_safety_signs_worker_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조업 안전기준 보강교육 — 방폭·밀폐공간·분진",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "방폭 설비, 밀폐공간 작업, 분진 폭발 예방 보강교육 (12쪽)",
+    "file": "files/261122_manufacturing_explosion_confined_dust_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "기계설비 방호장치 점검교육",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "기계설비 방호장치 종류와 작업 전 점검 요령 (18쪽)",
+    "file": "files/261122_machine_guard_inspection_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "근로자대표 안전보건 훈시 교육자료 (60분)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "근로자대표가 진행하는 60분 안전보건 훈시용 자료 — 작업중지·정비 시 잠금 등",
+    "file": "files/261122_worker_rep_safety_talk_60min.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "위험성평가 지침 개정 전후 비교",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-21",
+    "desc": "사업장 위험성평가에 관한 지침 개정 전후 주요 변경사항 비교 (14쪽). 현행 고시 대조 필요",
+    "file": "files/261121_common_risk_guideline_before_after.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "안전관리자 필수 안전보건자료집",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-21",
+    "desc": "안전관리자가 자주 쓰는 법령·서식·교육자료 바로가기 모음 (26쪽)",
+    "file": "files/261121_common_safety_manager_essential_materials.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설현장 추락 중심 안전보건교육 (사고사례 추가판)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-15",
+    "desc": "건설현장 추락재해 사고사례와 예방대책 근로자 교육 (13쪽)",
+    "file": "files/261115_construction_fall_focused_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "근로자 안전보건교육 — 다시는 반복하지 않기",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-15",
+    "desc": "반복 재해 예방, 위험 발견·개선 제안 실천형 근로자 교육 (18쪽)",
+    "file": "files/261115_worker_edu_never_again.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "근로자 안전보건교육 (업그레이드판)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-14",
+    "desc": "근로자 정기교육용 핵심 안전수칙과 실천 과제 (18쪽)",
+    "file": "files/261114_worker_edu_upgrade.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "도급업체 안전관리 (건설)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-16",
+    "desc": "건설업 도급·하도급 안전관리, 연계법령, 점검표 (18쪽)",
+    "file": "files/261116_contractor_safety_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "관리감독자 교육 — 안전은 내 업무 (건설)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-04",
+    "desc": "건설업 관리감독자의 직무와 작업 전 확인사항 (46쪽)",
+    "file": "files/261104_supervisor_edu_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "관리감독자 교육 — 안전은 내 업무 (제조)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-04",
+    "desc": "제조업 관리감독자의 직무와 작업 전 확인사항 (48쪽)",
+    "file": "files/261104_supervisor_edu_manufacturing.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설업 발주자 — 안전보건대장·유해위험방지계획서·안전관리계획서",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-05",
+    "desc": "발주자 단계별 안전보건대장과 계획서 대상·작성 흐름 (36쪽). 금액 기준은 현행 법령 대조 필요",
+    "file": "files/261105_construction_owner_ledger_plans.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조업 유해위험방지계획서 작성 흐름도와 심사 내용",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-05",
+    "desc": "제조업 계획서 작성 흐름과 공단 심사 항목 (21쪽)",
+    "file": "files/261105_manufacturing_hpp_flow_review.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조업 유해위험방지계획서 컨설팅 작성 실무매뉴얼",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "제조업 계획서 컨설팅 관점의 작성 실무 (44쪽)",
+    "file": "files/261124_manufacturing_hpp_consulting_manual.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조업 유해위험방지계획서 절차별 실무가이드",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "대상 판단부터 제출·확인까지 절차별 실무 (32쪽)",
+    "file": "files/261124_manufacturing_hpp_step_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설업 유해위험방지계획서 절차별 실무가이드",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "대상 판단부터 제출·확인까지 절차별 실무 (35쪽)",
+    "file": "files/261124_construction_hpp_step_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조업 유해위험방지계획서 — 심사자 관점 실무",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "심사자가 보는 보완 요구 포인트와 작성 요령 (32쪽)",
+    "file": "files/261124_manufacturing_hpp_reviewer_view.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설업 유해위험방지계획서 — 심사자 관점 실무",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "심사자가 보는 보완 요구 포인트와 작성 요령 (31쪽)",
+    "file": "files/261124_construction_hpp_reviewer_view.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "안전보건규칙 기계·기구 기본수칙 만화교육 (샘플)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "공단 만화 삽화로 보는 기계·기구 기본수칙 (8쪽 샘플)",
+    "file": "files/261122_common_machine_rules_cartoon.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "안전보건규칙 추락·붕괴 만화교육 (건설 샘플)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-22",
+    "desc": "공단 만화 삽화로 보는 추락·붕괴 예방 수칙 (12쪽 샘플)",
+    "file": "files/261122_construction_fall_collapse_cartoon.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "안전보건규칙 기계 방호 만화교육 (제조 샘플)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "공단 만화 삽화로 보는 기계 방호 수칙 (9쪽 샘플)",
+    "file": "files/261122_manufacturing_machine_guard_cartoon.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "업종별 중대재해 손실액 (샘플)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "업종별 중대재해 발생 시 손실 규모 요약 (6쪽 샘플)",
+    "file": "files/261122_common_industry_loss_sample.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설 안전보건관리체계·위험성평가 (샘플)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-22",
+    "desc": "건설현장 안전보건관리체계와 위험성평가 요약 (6쪽 샘플)",
+    "file": "files/261122_construction_system_risk_sample.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조 중대재해 기업 손실금액 (샘플)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "제조업 중대재해 발생 시 기업 손실금액 요약 (6쪽 샘플)",
+    "file": "files/261122_manufacturing_loss_amount_sample.pdf",
+    "type": "PDF"
+  },
+  {
     "title": "2026년 1월 정기안전보건교육 — 산업안전보건법",
     "category": "교육자료",
     "industry": "공통",
