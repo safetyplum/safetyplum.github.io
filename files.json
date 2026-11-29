@@ -72,15 +72,6 @@
     "type": "PDF"
   },
   {
-    "title": "근로자 안전보건교육 (업그레이드판)",
-    "category": "교육자료",
-    "industry": "공통",
-    "date": "2026-11-14",
-    "desc": "근로자 정기교육용 핵심 안전수칙과 실천 과제 (18쪽)",
-    "file": "files/261114_worker_edu_upgrade.pdf",
-    "type": "PDF"
-  },
-  {
     "title": "도급업체 안전관리 (건설)",
     "category": "교육자료",
     "industry": "건설",
@@ -645,15 +636,6 @@
     "date": "2026-11-13",
     "desc": "중대재해 발생 시 노동부·경찰·공단 등 기관별 대응과 준비서류 (PPT를 PDF로 변환)",
     "file": "files/2611_serious_accident_agency_docs.pdf",
-    "type": "PDF"
-  },
-  {
-    "title": "협력업체 사망사고 – 원청 책임 사례분석",
-    "category": "법령 · 중처법",
-    "industry": "공통",
-    "date": "2026-11-17",
-    "desc": "협력업체 사망사고가 원청에 미치는 영향과 사례 (PPT를 PDF로 변환)",
-    "file": "files/2611_contractor_fatality_cases.pdf",
     "type": "PDF"
   },
   {
