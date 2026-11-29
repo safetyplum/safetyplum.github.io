@@ -1,5 +1,248 @@
 [
   {
+    "title": "2026년 1월 정기안전보건교육 — 산업안전보건법",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(1월): 산업안전보건법 주요 내용, 근로자 권리·의무, 작업중지권",
+    "file": "files/2610_regular_edu_01_law.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 2월 정기안전보건교육 — 위험성평가",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(2월): 위험성평가 절차와 근로자 참여",
+    "file": "files/2610_regular_edu_02_risk.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 3월 정기안전보건교육 — 화재·폭발 대피",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(3월): 화재·폭발 사고 시 대피 요령",
+    "file": "files/2610_regular_edu_03_fire.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 4월 정기안전보건교육 — 봄철 춘곤증 예방",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(4월): 봄철 춘곤증과 졸음 재해 예방",
+    "file": "files/2610_regular_edu_04_spring.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 5월 정기안전보건교육 — 유해·위험 작업환경",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(5월): 유해·위험 작업환경 관리",
+    "file": "files/2610_regular_edu_05_environment.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 6월 정기안전보건교육 — 직장 내 괴롭힘 예방",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(6월): 직장 내 괴롭힘 예방 및 관리",
+    "file": "files/2610_regular_edu_06_harassment.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 7월 정기안전보건교육 — 폭염·여름철 건강관리",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(7월): 폭염 온열질환 예방과 여름철 건강관리",
+    "file": "files/2610_regular_edu_07_heat.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 8월 정기안전보건교육 — 전기감전재해 예방",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(8월): 전기 감전재해 예방",
+    "file": "files/2610_regular_edu_08_electric.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 9월 정기안전보건교육 — 보호구 종류·착용요령",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(9월): 보호구의 종류와 올바른 착용요령",
+    "file": "files/2610_regular_edu_09_ppe.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 10월 정기안전보건교육 — 직무스트레스 예방",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(10월): 직무스트레스 예방",
+    "file": "files/2610_regular_edu_10_stress.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "11월 정기안전보건교육 — 건설업",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-30",
+    "desc": "건설업 11월 정기안전보건교육 교안 (50쪽)",
+    "file": "files/2610_regular_edu_11_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "2026년 11월 안전보건교육 — 화재예방",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-22",
+    "desc": "겨울철 대비 화재예방 교육 교안 (30쪽)",
+    "file": "files/2610_edu_11_fire_prevention.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 01 — 철골공사",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "철골공사 추락·낙하 위험과 안전대책 근로자 교육",
+    "file": "files/2610_construction_edu_01_steel.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 02 — 사다리작업",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "사다리작업 추락 위험과 안전수칙 근로자 교육",
+    "file": "files/2610_construction_edu_02_ladder.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 03 — 고소작업대",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "고소작업대 끼임·전도·추락 위험과 안전수칙 근로자 교육",
+    "file": "files/2610_construction_edu_03_aerial_lift.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 04 — 지붕작업",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "지붕작업 채광창·선라이트 추락 위험과 안전대책 근로자 교육",
+    "file": "files/2610_construction_edu_04_roof.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 05 — 비계작업",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "비계 조립·해체·사용 시 추락 위험과 안전대책 근로자 교육",
+    "file": "files/2610_construction_edu_05_scaffold.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 06 — 개구부·단부",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "개구부·단부 추락 위험과 덮개·안전난간 설치 근로자 교육",
+    "file": "files/2610_construction_edu_06_opening.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 07 — 건설장비",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "건설장비 충돌·전도·끼임 위험과 안전수칙 근로자 교육",
+    "file": "files/2610_construction_edu_07_equipment.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 08 — 화재·폭발",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "용접·용단 등 화기작업 화재·폭발 예방 근로자 교육",
+    "file": "files/2610_construction_edu_08_fire.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설안전교육 10 — 12대 기인물 위험성평가",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "건설현장 12대 기인물별 위험성평가 근로자 교육",
+    "file": "files/2610_construction_edu_10_risk.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설현장 근로자 안전보건교육 (102쪽)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-28",
+    "desc": "건설현장 근로자 대상 종합 안전보건교육 교안",
+    "file": "files/2610_construction_worker_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조현장 근로자 안전보건교육 (106쪽)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-10-28",
+    "desc": "제조현장 근로자 대상 종합 안전보건교육 교안",
+    "file": "files/2610_manufacturing_worker_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설·제조 안전보건관리의 주요내용",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-22",
+    "desc": "건설업·제조업 안전보건관리 주요 내용 요약 (15쪽)",
+    "file": "files/2610_safety_management_basics.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "산업재해 예방 안전실무 종합교육",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-22",
+    "desc": "5대 재해(추락·끼임·낙하·화재 등) 예방 안전실무 핵심정리 (13쪽)",
+    "file": "files/2610_accident_prevention_course.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "건설업 관리자 안전보건 이행서류 가이드",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-22",
+    "desc": "건설업 관리자가 갖춰야 할 안전보건 이행서류 안내 (39쪽). 요율·통계는 현행 기준 확인 필요",
+    "file": "files/2610_construction_manager_docs_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "제조업 관리자 안전보건 이행서류 가이드",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-10-22",
+    "desc": "제조업 관리자가 갖춰야 할 안전보건 이행서류 안내 (36쪽). 과태료 금액은 현행 기준 확인 필요",
+    "file": "files/2610_manufacturing_manager_docs_guide.pdf",
+    "type": "PDF"
+  },
+  {
     "title": "2027 안전보건 연간 사업계획서 — 제조업 (엑셀 서식)",
     "category": "점검표 · 서식",
     "industry": "제조",
