@@ -65,9 +65,9 @@ a{color:inherit}
 @media(max-width:900px){.news{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .post{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none}
-.post .thumb{position:relative;height:46px;background:var(--sky);display:grid;place-items:center}
-.post .thumb span{font-size:18px;font-weight:900;color:#0b3d6b;opacity:.22;letter-spacing:2px}
-.badge{position:absolute;left:6px;bottom:5px;font-size:10px;font-weight:700;background:var(--yel);border-radius:4px;padding:1px 5px}
+.post .thumb{display:flex;align-items:center;gap:4px;padding:3px 6px;background:var(--sky)}
+.post .thumb span{font-size:10px;font-weight:700;color:#0b3d6b}
+.badge{font-style:normal;font-size:10px;font-weight:700;background:var(--yel);border-radius:4px;padding:1px 5px}
 .badge.r{background:#ffd9bf}
 .post .tx{padding:6px 8px;flex:1;display:flex;flex-direction:column}
 .post b{font-size:12px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
