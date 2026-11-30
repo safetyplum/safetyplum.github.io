@@ -18,6 +18,33 @@
   "type": "웹도구"
  },
  {
+  "title": "JSA 위험성평가 웹도구 사용법",
+  "category": "위험성평가 · JSA",
+  "industry": "공통",
+  "date": "2026-11-30",
+  "desc": "제조·건설 JSA 웹도구 사용 순서 8단계, 5×4 위험성 기준, 화면 따라하기, 자주 묻는 질문 (3쪽)",
+  "file": "files/261130_common_jsa_tool_guide.pdf",
+  "type": "PDF"
+ },
+ {
+  "title": "제조업 JSA 작성사례 — 사출성형기 금형 교체·지게차 상차",
+  "category": "위험성평가 · JSA",
+  "industry": "제조",
+  "date": "2026-11-30",
+  "desc": "가상 사업장 작성 예시: LOTO 포함 비정형 작업 6단계, 지게차 상차 4단계, TBM·누락 점검·서명란 (2쪽)",
+  "file": "files/261130_manufacturing_jsa_example.pdf",
+  "type": "PDF"
+ },
+ {
+  "title": "건설업 JSA 작성사례 — 지붕 판넬 교체·외부 강관비계",
+  "category": "위험성평가 · JSA",
+  "industry": "건설",
+  "date": "2026-11-30",
+  "desc": "가상 현장 작성 예시: 지붕 판넬 교체 6단계(선라이트 추락 예방), 외부비계 3단계, TBM·누락 점검·서명란 (2쪽)",
+  "file": "files/261130_construction_jsa_example.pdf",
+  "type": "PDF"
+ },
+ {
   "title": "안전보건표지 근로자교육",
   "category": "교육자료",
   "industry": "공통",
