@@ -109,6 +109,7 @@ select,.tools input{font:inherit;color:var(--ink);background:var(--panel);border
 .pginfo{width:100%;text-align:center;font-size:13px;color:var(--sub)}
 .notice{border:1px solid var(--org);color:var(--org);border-radius:10px;padding:12px 16px;font-size:14px;margin:22px 0;background:var(--panel)}
 footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;line-height:1.8;padding:20px 0}
+.m .no{font-weight:700;color:#2E6DA4;letter-spacing:.02em}
 </style>
 </head>
 <body>
@@ -195,16 +196,16 @@ function setCat(c,scroll){cat=c;page=1;render();if(scroll)$("#all").scrollIntoVi
 function render(){
   $("#menu").innerHTML=["전체",...CATS.map(x=>x.c)].map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${c==="전체"?"홈":esc(c)}</button>`).join("");
   $("#cards").innerHTML=CATS.map(x=>`<button class="card ${x.cls||""}" data-c="${esc(x.c)}"><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.c.replace(" · ","·"))}</b><small>${esc(x.s)}</small><span class="n">${n(x.c)}건</span></button>`).join("");
-  const latest=[...rows].sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,6);
-  $("#news").innerHTML=latest.map(r=>`<a class="post" href="${href(r)}" target="_blank" rel="noopener"><div class="thumb"><span>${esc(r.type||"PDF")}</span><em class="badge ${r.category==="사고사례"?"r":""}">${esc(r.category.replace(" · ","·"))}</em></div><div class="tx"><b>${esc(r.title)}</b><small>${esc(r.date)} · ${esc(r.industry)}</small></div></a>`).join("");
+  const latest=[...rows].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.no||"").localeCompare(a.no||"")).slice(0,6);
+  $("#news").innerHTML=latest.map(r=>`<a class="post" href="${href(r)}" target="_blank" rel="noopener"><div class="thumb"><span>${esc(r.type||"PDF")}</span><em class="badge ${r.category==="사고사례"?"r":""}">${esc(r.category.replace(" · ","·"))}</em></div><div class="tx"><b>${esc(r.title)}</b><small>${r.no?esc(r.no)+" · ":""}${esc(r.date)} · ${esc(r.industry)}</small></div></a>`).join("");
   $("#rank").innerHTML=CATS.map(x=>({...x,k:n(x.c)})).filter(x=>x.k).sort((a,b)=>b.k-a.k).slice(0,5).map((x,i)=>`<li><i>${i+1}</i><span>${esc(x.c)}</span><em>${x.k}건</em></li>`).join("");
   const tools=rows.filter(r=>r.type==="웹도구").length;$("#cnt").textContent=rows.length-tools;$("#tcnt").textContent=tools;
   $("#alltitle").textContent=cat==="전체"?"전체 자료":cat;
   const q=($("#q2").value||$("#q").value).trim().toLowerCase(),ind=$("#ind").value;
-  let v=rows.filter(r=>(cat==="전체"||r.category===cat)&&(!ind||r.industry===ind)&&(!q||(r.title+" "+(r.desc||"")).toLowerCase().includes(q)));
-  v.sort($("#sort").value==="name"?(a,b)=>a.title.localeCompare(b.title,"ko"):(a,b)=>(b.date||"").localeCompare(a.date||""));
+  let v=rows.filter(r=>(cat==="전체"||r.category===cat)&&(!ind||r.industry===ind)&&(!q||(r.title+" "+(r.desc||"")+" "+(r.no||"")).toLowerCase().includes(q)));
+  v.sort($("#sort").value==="name"?(a,b)=>a.title.localeCompare(b.title,"ko"):(a,b)=>(b.date||"").localeCompare(a.date||"")||(b.no||"").localeCompare(a.no||""));
   const pages=Math.max(1,Math.ceil(v.length/PER));if(page>pages)page=pages;
-  $("#list").innerHTML=v.length?v.slice((page-1)*PER,page*PER).map(r=>`<div class="row"><div class="kind">${esc(r.type||"파일")}</div><div><p class="t">${esc(r.title)}</p><p class="m"><span>${esc(r.category)}</span><span>${esc(r.industry)}</span><span>${esc(r.date)}</span></p>${r.desc?`<p class="d">${esc(r.desc)}</p>`:""}</div><a class="btn" href="${href(r)}" target="_blank" rel="noopener">열기</a></div>`).join("")
+  $("#list").innerHTML=v.length?v.slice((page-1)*PER,page*PER).map(r=>`<div class="row"><div class="kind">${esc(r.type||"파일")}</div><div><p class="t">${esc(r.title)}</p><p class="m">${r.no?`<span class="no">${esc(r.no)}</span>`:""}<span>${esc(r.category)}</span><span>${esc(r.industry)}</span><span>${esc(r.date)}</span></p>${r.desc?`<p class="d">${esc(r.desc)}</p>`:""}</div><a class="btn" href="${href(r)}" target="_blank" rel="noopener">열기</a></div>`).join("")
     :`<div class="empty">${rows.length?"조건에 맞는 자료가 없습니다.":"아직 등록된 자료가 없습니다."}</div>`;
   let pg="";
   if(pages>1){pg+=`<button class="pg" data-p="${page-1}" ${page===1?"disabled":""}>이전</button>`;
