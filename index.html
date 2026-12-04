@@ -35,6 +35,9 @@ a{color:inherit}
 .blogbtn{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;text-decoration:none;background:var(--yel);border:1px solid var(--ink);border-radius:8px;padding:6px 12px}
 .slogan{display:none;margin-left:auto;font-weight:900;font-size:clamp(18px,2.4vw,28px);line-height:1.35;color:#0b3d6b;border-left:5px solid var(--org);padding-left:16px}
 .slogan small{display:block;font-size:.62em;font-weight:700;color:var(--sub)}
+.adslot{max-width:1240px;margin:18px auto 0;padding:0 max(4vw,14px);text-align:center}
+.adslot small{display:block;font-size:12px;color:var(--sub);margin-bottom:4px}
+.adslot ins{display:block;min-height:90px}
 /* 메뉴 */
 .menu{background:var(--sky);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .menu .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
@@ -164,6 +167,15 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
   </section>
   <p class="notice">법령 관련 자료는 작성일 기준입니다. 사용 전 국가법령정보센터 현행 조문과 안전보건공단 안전보건법령 스마트검색으로 대조하시기 바랍니다.</p>
 </main>
+  <!-- 광고 칸(맨 아래): 애드센스 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX·data-ad-slot 값을 실제 값으로 교체, hidden 삭제 -->
+  <div class="adslot" id="adslot" hidden>
+    <small>광고</small>
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+    <ins class="adsbygoogle" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+    -->
+  </div>
 <footer><div class="wrap">
   한국재해예방관리원(주) · 노동부지정 재해예방전문기관 · 안전관리전문기관<br>
   블로그: <a href="https://safetyplum.blogspot.com" target="_blank" rel="noopener">safetyplum.blogspot.com</a> · 카페: <a href="https://cafe.naver.com/kosha" target="_blank" rel="noopener">cafe.naver.com/kosha</a> · 참고: <a href="https://safety.labortoday.co.kr/mx/companies" target="_blank" rel="noopener">중대재해 감시 플랫폼</a> · 자료실: safetyplum.github.io
