@@ -120,6 +120,7 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
 <header class="topbar"><div class="wrap">
   <a class="logo" href="./"><img src="img/logo.svg?v=2" alt="" width="40" height="40"><span>안전자료실</span></a>
   <input type="search" id="q" placeholder="자료 검색 (예: 위험성평가, 지게차)" aria-label="자료 검색">
+  <a class="toplink" href="board.html">건의·정보공유</a>
   <a class="toplink" href="https://safetyplum.blogspot.com" target="_blank" rel="noopener">구글 블로그</a>
   <a class="toplink" href="https://cafe.naver.com/kosha" target="_blank" rel="noopener">네이버 카페</a>
   <a class="toplink" href="https://safety.labortoday.co.kr/mx/companies" target="_blank" rel="noopener">중대재해 감시 플랫폼</a>
@@ -189,6 +190,8 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
 <script>
 {
 const ICON={
+ plan2:'<path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5"/><path d="M9 13l2 2 4-4"/>',
+ video:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9Z"/>',
  news:'<path d="M4 5h11v14H5a1 1 0 0 1-1-1V5Z"/><path d="M15 8h4a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-4"/><path d="M7 8h5M7 11h5M7 14h5"/>',
  law:'<path d="M12 4v16M6 20h12M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/>',
  chem:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7 15h10"/>',
@@ -209,6 +212,8 @@ const CATS=[
  {c:"화학물질 위험성평가",s:"CHARM·웹도구",i:"chem",cls:"tool"},
  {c:"위험성평가 · JSA · 작업계획서",s:"JSA·TBM·작업계획서",i:"risk"},
  {c:"유해위험방지계획서",s:"제조·건설",i:"plan"},
+ {c:"안전관리계획서",s:"건진법·시공계획서",i:"plan2"},
+ {c:"안전 동영상",s:"노동부·공단 영상",i:"video"},
  {c:"교육자료",s:"교안·동영상",i:"edu"},
  {c:"정기 안전보건교육",s:"월별 정기교육",i:"cal"},
  {c:"공종 · 작업별 교육",s:"공종·기계·작업",i:"work"},

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>건의 · 정보공유 — 세이프티플럼 안전자료실</title>
+<link rel="icon" type="image/png" href="img/favicon.png?v=2">
+<meta name="description" content="안전관리 실무자가 자료 요청·오류 신고·현장 정보를 올리고 나누는 게시판">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf4fb;--panel:#fff;--ink:#111;--sub:#4a5560;--line:#c9dcea;--sky:#cfe6f6;--sky2:#dcefff;
+--yel:#ffd400;--org:#c45a00;--grn:#1f8a4c;--focus:#0b5cad}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+a{color:inherit}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,14px)}
+.topbar{background:var(--panel);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px;text-decoration:none}
+.logo img{width:40px;height:40px;object-fit:contain}
+.topbar a.back{margin-left:auto;font-size:14px;font-weight:700;text-decoration:none;background:var(--sky);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.hero{background:linear-gradient(100deg,#d6ecfb,#eaf6ff 55%,#fff6c7);border-bottom:4px solid var(--yel);padding:18px 0}
+.hero h1{margin:0;font-size:clamp(20px,3vw,28px);font-weight:900}
+.hero p{margin:6px 0 0;font-size:14px;color:var(--sub)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+.box h2{margin:0 0 8px;font-size:17px;font-weight:900}
+.btn{display:inline-block;font-weight:700;text-decoration:none;background:var(--yel);border:1px solid var(--ink);border-radius:8px;padding:11px 20px;min-height:44px;line-height:1.5}
+.btn.g{background:var(--sky2);border-color:var(--line)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+@media(max-width:700px){.how{grid-template-columns:1fr}}
+.how div{background:var(--sky2);border-radius:8px;padding:11px 13px;font-size:14px}
+.how b{display:block;color:var(--org);font-size:13px;margin-bottom:3px}
+.item{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:8px;background:var(--panel)}
+.item a.t{font-weight:700;text-decoration:none;font-size:15.5px}
+.item .m{font-size:12.5px;color:var(--sub);margin-top:4px}
+.item .m span{margin-right:10px}
+.tag{display:inline-block;background:var(--sky);border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:11.5px;font-weight:700}
+.tag.open{background:#e3f4e9;border-color:#a9d7bb;color:#15663a}
+.tag.closed{background:#f1e3e3;border-color:#dcb3b3;color:#8a2020}
+.empty{padding:26px;text-align:center;color:var(--sub);font-size:14px}
+.note{background:#fff8e1;border-left:4px solid var(--org);padding:11px 13px;border-radius:0 6px 6px 0;font-size:14px;margin-top:12px}
+footer{margin-top:26px;padding:18px 0 40px;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="logo" href="./"><img src="img/logo.svg?v=2" alt="" width="40" height="40"><span>안전자료실</span></a>
+  <a class="back" href="./">← 자료실로</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>건의 · 정보공유</h1>
+  <p>필요한 자료 요청, 자료 오류 신고, 현장에서 얻은 정보를 나누는 곳입니다.</p>
+</div></section>
+
+<main class="wrap">
+
+<section class="box">
+  <h2>글 남기기</h2>
+  <p style="margin:0 0 10px;font-size:14.5px">아래 단추를 누르면 깃허브 이슈 작성 화면이 열립니다. 글은 누구나 읽을 수 있고, 쓰려면 깃허브 계정으로 로그인해야 합니다(무료 가입).</p>
+  <a class="btn" href="https://github.com/safetyplum/safetyplum.github.io/issues/new?labels=%EA%B1%B4%EC%9D%98%C2%B7%EC%A0%95%EB%B3%B4%EA%B3%B5%EC%9C%A0" target="_blank" rel="noopener">글쓰기</a>
+  <a class="btn g" href="https://github.com/safetyplum/safetyplum.github.io/issues" target="_blank" rel="noopener">전체 글 보기</a>
+  <div class="how">
+    <div><b>자료 요청</b>필요한 점검표·교안·양식을 적어 주시면 만들어 올립니다.</div>
+    <div><b>오류 신고</b>조문 번호·날짜·수치가 틀린 곳을 알려 주시면 고칩니다.</div>
+    <div><b>정보 공유</b>감독·점검 받은 경험, 현장에서 쓰는 방법을 나눠 주십시오.</div>
+  </div>
+  <div class="note"><b>올리지 말아 주십시오</b> — 회사명·현장명·근로자 이름·연락처 등 개인정보와 사업장을 특정할 수 있는 내용. 공개 게시판입니다.</div>
+</section>
+
+<section class="box">
+  <h2>올라온 글</h2>
+  <div id="list"><div class="empty">불러오는 중…</div></div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  발행 한국재해예방관리원(주) · 안전자료실 safetyplum.github.io<br>
+  글은 깃허브 이슈로 저장됩니다. 계정 없이 쓰는 방법이 필요하면 건의해 주십시오.
+</div></footer>
+
+<script>
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const d10=s=>String(s||"").slice(0,10);
+fetch("https://api.github.com/repos/safetyplum/safetyplum.github.io/issues?state=all&per_page=30&sort=created&direction=desc")
+ .then(r=>r.ok?r.json():Promise.reject(r.status))
+ .then(rows=>{
+   rows=rows.filter(r=>!r.pull_request);
+   const el=document.getElementById("list");
+   if(!rows.length){el.innerHTML='<div class="empty">아직 올라온 글이 없습니다. 첫 글을 남겨 주십시오.</div>';return}
+   el.innerHTML=rows.map(r=>`<div class="item">
+     <a class="t" href="${esc(r.html_url)}" target="_blank" rel="noopener">${esc(r.title)}</a>
+     <p class="m"><span class="tag ${r.state==="open"?"open":"closed"}">${r.state==="open"?"진행":"완료"}</span>
+     <span>#${r.number}</span><span>${esc(d10(r.created_at))}</span><span>댓글 ${r.comments}</span></p>
+   </div>`).join("");
+ })
+ .catch(()=>{document.getElementById("list").innerHTML='<div class="empty">글 목록을 불러오지 못했습니다. <a href="https://github.com/safetyplum/safetyplum.github.io/issues" target="_blank" rel="noopener">깃허브에서 바로 보기</a></div>'});
+</script>
+</body>
+</html>
