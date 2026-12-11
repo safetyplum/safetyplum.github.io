@@ -189,6 +189,7 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
 <script>
 {
 const ICON={
+ news:'<path d="M4 5h11v14H5a1 1 0 0 1-1-1V5Z"/><path d="M15 8h4a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-4"/><path d="M7 8h5M7 11h5M7 14h5"/>',
  law:'<path d="M12 4v16M6 20h12M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/>',
  chem:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7 15h10"/>',
  risk:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 13l2 2 4-4"/>',
@@ -203,6 +204,7 @@ const ICON={
  sys:'<rect x="9" y="2" width="6" height="4" rx="1"/><rect x="2" y="18" width="6" height="4" rx="1"/><rect x="16" y="18" width="6" height="4" rx="1"/><path d="M12 6v4M5 18v-4h14v4"/>'
 };
 const CATS=[
+ {c:"최신 안전뉴스",s:"매일 발행 브리핑",i:"news",cls:"hot"},
  {c:"법령 · 중처법",s:"법령·질의회시",i:"law"},
  {c:"화학물질 위험성평가",s:"CHARM·웹도구",i:"chem",cls:"tool"},
  {c:"위험성평가 · JSA · 작업계획서",s:"JSA·TBM·작업계획서",i:"risk"},
