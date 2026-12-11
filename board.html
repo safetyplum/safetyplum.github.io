@@ -68,7 +68,7 @@ footer{margin-top:26px;padding:18px 0 40px;font-size:13px;color:var(--sub);borde
 
 <section class="box">
   <h2>글 남기기</h2>
-  <p style="margin:0 0 10px;font-size:14.5px">아래에 바로 쓰시면 메일로 전달됩니다. 가입이나 로그인이 필요 없습니다.</p>
+  <p style="margin:0 0 10px;font-size:14.5px">아래에 바로 쓰시면 운영자 메일 두 곳으로 전달됩니다. 가입이나 로그인이 필요 없습니다.</p>
   <form id="f" autocomplete="off">
     <div class="row">
       <label>구분
@@ -109,7 +109,8 @@ footer{margin-top:26px;padding:18px 0 40px;font-size:13px;color:var(--sub);borde
 </div></footer>
 
 <script>
-const MAIL="suhyeon123@gmail.com";
+const MAIL="suhyeon123@gmail.com,koshanet@daum.net";
+const MAIL_SHOW="suhyeon123@gmail.com / koshanet@daum.net";
 document.getElementById("f").addEventListener("submit",e=>{
   e.preventDefault();
   const kind=document.getElementById("kind").value, ind=document.getElementById("ind").value;
@@ -121,7 +122,7 @@ document.getElementById("f").addEventListener("submit",e=>{
   const text=`구분: ${kind}\n업종: ${ind}\n답변받을 곳: ${from||"(없음)"}\n\n${body}\n`;
   location.href="mailto:"+MAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text);
   msg.hidden=false;msg.style.background="#e3f4e9";msg.style.borderLeftColor="#1f8a4c";
-  msg.innerHTML='메일 앱이 열립니다. 열리지 않으면 아래 내용을 복사해 <b>'+MAIL+'</b> 로 보내 주십시오.<br><br>'
+  msg.innerHTML='메일 앱이 열립니다. 열리지 않으면 아래 내용을 복사해 <b>'+MAIL_SHOW+'</b> 로 보내 주십시오.<br><br>'
     +"<span style='white-space:pre-wrap'>"+text.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))+"</span>";
 });
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
