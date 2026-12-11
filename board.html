@@ -27,6 +27,15 @@ a{color:inherit}:focus-visible{outline:3px solid var(--focus);outline-offset:2px
 .box h2{margin:0 0 8px;font-size:17px;font-weight:900}
 .btn{display:inline-block;font-weight:700;text-decoration:none;background:var(--yel);border:1px solid var(--ink);border-radius:8px;padding:11px 20px;min-height:44px;line-height:1.5}
 .btn.g{background:var(--sky2);border-color:var(--line)}
+form label{display:block;font-weight:700;font-size:14px;margin-top:12px}
+.opt{font-weight:400;color:var(--sub)}
+form .row{display:flex;gap:12px}
+form .row label{flex:1}
+select,textarea,input[type=text]{width:100%;margin-top:5px;font:15px/1.5 inherit;color:var(--ink);
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+textarea{resize:vertical}
+form .btn{margin-top:14px;margin-right:8px;cursor:pointer;font-size:15px}
+.msg{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#e3f4e9;border-left:4px solid var(--grn);font-size:14px}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
 @media(max-width:700px){.how{grid-template-columns:1fr}}
 .how div{background:var(--sky2);border-radius:8px;padding:11px 13px;font-size:14px}
@@ -59,10 +68,26 @@ footer{margin-top:26px;padding:18px 0 40px;font-size:13px;color:var(--sub);borde
 
 <section class="box">
   <h2>글 남기기</h2>
-  <p style="margin:0 0 10px;font-size:14.5px"><b>로그인 없이</b> 바로 쓰시려면 구글 설문지를 쓰십시오. 올린 글을 다른 분들도 볼 수 있게 하려면 깃허브 쪽에 남기시면 됩니다(깃허브 무료 계정 필요).</p>
-  <a class="btn" href="https://forms.gle/ixSGgmaKwoLYAEPh8" target="_blank" rel="noopener">건의하기 (로그인 없이)</a>
-  <a class="btn g" href="https://github.com/safetyplum/safetyplum.github.io/issues/new?labels=%EA%B1%B4%EC%9D%98%C2%B7%EC%A0%95%EB%B3%B4%EA%B3%B5%EC%9C%A0" target="_blank" rel="noopener">공개 글로 남기기</a>
-  <a class="btn g" href="https://github.com/safetyplum/safetyplum.github.io/issues" target="_blank" rel="noopener">전체 글 보기</a>
+  <p style="margin:0 0 10px;font-size:14.5px">아래에 바로 쓰시면 메일로 전달됩니다. 가입이나 로그인이 필요 없습니다.</p>
+  <form id="f" autocomplete="off">
+    <div class="row">
+      <label>구분
+        <select id="kind"><option>자료 요청</option><option>오류 신고</option><option>정보 공유</option><option>기타</option></select>
+      </label>
+      <label>업종
+        <select id="ind"><option>공통</option><option>제조업</option><option>건설업</option><option>기타</option></select>
+      </label>
+    </div>
+    <label>내용
+      <textarea id="body" rows="6" placeholder="필요한 자료, 틀린 부분, 나누고 싶은 정보를 적어 주십시오."></textarea>
+    </label>
+    <label>답변받을 곳 <span class="opt">(선택)</span>
+      <input id="from" type="text" placeholder="메일 또는 전화. 답변이 필요 없으면 비워 두십시오.">
+    </label>
+    <p id="msg" class="msg" hidden></p>
+    <button class="btn" type="submit">메일로 보내기</button>
+    <a class="btn g" href="https://github.com/safetyplum/safetyplum.github.io/issues/new?labels=%EA%B1%B4%EC%9D%98%C2%B7%EC%A0%95%EB%B3%B4%EA%B3%B5%EC%9C%A0" target="_blank" rel="noopener">공개 글로 남기기</a>
+  </form>
   <div class="how">
     <div><b>자료 요청</b>필요한 점검표·교안·양식을 적어 주시면 만들어 올립니다.</div>
     <div><b>오류 신고</b>조문 번호·날짜·수치가 틀린 곳을 알려 주시면 고칩니다.</div>
@@ -80,10 +105,25 @@ footer{margin-top:26px;padding:18px 0 40px;font-size:13px;color:var(--sub);borde
 
 <footer><div class="wrap">
   발행 한국재해예방관리원(주) · 안전자료실 safetyplum.github.io<br>
-  구글 설문지로 보내신 건의는 운영자만 보고 처리합니다. 아래 목록에는 공개 글(깃허브)만 보입니다.
+  메일로 보내신 건의는 운영자만 보고 처리합니다. 아래 목록에는 공개 글(깃허브)만 보입니다.
 </div></footer>
 
 <script>
+const MAIL="suhyeon123@gmail.com";
+document.getElementById("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const kind=document.getElementById("kind").value, ind=document.getElementById("ind").value;
+  const body=document.getElementById("body").value.trim(), from=document.getElementById("from").value.trim();
+  const msg=document.getElementById("msg");
+  if(!body){msg.hidden=false;msg.style.background="#fdeaea";msg.style.borderLeftColor="#c0392b";
+    msg.textContent="내용을 적어 주십시오.";return}
+  const subject=`[안전자료실 건의] ${kind} · ${ind}`;
+  const text=`구분: ${kind}\n업종: ${ind}\n답변받을 곳: ${from||"(없음)"}\n\n${body}\n`;
+  location.href="mailto:"+MAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text);
+  msg.hidden=false;msg.style.background="#e3f4e9";msg.style.borderLeftColor="#1f8a4c";
+  msg.innerHTML='메일 앱이 열립니다. 열리지 않으면 아래 내용을 복사해 <b>'+MAIL+'</b> 로 보내 주십시오.<br><br>'
+    +"<span style='white-space:pre-wrap'>"+text.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))+"</span>";
+});
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const d10=s=>String(s||"").slice(0,10);
 fetch("https://api.github.com/repos/safetyplum/safetyplum.github.io/issues?state=all&per_page=30&sort=created&direction=desc")
