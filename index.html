@@ -48,6 +48,12 @@ a{color:inherit}
 .top .box{display:flex;flex-direction:column;justify-content:space-between}
 .top .box h3{font-size:14px}.top .box p{font-size:12px}
 .top .stat b{font-size:16px}
+.top aside p{font-size:14.5px;line-height:1.7}
+.use{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
+.use li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.6}
+.use li::before{content:"";position:absolute;left:3px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--y,#ffd400)}
+.ask{display:block;margin-top:12px;text-align:center;font-weight:700;font-size:14px;text-decoration:none;
+background:#ffd400;border:1px solid #111;border-radius:8px;padding:10px;min-height:44px;line-height:1.6}
 @media(max-width:900px){.top{grid-template-columns:1fr}}
 .cards{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -150,6 +156,12 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
     <aside class="box">
       <h3>🌱 자료실 소개</h3>
       <p>산업현장의 안전을 위한 법령 요약, 교육자료, 점검표, 웹도구를 쉽고 정확하게 공유합니다. 회사명 없는 일반 자료만 올립니다.</p>
+      <ul class="use">
+        <li><b>분류 카드</b>를 눌러 필요한 자료를 고르십시오.</li>
+        <li>위 <b>검색창</b>에 「지게차」처럼 적으면 바로 찾아 줍니다.</li>
+        <li><b>최신 안전뉴스</b>는 매일 저녁 새 브리핑이 올라옵니다.</li>
+      </ul>
+      <a class="ask" href="board.html">필요한 자료 요청하기 ›</a>
       <div class="stat"><div>등록 자료<b id="cnt">–</b></div><div>웹도구<b id="tcnt">–</b></div><div id="visits" hidden>누적 방문<b id="vcnt"></b></div></div>
     </aside>
   </div>
