@@ -47,6 +47,8 @@ a{color:inherit}
 .top{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:10px;align-items:stretch;margin:12px 0}
 .top .box{display:flex;flex-direction:column;justify-content:space-between}
 .top .box h3{font-size:14px}.top .box p{font-size:12px}
+.card.lk{text-decoration:none}
+.card.lk .n{background:#ffd400;border-color:#111;font-weight:700}
 .top .stat b{font-size:16px}
 .top aside p{font-size:14.5px;line-height:1.7}
 .use{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
@@ -141,8 +143,6 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
     <a class="blogbtn" style="margin-top:0" href="https://www.cak.or.kr/lay1/bbs/S1T8C48/A/16/list.do" target="_blank" rel="noopener">종건 대한건설협회</a>
     <a class="blogbtn" style="margin-top:0" href="https://www.kosca.or.kr/bbs/list.do?bbsId=BBS000340&amp;menuId=MENU001123" target="_blank" rel="noopener">전건 대한전문건설협회</a>
     <a class="blogbtn" style="margin-top:0" href="https://portal.kosha.or.kr/archive/imprtnDsstrAlrame/CSADV50000/CSADV50000M01" target="_blank" rel="noopener">중대재해 사이렌</a>
-    <a class="blogbtn" style="margin-top:0" href="https://safety.labortoday.co.kr/mx/companies" target="_blank" rel="noopener">중대재해 감시 플랫폼</a>
-    <a class="blogbtn" style="margin-top:0;background:#ffd400;border-color:#111" href="board.html">건의 · 정보공유</a>
     </div>
   </div>
   <div class="slogan">안전이 최우선입니다!<small>함께 만드는 안전한 일터</small></div>
@@ -202,6 +202,8 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
 <script>
 {
 const ICON={
+ board:'<path d="M21 12a8 8 0 0 1-8 8H7l-4 3V8a4 4 0 0 1 4-4h6a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/>',
+ radar:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 12 18 6"/>',
  plan2:'<path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5"/><path d="M9 13l2 2 4-4"/>',
  video:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9Z"/>',
  news:'<path d="M4 5h11v14H5a1 1 0 0 1-1-1V5Z"/><path d="M15 8h4a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-4"/><path d="M7 8h5M7 11h5M7 14h5"/>',
@@ -218,6 +220,10 @@ const ICON={
  lawedu:'<path d="M3 6h12v13H3zM15 9h6v10h-6M6 10h6M6 13h6"/>',
  sys:'<rect x="9" y="2" width="6" height="4" rx="1"/><rect x="2" y="18" width="6" height="4" rx="1"/><rect x="16" y="18" width="6" height="4" rx="1"/><path d="M12 6v4M5 18v-4h14v4"/>'
 };
+const LINKS=[
+ {t:"건의 · 정보공유",s:"자료 요청·오류 신고",i:"board",u:"board.html",n:"바로가기",cls:"hot"},
+ {t:"중대재해 감시 플랫폼",s:"기업별 사고·판결",i:"radar",u:"https://safety.labortoday.co.kr/mx/companies",n:"바로가기"},
+];
 const CATS=[
  {c:"최신 안전뉴스",s:"매일 발행 브리핑",i:"news",cls:"hot"},
  {c:"법령 · 중처법",s:"법령·질의회시",i:"law"},
@@ -245,7 +251,8 @@ const href=r=>esc(r.file||r.link);
 function setCat(c,scroll){cat=c;page=1;render();if(scroll)$("#all").scrollIntoView({behavior:"smooth"})}
 function render(){
   $("#menu").innerHTML=["전체",...CATS.map(x=>x.c)].map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${c==="전체"?"홈":esc(c)}</button>`).join("");
-  $("#cards").innerHTML=CATS.map(x=>`<button class="card ${x.cls||""}" data-c="${esc(x.c)}"><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.c.replace(" · ","·"))}</b><small>${esc(x.s)}</small><span class="n">${n(x.c)}건</span></button>`).join("");
+  $("#cards").innerHTML=CATS.map(x=>`<button class="card ${x.cls||""}" data-c="${esc(x.c)}"><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.c.replace(" · ","·"))}</b><small>${esc(x.s)}</small><span class="n">${n(x.c)}건</span></button>`).join("")
+    +LINKS.map(x=>`<a class="card lk ${x.cls||""}" href="${esc(x.u)}"${x.u.startsWith("http")?' target="_blank" rel="noopener"':""}><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.t)}</b><small>${esc(x.s)}</small><span class="n">${esc(x.n)}</span></a>`).join("");
   const latest=[...rows].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.no||"").localeCompare(a.no||"")).slice(0,6);
   $("#news").innerHTML=latest.map(r=>`<a class="post" href="${href(r)}" target="_blank" rel="noopener"><div class="thumb"><span>${esc(r.type||"PDF")}</span><em class="badge ${r.category==="중대재해처벌법 판례집"?"r":""}">${esc(r.category.replace(" · ","·"))}</em></div><div class="tx"><b>${esc(r.title)}</b><small>${r.no?esc(r.no)+" · ":""}${esc(r.date)} · ${esc(r.industry)}</small></div></a>`).join("");
   $("#rank").innerHTML=CATS.map(x=>({...x,k:n(x.c)})).filter(x=>x.k).sort((a,b)=>b.k-a.k).slice(0,5).map((x,i)=>`<li><i>${i+1}</i><span>${esc(x.c)}</span><em>${x.k}건</em></li>`).join("");
