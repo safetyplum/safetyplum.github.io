@@ -110,8 +110,7 @@ footer{margin-top:26px;padding:18px 0 40px;font-size:13px;color:var(--sub);borde
 </div></footer>
 
 <script>
-const MAIL="suhyeon123@gmail.com,koshanet@daum.net";
-const MAIL_SHOW="suhyeon123@gmail.com / koshanet@daum.net";
+const MAIL=atob("c3VoeWVvbjEyM0BnbWFpbC5jb20sa29zaGFuZXRAZGF1bS5uZXQ=");
 document.getElementById("f").addEventListener("submit",e=>{
   e.preventDefault();
   const kind=document.getElementById("kind").value, ind=document.getElementById("ind").value;
@@ -123,8 +122,12 @@ document.getElementById("f").addEventListener("submit",e=>{
   const text=`구분: ${kind}\n업종: ${ind}\n답변받을 곳: ${from||"(없음)"}\n\n${body}\n`;
   location.href="mailto:"+MAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text);
   msg.hidden=false;msg.style.background="#e3f4e9";msg.style.borderLeftColor="#1f8a4c";
-  msg.innerHTML='메일 앱이 열립니다. 열리지 않으면 아래 내용을 복사해 <b>'+MAIL_SHOW+'</b> 로 보내 주십시오.<br><br>'
+  msg.innerHTML='메일 앱이 열립니다. 열리지 않으면 아래 내용을 복사해 보내 주십시오. '
+    +'<button type="button" id="showmail" style="font:inherit;font-weight:700;color:#0b57a4;background:none;border:none;'
+    +'border-bottom:1px solid #0b57a4;padding:0;cursor:pointer">메일 주소 보기</button><br><br>'
     +"<span style='white-space:pre-wrap'>"+text.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))+"</span>";
+  document.getElementById("showmail").addEventListener("click",function(){
+    this.outerHTML='<b>'+MAIL.split(",").join(" / ")+'</b>'});
 });
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const d10=s=>String(s||"").slice(0,10);
