@@ -1858,5 +1858,45 @@
   "desc": "안전보건공단 [안전, 첫걸음] 시리즈. 비정형 작업 안전수칙, LOTO(잠금·표지) 포함. 23분. TBM·정기교육 도입부 영상으로 활용.",
   "link": "https://www.youtube.com/watch?v=0NBCA5Q1GdE",
   "type": "유튜브"
+ },
+ {
+  "no": "SP-0187",
+  "title": "[안전, 첫걸음] 산업안전보건법, 왜 생겼고 어떻게 바뀌었을까?",
+  "category": "안전 동영상",
+  "industry": "공통",
+  "date": "2026-12-13",
+  "desc": "안전보건공단 [안전, 첫걸음] 시리즈. 산업안전보건법이 왜 생겼고 어떻게 바뀌었는지 설명. 30분. TBM·정기교육 도입부 영상으로 활용.",
+  "link": "https://www.youtube.com/watch?v=kONm02HSoU8",
+  "type": "유튜브"
+ },
+ {
+  "no": "SP-0188",
+  "title": "[안전, 첫걸음] 보이지 않는 위험! 화학물질 안전하게 다루는 법",
+  "category": "안전 동영상",
+  "industry": "공통",
+  "date": "2026-12-13",
+  "desc": "안전보건공단 [안전, 첫걸음] 시리즈. 보이지 않는 화학물질 위험과 안전하게 다루는 법. 36분. TBM·정기교육 도입부 영상으로 활용.",
+  "link": "https://www.youtube.com/watch?v=IKhwZswJQ40",
+  "type": "유튜브"
+ },
+ {
+  "no": "SP-0189",
+  "title": "[안전, 첫걸음] 작업 전 점검부터 주차까지! 지게차 안전수칙 A to Z",
+  "category": "안전 동영상",
+  "industry": "공통",
+  "date": "2026-12-13",
+  "desc": "안전보건공단 [안전, 첫걸음] 시리즈. 지게차 작업 전 점검부터 주차까지 안전수칙. 40분. TBM·정기교육 도입부 영상으로 활용.",
+  "link": "https://www.youtube.com/watch?v=btAMHWUVXAQ",
+  "type": "유튜브"
+ },
+ {
+  "no": "SP-0190",
+  "title": "[안전, 첫걸음] 알쏭달쏭 안전보건표지, 제대로 알고 행동하는 법",
+  "category": "안전 동영상",
+  "industry": "공통",
+  "date": "2026-12-13",
+  "desc": "안전보건공단 [안전, 첫걸음] 시리즈. 안전보건표지를 제대로 알고 행동하는 법. 27분. TBM·정기교육 도입부 영상으로 활용.",
+  "link": "https://www.youtube.com/watch?v=TOvJqRG2-UY",
+  "type": "유튜브"
  }
 ]
