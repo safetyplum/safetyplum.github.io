@@ -1,1822 +1,1840 @@
 [
- {
-  "no": "SP-0160",
-  "title": "2026년 12월 정기 안전보건교육 — 제조업 (끼임·화재폭발·지게차)",
-  "category": "정기 안전보건교육",
-  "industry": "제조",
-  "date": "2026-12-02",
-  "desc": "1~9월 사고사망 통계(제조업 +10.9%)·중처법 판결·위험성평가 지침 개정·한파 5대 수칙, 11월 사고사례·회전체 끼임·LOTO·우수사례(들어가지 않고 일하는 장치)·화재폭발 시그널·화학물질 10수칙·지게차·실리카·밀폐공간, TBM·12월 점검·작업중지권·퀴즈 10문항, 별표5 반영표(34쪽). 법령·시행일은 원문 대조 필요.",
-  "file": "files/261202_manufacturing_dec_regular_safety_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0159",
-  "title": "2026년 12월 정기 안전보건교육 — 건설업 (동절기 추락·갈탄 질식·붕괴)",
-  "category": "정기 안전보건교육",
-  "industry": "건설",
-  "date": "2026-12-02",
-  "desc": "1~9월 사고사망 통계·중처법 판결·위험성평가 지침 개정·시행일 표·한파 5대 수칙, 동절기 4대 사고유형·갈탄 질식·채광창/비계 추락·조적벽 붕괴·양중·용접 화재·우수사례, TBM 6문·12월 점검 10항목·작업중지권·퀴즈 10문항, 별표5 반영표(33쪽). 법령·시행일은 원문 대조 필요.",
-  "file": "files/261202_construction_dec_regular_safety_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0158",
-  "title": "건설현장 공정별 안전점검 실무 — 가시설부터 준공까지 6단계 39개 공종 (50장)",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-12-01",
-  "desc": "가시설·토공·골조·비계·마감·준공 6단계별 핵심 안전기준과 39개 공종의 현장 확인 항목(공종별 8개)·사고 포인트·근거 조문, 굴착면 무너짐 사고사례, 준공 전 최종점검, TBM·위험성평가, 순회점검·협의체·합동점검·건진법·중처법 법적사항까지 공단 표지·삽화와 함께 정리(50장). 조문은 2026.12 기준 요약, 법제처 대조 필요.",
-  "file": "files/261201_construction_process_safety_inspection_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0157",
-  "title": "현장 안전관리자의 현실 — 실태조사·판례·신문·방송 보도로 본 근거와 대응",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-12-01",
-  "desc": "8가지 애로(서류·인력·고용·권한·형사책임·원하청·중복점검·고립)를 실태조사·판결문·신문·방송 보도 약 50건(원문 링크)으로 연결. 2026 제도 변화(공시제·안전관리계획서 간소화·노조법·선임 20인 합의·12.1 재해조사 확대·위험성평가 과태료), 판례 5가지 점검표, 작업중지 5단계, 1인·위탁 주간 업무표, 경영진 보고 양식(50장). 조문·수치는 2026.12 기준 요약, 법제처 대조 필요.",
-  "file": "files/261201_common_safety_manager_reality_news_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0156",
-  "title": "[블로그판] 현장 안전관리자의 현실 — 8가지 애로와 대응 (원문 링크 포함)",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-12-01",
-  "desc": "PPT 50장의 웹 요약판. 숫자로 본 현실, 법적 역할, 8가지 애로와 근거 보도, 2026 제도 변화 연표, 판결문 원문 링크, 노란봉투법 역설, 작업중지 5단계, 핵심 기록 8가지, 방송 보도. 휴대폰에서 표 가로 스크롤.",
-  "file": "files/261201_common_safety_manager_reality_blog.html",
-  "type": "HTML"
- },
- {
-  "no": "SP-0155",
-  "title": "제조업·건설업 안전관리 법규 최신 검토 통합본 (엑셀 체크리스트)",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-11-30",
-  "desc": "18개 시트: 검토결과 24건, 법령기준·공식 원문 링크, 제조업·건설업 법정의무 체크리스트 각 24항목(●의무·△조건부·권고 구분, 상태 드롭다운), 공통 비치·보존서류(3년·2년·5년/30년 구분), 가스·소방·전기·위험물 개별법, 수정 전 원본 시트 보존. 규모 구간만으로 일괄 판정 금지. 조문·수치는 현행 법령 대조 필요.",
-  "file": "files/261130_common_safety_law_checklist_review.xlsx",
-  "type": "XLSX"
- },
- {
-  "no": "SP-0154",
-  "title": "제조업 JSA 위험성평가 (사망사고·SIF 반영)",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "제조",
-  "date": "2026-11-30",
-  "desc": "고위험작업 29종·기인물 33종의 실제 사망사고(SIF 1,134건)에서 뽑은 위험요인·감소대책을 골라 JSA 표 작성. 5×4 자동 등급, 해당없음 삭제, TBM 자동, 누락 점검, 인쇄 미리보기",
-  "link": "tools/jsa-manufacturing.html",
-  "type": "웹도구"
- },
- {
-  "no": "SP-0153",
-  "title": "건설업 JSA 위험성평가 (사망사고·SIF 반영)",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "건설",
-  "date": "2026-11-30",
-  "desc": "공종 32종·기인물 37종의 실제 사망사고(SIF 2,574건)에서 뽑은 위험요인·감소대책을 골라 JSA 표 작성. 5×4 자동 등급, 해당없음 삭제, TBM 자동, 누락 점검, 인쇄 미리보기",
-  "link": "tools/jsa-construction.html",
-  "type": "웹도구"
- },
- {
-  "no": "SP-0152",
-  "title": "JSA 위험성평가 웹도구 사용법",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "공통",
-  "date": "2026-11-30",
-  "desc": "제조·건설 JSA 웹도구 사용 순서 8단계, 5×4 위험성 기준, 화면 따라하기, 자주 묻는 질문 (3쪽)",
-  "file": "files/261130_common_jsa_tool_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0151",
-  "title": "제조업 JSA 작성사례 — 사출성형기 금형 교체·지게차 상차",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "제조",
-  "date": "2026-11-30",
-  "desc": "가상 사업장 작성 예시: LOTO 포함 비정형 작업 6단계, 지게차 상차 4단계, TBM·누락 점검·서명란 (2쪽)",
-  "file": "files/261130_manufacturing_jsa_example.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0150",
-  "title": "건설업 JSA 작성사례 — 지붕 판넬 교체·외부 강관비계",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "건설",
-  "date": "2026-11-30",
-  "desc": "가상 현장 작성 예시: 지붕 판넬 교체 6단계(선라이트 추락 예방), 외부비계 3단계, TBM·누락 점검·서명란 (2쪽)",
-  "file": "files/261130_construction_jsa_example.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0148",
-  "title": "안전보건표지 근로자교육",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-11-28",
-  "desc": "금지·경고·지시·안내 표지의 의미와 현장 적용 근로자 교육 (34쪽, 공단 자료 출처·공공누리 표시)",
-  "file": "files/261128_common_safety_signs_worker_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0124",
-  "title": "제조업 안전기준 보강교육 — 방폭·밀폐공간·분진",
-  "category": "공종 · 작업별 교육",
-  "industry": "제조",
-  "date": "2026-11-22",
-  "desc": "방폭 설비, 밀폐공간 작업, 분진 폭발 예방 보강교육 (12쪽)",
-  "file": "files/261122_manufacturing_explosion_confined_dust_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0123",
-  "title": "기계설비 방호장치 점검교육",
-  "category": "공종 · 작업별 교육",
-  "industry": "공통",
-  "date": "2026-11-22",
-  "desc": "기계설비 방호장치 종류와 작업 전 점검 요령 (18쪽)",
-  "file": "files/261122_machine_guard_inspection_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0122",
-  "title": "근로자대표 안전보건 훈시 교육자료 (60분)",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-11-22",
-  "desc": "근로자대표가 진행하는 60분 안전보건 훈시용 자료 — 작업중지·정비 시 잠금 등",
-  "file": "files/261122_worker_rep_safety_talk_60min.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0110",
-  "title": "위험성평가 지침 개정 전후 비교",
-  "category": "중처법 · 법규 교육",
-  "industry": "공통",
-  "date": "2026-11-21",
-  "desc": "사업장 위험성평가에 관한 지침 개정 전후 주요 변경사항 비교 (14쪽). 현행 고시 대조 필요",
-  "file": "files/261121_common_risk_guideline_before_after.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0109",
-  "title": "안전관리자 필수 안전보건자료집",
-  "category": "안전보건관리체계 교육",
-  "industry": "공통",
-  "date": "2026-11-21",
-  "desc": "안전관리자가 자주 쓰는 법령·서식·교육자료 바로가기 모음 (26쪽)",
-  "file": "files/261121_common_safety_manager_essential_materials.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0093",
-  "title": "건설현장 추락 중심 안전보건교육 (사고사례 추가판)",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-11-15",
-  "desc": "건설현장 추락재해 사고사례와 예방대책 근로자 교육 (13쪽)",
-  "file": "files/261115_construction_fall_focused_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0092",
-  "title": "근로자 안전보건교육 — 다시는 반복하지 않기",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-11-15",
-  "desc": "반복 재해 예방, 위험 발견·개선 제안 실천형 근로자 교육 (18쪽)",
-  "file": "files/261115_worker_edu_never_again.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0094",
-  "title": "도급업체 안전관리 (건설)",
-  "category": "안전보건관리체계 교육",
-  "industry": "건설",
-  "date": "2026-11-16",
-  "desc": "건설업 도급·하도급 안전관리, 연계법령, 점검표 (18쪽)",
-  "file": "files/261116_contractor_safety_construction.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0082",
-  "title": "관리감독자 교육 — 안전은 내 업무 (건설)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-11-04",
-  "desc": "건설업 관리감독자의 직무와 작업 전 확인사항 (46쪽)",
-  "file": "files/261104_supervisor_edu_construction.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0081",
-  "title": "관리감독자 교육 — 안전은 내 업무 (제조)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-11-04",
-  "desc": "제조업 관리감독자의 직무와 작업 전 확인사항 (48쪽)",
-  "file": "files/261104_supervisor_edu_manufacturing.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0084",
-  "title": "건설업 발주자 — 안전보건대장·유해위험방지계획서·안전관리계획서",
-  "category": "유해위험방지계획서",
-  "industry": "건설",
-  "date": "2026-11-05",
-  "desc": "발주자 단계별 안전보건대장과 계획서 대상·작성 흐름 (36쪽). 금액 기준은 현행 법령 대조 필요",
-  "file": "files/261105_construction_owner_ledger_plans.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0083",
-  "title": "제조업 유해위험방지계획서 작성 흐름도와 심사 내용",
-  "category": "유해위험방지계획서",
-  "industry": "제조",
-  "date": "2026-11-05",
-  "desc": "제조업 계획서 작성 흐름과 공단 심사 항목 (21쪽)",
-  "file": "files/261105_manufacturing_hpp_flow_review.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0139",
-  "title": "제조업 유해위험방지계획서 컨설팅 작성 실무매뉴얼",
-  "category": "유해위험방지계획서",
-  "industry": "제조",
-  "date": "2026-11-24",
-  "desc": "제조업 계획서 컨설팅 관점의 작성 실무 (44쪽)",
-  "file": "files/261124_manufacturing_hpp_consulting_manual.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0138",
-  "title": "제조업 유해위험방지계획서 절차별 실무가이드",
-  "category": "유해위험방지계획서",
-  "industry": "제조",
-  "date": "2026-11-24",
-  "desc": "대상 판단부터 제출·확인까지 절차별 실무 (32쪽)",
-  "file": "files/261124_manufacturing_hpp_step_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0137",
-  "title": "건설업 유해위험방지계획서 절차별 실무가이드",
-  "category": "유해위험방지계획서",
-  "industry": "건설",
-  "date": "2026-11-24",
-  "desc": "대상 판단부터 제출·확인까지 절차별 실무 (35쪽)",
-  "file": "files/261124_construction_hpp_step_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0136",
-  "title": "제조업 유해위험방지계획서 — 심사자 관점 실무",
-  "category": "유해위험방지계획서",
-  "industry": "제조",
-  "date": "2026-11-24",
-  "desc": "심사자가 보는 보완 요구 포인트와 작성 요령 (32쪽)",
-  "file": "files/261124_manufacturing_hpp_reviewer_view.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0135",
-  "title": "건설업 유해위험방지계획서 — 심사자 관점 실무",
-  "category": "유해위험방지계획서",
-  "industry": "건설",
-  "date": "2026-11-24",
-  "desc": "심사자가 보는 보완 요구 포인트와 작성 요령 (31쪽)",
-  "file": "files/261124_construction_hpp_reviewer_view.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0121",
-  "title": "안전보건규칙 기계·기구 기본수칙 만화교육 (샘플)",
-  "category": "공종 · 작업별 교육",
-  "industry": "공통",
-  "date": "2026-11-22",
-  "desc": "공단 만화 삽화로 보는 기계·기구 기본수칙 (8쪽 샘플)",
-  "file": "files/261122_common_machine_rules_cartoon.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0120",
-  "title": "안전보건규칙 추락·붕괴 만화교육 (건설 샘플)",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-11-22",
-  "desc": "공단 만화 삽화로 보는 추락·붕괴 예방 수칙 (12쪽 샘플)",
-  "file": "files/261122_construction_fall_collapse_cartoon.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0119",
-  "title": "안전보건규칙 기계 방호 만화교육 (제조 샘플)",
-  "category": "공종 · 작업별 교육",
-  "industry": "제조",
-  "date": "2026-11-22",
-  "desc": "공단 만화 삽화로 보는 기계 방호 수칙 (9쪽 샘플)",
-  "file": "files/261122_manufacturing_machine_guard_cartoon.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0118",
-  "title": "업종별 중대재해 손실액 (샘플)",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-11-22",
-  "desc": "업종별 중대재해 발생 시 손실 규모 요약 (6쪽 샘플)",
-  "file": "files/261122_common_industry_loss_sample.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0117",
-  "title": "건설 안전보건관리체계·위험성평가 (샘플)",
-  "category": "안전보건관리체계 교육",
-  "industry": "건설",
-  "date": "2026-11-22",
-  "desc": "건설현장 안전보건관리체계와 위험성평가 요약 (6쪽 샘플)",
-  "file": "files/261122_construction_system_risk_sample.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0116",
-  "title": "제조 중대재해 기업 손실금액 (샘플)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-11-22",
-  "desc": "제조업 중대재해 발생 시 기업 손실금액 요약 (6쪽 샘플)",
-  "file": "files/261122_manufacturing_loss_amount_sample.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0064",
-  "title": "2026년 1월 정기안전보건교육 — 산업안전보건법",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(1월): 산업안전보건법 주요 내용, 근로자 권리·의무, 작업중지권",
-  "file": "files/2610_regular_edu_01_law.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0063",
-  "title": "2026년 2월 정기안전보건교육 — 위험성평가",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(2월): 위험성평가 절차와 근로자 참여",
-  "file": "files/2610_regular_edu_02_risk.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0062",
-  "title": "2026년 3월 정기안전보건교육 — 화재·폭발 대피",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(3월): 화재·폭발 사고 시 대피 요령",
-  "file": "files/2610_regular_edu_03_fire.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0061",
-  "title": "2026년 4월 정기안전보건교육 — 봄철 춘곤증 예방",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(4월): 봄철 춘곤증과 졸음 재해 예방",
-  "file": "files/2610_regular_edu_04_spring.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0060",
-  "title": "2026년 5월 정기안전보건교육 — 유해·위험 작업환경",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(5월): 유해·위험 작업환경 관리",
-  "file": "files/2610_regular_edu_05_environment.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0059",
-  "title": "2026년 6월 정기안전보건교육 — 직장 내 괴롭힘 예방",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(6월): 직장 내 괴롭힘 예방 및 관리",
-  "file": "files/2610_regular_edu_06_harassment.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0058",
-  "title": "2026년 7월 정기안전보건교육 — 폭염·여름철 건강관리",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(7월): 폭염 온열질환 예방과 여름철 건강관리",
-  "file": "files/2610_regular_edu_07_heat.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0057",
-  "title": "2026년 8월 정기안전보건교육 — 전기감전재해 예방",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(8월): 전기 감전재해 예방",
-  "file": "files/2610_regular_edu_08_electric.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0056",
-  "title": "2026년 9월 정기안전보건교육 — 보호구 종류·착용요령",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(9월): 보호구의 종류와 올바른 착용요령",
-  "file": "files/2610_regular_edu_09_ppe.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0055",
-  "title": "2026년 10월 정기안전보건교육 — 직무스트레스 예방",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-30",
-  "desc": "근로자 정기교육 월별 교안(10월): 직무스트레스 예방",
-  "file": "files/2610_regular_edu_10_stress.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0054",
-  "title": "11월 정기안전보건교육 — 건설업",
-  "category": "정기 안전보건교육",
-  "industry": "건설",
-  "date": "2026-10-30",
-  "desc": "건설업 11월 정기안전보건교육 교안 (50쪽)",
-  "file": "files/2610_regular_edu_11_construction.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0050",
-  "title": "2026년 11월 안전보건교육 — 화재예방",
-  "category": "정기 안전보건교육",
-  "industry": "공통",
-  "date": "2026-10-22",
-  "desc": "겨울철 대비 화재예방 교육 교안 (30쪽)",
-  "file": "files/2610_edu_11_fire_prevention.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0073",
-  "title": "건설안전교육 01 — 철골공사",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "철골공사 추락·낙하 위험과 안전대책 근로자 교육",
-  "file": "files/2610_construction_edu_01_steel.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0072",
-  "title": "건설안전교육 02 — 사다리작업",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "사다리작업 추락 위험과 안전수칙 근로자 교육",
-  "file": "files/2610_construction_edu_02_ladder.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0071",
-  "title": "건설안전교육 03 — 고소작업대",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "고소작업대 끼임·전도·추락 위험과 안전수칙 근로자 교육",
-  "file": "files/2610_construction_edu_03_aerial_lift.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0070",
-  "title": "건설안전교육 04 — 지붕작업",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "지붕작업 채광창·선라이트 추락 위험과 안전대책 근로자 교육",
-  "file": "files/2610_construction_edu_04_roof.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0069",
-  "title": "건설안전교육 05 — 비계작업",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "비계 조립·해체·사용 시 추락 위험과 안전대책 근로자 교육",
-  "file": "files/2610_construction_edu_05_scaffold.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0068",
-  "title": "건설안전교육 06 — 개구부·단부",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "개구부·단부 추락 위험과 덮개·안전난간 설치 근로자 교육",
-  "file": "files/2610_construction_edu_06_opening.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0067",
-  "title": "건설안전교육 07 — 건설장비",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "건설장비 충돌·전도·끼임 위험과 안전수칙 근로자 교육",
-  "file": "files/2610_construction_edu_07_equipment.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0066",
-  "title": "건설안전교육 08 — 화재·폭발",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "용접·용단 등 화기작업 화재·폭발 예방 근로자 교육",
-  "file": "files/2610_construction_edu_08_fire.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0065",
-  "title": "건설안전교육 10 — 12대 기인물 위험성평가",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-10-31",
-  "desc": "건설현장 12대 기인물별 위험성평가 근로자 교육",
-  "file": "files/2610_construction_edu_10_risk.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0053",
-  "title": "건설현장 근로자 안전보건교육 (102쪽)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-10-28",
-  "desc": "건설현장 근로자 대상 종합 안전보건교육 교안",
-  "file": "files/2610_construction_worker_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0052",
-  "title": "제조현장 근로자 안전보건교육 (106쪽)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-10-28",
-  "desc": "제조현장 근로자 대상 종합 안전보건교육 교안",
-  "file": "files/2610_manufacturing_worker_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0049",
-  "title": "건설·제조 안전보건관리의 주요내용",
-  "category": "안전보건관리체계 교육",
-  "industry": "공통",
-  "date": "2026-10-22",
-  "desc": "건설업·제조업 안전보건관리 주요 내용 요약 (15쪽)",
-  "file": "files/2610_safety_management_basics.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0048",
-  "title": "산업재해 예방 안전실무 종합교육",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-10-22",
-  "desc": "5대 재해(추락·끼임·낙하·화재 등) 예방 안전실무 핵심정리 (13쪽)",
-  "file": "files/2610_accident_prevention_course.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0047",
-  "title": "건설업 관리자 안전보건 이행서류 가이드",
-  "category": "안전보건관리체계 교육",
-  "industry": "건설",
-  "date": "2026-10-22",
-  "desc": "건설업 관리자가 갖춰야 할 안전보건 이행서류 안내 (39쪽). 요율·통계는 현행 기준 확인 필요",
-  "file": "files/2610_construction_manager_docs_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0046",
-  "title": "제조업 관리자 안전보건 이행서류 가이드",
-  "category": "안전보건관리체계 교육",
-  "industry": "제조",
-  "date": "2026-10-22",
-  "desc": "제조업 관리자가 갖춰야 할 안전보건 이행서류 안내 (36쪽). 과태료 금액은 현행 기준 확인 필요",
-  "file": "files/2610_manufacturing_manager_docs_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0147",
-  "title": "2027 안전보건 연간 사업계획서 — 제조업 (엑셀 서식)",
-  "category": "점검표 · 서식",
-  "industry": "제조",
-  "date": "2026-11-28",
-  "desc": "14개 시트: 목표(KPI)·경영방침·조직, 법정의무 체크리스트 30항목, 중처법 9개 호 이행, 월별 안전·보건계획(○→● 입력 시 이행률 자동), 교육계획(반기 6h/12h), 위험성평가 공정 예시(위험도 자동), 안전검사 차기일 자동, 예산·비상대응·반기점검. 노란 칸 입력. 조문은 현행 법령 대조 필요.",
-  "file": "files/261128_manufacturing_2027_safety_annual_plan.xlsx",
-  "type": "XLSX"
- },
- {
-  "no": "SP-0146",
-  "title": "2027 안전보건 연간 사업계획서 — 건설업 (엑셀 서식)",
-  "category": "점검표 · 서식",
-  "industry": "건설",
-  "date": "2026-11-28",
-  "desc": "14개 시트: 목표·방침·조직, 법정의무 체크리스트 26항목, 중처법 이행, 월별 안전·보건계획(이행률 자동), 교육계획(기초교육 4h 포함), 공종별 위험성평가 예시, 계획서 대상 1차 판정·산업안전보건관리비 계산(요율은 고시 확인 입력), 예산·비상대응·반기점검. 조문은 현행 법령 대조 필요.",
-  "file": "files/261128_construction_2027_safety_annual_plan.xlsx",
-  "type": "XLSX"
- },
- {
-  "no": "SP-0145",
-  "title": "2027 안전보건 연간계획 발표자료 — 제조업 (56쪽)",
-  "category": "안전보건관리체계 교육",
-  "industry": "제조",
-  "date": "2026-11-28",
-  "desc": "방침·KPI·조직, 산업안전보건위원회, 법정의무, 2026~2028 법령 변화(위험성평가 과태료 2027.1.1), 중처법 9개 호, 위험성평가 절차·예시, 교육, 기계·설비 10대 안전기준, 보건·월별 일정·예산·비상대응. 참고용, 현행 법령 대조 필요.",
-  "file": "files/261128_manufacturing_2027_safety_annual_plan.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0144",
-  "title": "2027 안전보건 연간계획 발표자료 — 건설업 (56쪽)",
-  "category": "안전보건관리체계 교육",
-  "industry": "건설",
-  "date": "2026-11-28",
-  "desc": "방침·KPI·조직, 도급 체계·협력업체 평가, 법정의무, 법령 변화(위험성평가 과태료 50억 이상 현장 2027.1.1), 중처법 9개 호, 공종별 위험성평가, 교육, 추락 등 10대 안전기준, 계절별 대응·작업계획서 13종·예산. 참고용, 현행 법령 대조 필요.",
-  "file": "files/261128_construction_2027_safety_annual_plan.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0140",
-  "title": "화학물질 위험성평가 기록부 (입력·자동판정·인쇄)",
-  "category": "화학물질 위험성평가",
-  "industry": "공통",
-  "date": "2026-11-26",
-  "desc": "공정·화학물질을 넣으면 노출수준×유해성으로 위험도를 바로 계산하고 관리기준·감소대책·결재란과 함께 인쇄합니다. 노출기준 722종 내장, CSV 저장",
-  "link": "tools/chemical-risk.html",
-  "type": "웹도구"
- },
- {
-  "no": "SP-0143",
-  "title": "건설공사 안전관리 업무절차 (설계발주 전 ~ 준공 전 흐름도)",
-  "category": "점검표 · 서식",
-  "industry": "건설",
-  "date": "2026-11-27",
-  "desc": "설계사·설계감독·시공사·공사감독(감리)별 업무 흐름, 산안법·건진법 발주자 의무사항, 사고 발생 시 신고 절차(CSI·고용노동부), 업무별 벌칙 기준을 한 장으로 정리한 그림. 법령 수치는 현행 법령과 대조 필요.",
-  "file": "files/261127_construction_safety_procedure_poster.jpg",
-  "type": "JPG"
- },
- {
-  "no": "SP-0142",
-  "title": "건설장비 작업계획서 · 작업 시작 전 점검표 (40종)",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "건설",
-  "date": "2026-11-27",
-  "desc": "하역운반·건설기계·양중·굴착·탑승 장비별 작업 시작 전 점검표와 차량계 장비 작업계획서(목차 바로가기, D.B 자동 입력). 엑셀 원본, 사진 압축으로 용량 축소(9.7MB → 4.5MB).",
-  "file": "files/261127_construction_equipment_plan_check.xlsx",
-  "type": "XLSX"
- },
- {
-  "no": "SP-0074",
-  "title": "산업현장 대형재해 안전보건법규 요약보고 (2026.11 개정판)",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-03",
-  "desc": "최근 대형재해 사례와 관련 안전보건법규 요약 (58쪽, 보도된 사고 사례 포함)",
-  "file": "files/2611_major_disaster_law_summary.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0095",
-  "title": "협력업체 사망사고 – 원청 책임 사례분석 (업데이트판)",
-  "category": "중대재해처벌법 판례집",
-  "industry": "공통",
-  "date": "2026-11-17",
-  "desc": "협력업체 사망사고가 원청에 미치는 영향과 사례 업데이트 (57쪽)",
-  "file": "files/2611_contractor_fatality_cases_update.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0045",
-  "title": "고용노동부 보도자료 – 2026년 3분기 재해조사대상 사망사고 현황",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-10-20",
-  "desc": "3분기 재해조사대상 사망사고 발생 현황 통계 (고용노동부 보도자료 원문)",
-  "file": "files/2610_moel_press_q3_fatality_stats.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0003",
-  "title": "1인 안전관리자 법정 실무 서식집",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-10-04",
-  "desc": "1인 안전관리자가 쓰는 법정 실무 서식 모음 (98쪽)",
-  "file": "files/2610_solo_manager_forms.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0002",
-  "title": "관리자 최소시간 체크리스트",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-10-04",
-  "desc": "관리자가 최소 시간으로 확인할 핵심 점검 항목 (5쪽)",
-  "file": "files/2610_manager_min_time_checklist.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0108",
-  "title": "산업안전보건법 · 중대재해처벌법 핵심정리 (교육용 PPT)",
-  "category": "중처법 · 법규 교육",
-  "industry": "공통",
-  "date": "2026-11-21",
-  "desc": "두 법 비교, 역할 체계, 산안법 공통 의무, 중처법 9개 항목, 2026년 변동사항 12장. 2026.11 기준, 현행 조문 대조 필요.",
-  "file": "files/261121_common_sanan_jungcheo_summary.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0107",
-  "title": "안전경영책임계획 – 산안법 · 중처법 연계안",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-21",
-  "desc": "공공기관 안전경영책임계획 목차 9개 항목별 연계 조문 · 작성 내용 · 증빙, 연간 일정.",
-  "file": "files/261121_common_safety_plan_link.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0090",
-  "title": "비상대응 시나리오 ① 안전사고",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-11-12",
-  "desc": "안전사고 발생 시 신고·구호·보고 단계별 비상대응 시나리오 (PPT를 PDF로 변환)",
-  "file": "files/2611_emergency_01_accident.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0089",
-  "title": "비상대응 시나리오 ② 화재·폭발",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-11-12",
-  "desc": "화재·폭발 상황 비상대응 시나리오 (PPT를 PDF로 변환)",
-  "file": "files/2611_emergency_02_fire.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0088",
-  "title": "비상대응 시나리오 ③ 톨루엔 누출·화재",
-  "category": "점검표 · 서식",
-  "industry": "제조",
-  "date": "2026-11-12",
-  "desc": "화학물질(톨루엔) 누출·화재 비상대응 시나리오 (PPT를 PDF로 변환)",
-  "file": "files/2611_emergency_03_toluene.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0087",
-  "title": "비상대응 시나리오 ④ 현장 추락",
-  "category": "점검표 · 서식",
-  "industry": "건설",
-  "date": "2026-11-12",
-  "desc": "건설현장 추락사고 비상대응 시나리오 (PPT를 PDF로 변환)",
-  "file": "files/2611_emergency_04_fall.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0086",
-  "title": "비상대응 시나리오 ⑤ 끼임",
-  "category": "점검표 · 서식",
-  "industry": "제조",
-  "date": "2026-11-12",
-  "desc": "제조업 끼임사고 비상대응 시나리오 (PPT를 PDF로 변환)",
-  "file": "files/2611_emergency_05_caught.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0091",
-  "title": "중대재해 기관별 대응 준비서류",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-13",
-  "desc": "중대재해 발생 시 노동부·경찰·공단 등 기관별 대응과 준비서류 (PPT를 PDF로 변환)",
-  "file": "files/2611_serious_accident_agency_docs.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0099",
-  "title": "안전관련기관 사망사고와 중처법 적용",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-18",
-  "desc": "공공·안전관련기관 사망사고와 중대재해처벌법 적용 (PPT를 PDF로 변환)",
-  "file": "files/2611_safety_agency_fatality.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0098",
-  "title": "관리감독자 중처법 처벌사례 50장",
-  "category": "중처법 · 법규 교육",
-  "industry": "공통",
-  "date": "2026-11-18",
-  "desc": "관리감독자 대상 처벌사례 중심 교육자료 (PPT를 PDF로 변환)",
-  "file": "files/2611_supervisor_penalty_cases_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0097",
-  "title": "관리감독자 중대재해처벌법 교육자료 50장 (제조)",
-  "category": "중처법 · 법규 교육",
-  "industry": "제조",
-  "date": "2026-11-18",
-  "desc": "제조업 관리감독자 교육용 (PPT를 PDF로 변환)",
-  "file": "files/2611_supervisor_edu_manufacturing_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0096",
-  "title": "관리감독자 중대재해처벌법 교육자료 50장 (건설)",
-  "category": "중처법 · 법규 교육",
-  "industry": "건설",
-  "date": "2026-11-18",
-  "desc": "건설업 관리감독자 교육용 (PPT를 PDF로 변환)",
-  "file": "files/2611_supervisor_edu_construction_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0080",
-  "title": "중대재해예방 자율점검 매뉴얼",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-11-04",
-  "desc": "중대재해 예방을 위한 자율점검 매뉴얼 요약 (PPT를 PDF로 변환)",
-  "file": "files/2611_self_check_manual.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0079",
-  "title": "원·하청 협력안전관리 가이드북",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-04",
-  "desc": "원청·하청 협력 안전관리 요약 (PPT를 PDF로 변환)",
-  "file": "files/2611_subcontract_guidebook.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0078",
-  "title": "중대산업재해 대응절차서",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-04",
-  "desc": "중대산업재해 발생 시 대응 절차 (PPT를 PDF로 변환)",
-  "file": "files/2611_response_procedure.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0077",
-  "title": "중대재해처벌법 대응실무책임자 과정",
-  "category": "중처법 · 법규 교육",
-  "industry": "공통",
-  "date": "2026-11-04",
-  "desc": "대응 실무책임자 교육 과정 요약 (PPT를 PDF로 변환)",
-  "file": "files/2611_response_officer_course.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0076",
-  "title": "중대재해처벌법 핵심 체크포인트",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-04",
-  "desc": "경영책임자 의무 핵심 점검 사항 (PPT를 PDF로 변환)",
-  "file": "files/2611_key_checkpoints.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0075",
-  "title": "중소기업 안전관리 가이드북",
-  "category": "안전보건관리체계 교육",
-  "industry": "공통",
-  "date": "2026-11-04",
-  "desc": "중소기업 안전관리 기본 가이드 (PPT를 PDF로 변환)",
-  "file": "files/2611_sme_guidebook.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0106",
-  "title": "건설기술진흥법 벌점 · 행정처분 사례 근로자교육",
-  "category": "중처법 · 법규 교육",
-  "industry": "건설",
-  "date": "2026-11-21",
-  "desc": "건진법 벌점·행정처분 사례 중심 근로자 교육 (PPT를 PDF로 변환)",
-  "file": "files/2611_construction_penalty_points.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0105",
-  "title": "사다리 · 말비계 추락예방 교육",
-  "category": "공종 · 작업별 교육",
-  "industry": "공통",
-  "date": "2026-11-20",
-  "desc": "이동식 사다리·말비계 추락예방 교육자료 (PPT를 PDF로 변환)",
-  "file": "files/2611_ladder_fall_prevention.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0104",
-  "title": "산업재해 최신 법령 교육",
-  "category": "중처법 · 법규 교육",
-  "industry": "공통",
-  "date": "2026-11-20",
-  "desc": "최근 개정 법령 중심 교육자료 (PPT를 PDF로 변환)",
-  "file": "files/2611_latest_law_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0103",
-  "title": "안전작업허가(PTW) 운영 실무 (제조)",
-  "category": "점검표 · 서식",
-  "industry": "제조",
-  "date": "2026-11-20",
-  "desc": "제조업 안전작업허가제 운영 방법 (PPT를 PDF로 변환)",
-  "file": "files/2611_ptw_manufacturing.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0102",
-  "title": "사전작업허가제(PTW) 운영 실무 (건설)",
-  "category": "점검표 · 서식",
-  "industry": "건설",
-  "date": "2026-11-20",
-  "desc": "건설현장 사전작업허가제 운영 방법 (PPT를 PDF로 변환)",
-  "file": "files/2611_ptw_construction.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0101",
-  "title": "공사관계자 안전업무 가이드북 핵심정리",
-  "category": "안전보건관리체계 교육",
-  "industry": "건설",
-  "date": "2026-11-19",
-  "desc": "발주·설계·시공·감리 관계자별 안전업무 요약 (PPT를 PDF로 변환)",
-  "file": "files/2611_construction_guidebook.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0100",
-  "title": "산업재해 · 안전보건 정기 업데이트",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-19",
-  "desc": "최근 산업재해·법령 동향 정기 정리 (PPT를 PDF로 변환)",
-  "file": "files/2611_periodic_update.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0085",
-  "title": "도급업체 안전관리 (제조)",
-  "category": "법령 · 중처법",
-  "industry": "제조",
-  "date": "2026-11-09",
-  "desc": "제조업 도급·수급업체 안전관리 (PPT를 PDF로 변환)",
-  "file": "files/2611_contractor_safety_manufacturing.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0001",
-  "title": "1인 안전관리자 중대재해예방 교육자료",
-  "category": "안전보건관리체계 교육",
-  "industry": "공통",
-  "date": "2026-10-03",
-  "desc": "1인 안전관리자용 중대재해 예방 교육 (PPT를 PDF로 변환)",
-  "file": "files/2610_solo_manager_edu.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0038",
-  "title": "특별교육 1. 고압실작업 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_01.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0037",
-  "title": "특별교육 2. 가스용접용단 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_02.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0036",
-  "title": "특별교육 3. 밀폐장소용접 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_03.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0035",
-  "title": "특별교육 4. 위험물취급 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_04.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0034",
-  "title": "특별교육 5. 가스발생장치 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_05.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0033",
-  "title": "특별교육 6. 반응기교반기 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_06.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0032",
-  "title": "특별교육 7. 화학설비탱크내작업 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_07.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0031",
-  "title": "특별교육 8. 호퍼저장탱크 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_08.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0030",
-  "title": "특별교육 9. 건조설비 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_09.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0029",
-  "title": "특별교육 12. 목재가공기계 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_12.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0028",
-  "title": "특별교육 15. 건설용리프트곤돌라 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_15.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0027",
-  "title": "특별교육 16. 주물단조 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_16.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0026",
-  "title": "특별교육 18. 콘크리트파쇄기 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_18.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0025",
-  "title": "특별교육 19. 지반굴착 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_19.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0024",
-  "title": "특별교육 20. 흙막이지보공 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_20.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0023",
-  "title": "특별교육 21. 터널굴착 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_21.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0022",
-  "title": "특별교육 22. 암석굴착 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_22.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0021",
-  "title": "특별교육 23. 2m 이상 적재해체 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_23.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0020",
-  "title": "특별교육 24. 선박하역 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_24.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0019",
-  "title": "특별교육 25. 거푸집동바리 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_25.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0018",
-  "title": "특별교육 26. 비계조립해체 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_26.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0017",
-  "title": "특별교육 27. 철골조립해체 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_27.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0016",
-  "title": "특별교육 28. 목조건축물 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_28.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0015",
-  "title": "특별교육 29. 콘크리트구조물해체 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_29.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0014",
-  "title": "특별교육 30. 타워크레인설치해체 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_30.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0013",
-  "title": "특별교육 31. 보일러 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_31.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0012",
-  "title": "특별교육 32. 압력용기 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_32.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0011",
-  "title": "특별교육 35. 관리대상유해물질 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_35.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0010",
-  "title": "특별교육 36. 로봇작업 교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_36.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0009",
-  "title": "특별교육 37. 석면해체제거 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_37.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0008",
-  "title": "특별교육 39. 타워크레인신호 교안",
-  "category": "특별교육",
-  "industry": "건설",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_39.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0007",
-  "title": "특별교육 밀폐공간 통합교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_confined.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0006",
-  "title": "특별교육 크레인 통합교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_crane.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0005",
-  "title": "특별교육 프레스 통합교안",
-  "category": "특별교육",
-  "industry": "제조",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_press.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0004",
-  "title": "특별교육 하역운반기계 통합교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-17",
-  "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_handling.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0043",
-  "title": "특별교육 공통내용 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-18",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_00.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0042",
-  "title": "특별교육 10. 집재장치 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-18",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_10.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0041",
-  "title": "특별교육 17. 정전활선작업 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-18",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_17.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0040",
-  "title": "특별교육 33. 방사선업무 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-18",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_33.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0039",
-  "title": "특별교육 38. 화재위험작업 교안",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-18",
-  "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_38.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0044",
-  "title": "특별교육 대상 작업순서 · 위험성평가 (39종)",
-  "category": "특별교육",
-  "industry": "공통",
-  "date": "2026-10-19",
-  "desc": "39개 대상 작업별 작업순서·유해위험요인·안전점검·위험성평가 요약 (PPT를 PDF로 변환)",
-  "file": "files/2610_special_39_risk.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0051",
-  "title": "1인 안전관리자 법정 주기 업무 캘린더 (2026 개정 반영)",
-  "category": "점검표 · 서식",
-  "industry": "공통",
-  "date": "2026-10-25",
-  "desc": "일·월·분기·반기·연 주기별 법정 업무와 증빙 정리 (공통·제조·건설) (PPT를 PDF로 변환)",
-  "file": "files/2610_solo_manager_calendar.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0115",
-  "title": "유해위험기계 안전인증·자율안전확인 (제조업 50장)",
-  "category": "공종 · 작업별 교육",
-  "industry": "제조",
-  "date": "2026-11-22",
-  "desc": "안전인증·자율안전확인신고·안전검사 비교, 프레스·크레인·연삭기·로봇 등 기계별 위험성 예방대책 (PPT를 PDF로 변환)",
-  "file": "files/261122_manufacturing_certification_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0114",
-  "title": "건설장비·가설기자재 안전인증·자율안전확인 (건설업 50장)",
-  "category": "공종 · 작업별 교육",
-  "industry": "건설",
-  "date": "2026-11-22",
-  "desc": "장비 반입 관리, 타워크레인·리프트·고소작업대·비계·안전대 등 위험성 예방대책 (PPT를 PDF로 변환)",
-  "file": "files/261122_construction_certification_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0113",
-  "title": "안전 기본수칙과 보건관리 (공통 50장)",
-  "category": "교육자료",
-  "industry": "공통",
-  "date": "2026-11-22",
-  "desc": "기계·기구 기본수칙 + 유해물질·소음·폭염·밀폐공간·근골격계·건강진단 (PPT를 PDF로 변환)",
-  "file": "files/261122_common_health_basics_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0112",
-  "title": "근로자 중심 안전보건교육 (건설업 92장)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-11-22",
-  "desc": "출근부터 무사퇴근까지 9단원 — 항목별 공단 삽화, 장마다 예방대책, 추락·붕괴·양중·장비·감전·화재·질식 사고사례(공단 KEY MESSAGE) (PPT를 PDF로 변환)",
-  "file": "files/261122_construction_worker_centered_92.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0111",
-  "title": "근로자 중심 안전보건교육 (제조업 92장)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-11-22",
-  "desc": "출근부터 무사퇴근까지 9단원 — 항목별 공단 삽화, 장마다 예방대책, 끼임·지게차·크레인·감전·화재·질식 사고사례(공단 KEY MESSAGE) (PPT를 PDF로 변환)",
-  "file": "files/261122_manufacturing_worker_centered_92.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0126",
-  "title": "건설업 산업안전보건관리비 항목별 사용불가 내역 (2026 개정판)",
-  "category": "법령 · 중처법",
-  "industry": "건설",
-  "date": "2026-11-23",
-  "desc": "고용노동부고시 제2025-11호 기준 — 항목별 사용불가 사례·사용가능 예외·한도(20%·15%·5%)·현장 체크리스트, 2026 액상 이온음료 안내 반영 (20장, PPT를 PDF로 변환)",
-  "file": "files/261123_construction_safety_cost_not_allowed_2026.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0125",
-  "title": "고용노동부 사망재해 조사·지적사항·금전제재 (2027 시행 제도 반영)",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-23",
-  "desc": "3개년(2023~2025) 재해조사 사망사고·업종·유형, 과태료·벌금·과징금 구분, 2026 대기업 감독 사례 + 2027 시행(위험성평가 과태료·신고포상금·작업중지 확대·반복 사망 과징금·산안비 확대) 타임라인·점검표 (28장, PPT를 PDF로 변환)",
-  "file": "files/261123_fatality_inspection_sanctions_2027.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0134",
-  "title": "제조업 유해·위험방지계획서 실무 통합 가이드 (v2026.11.24)",
-  "category": "유해위험방지계획서",
-  "industry": "제조",
-  "date": "2026-11-24",
-  "desc": "산안법 제42조·별지 제16호 기준. 대상 판정(13개 업종 300kW·5종 특정설비) → 자료 수집 → 공단 계획서 장별 작성법 → 도면 정합성 → 심사·보완 → 시운전 확인·변경관리 (15쪽). 제출 전 관할 공단 지사 최신 기준 확인 필요.",
-  "file": "files/261124_manufacturing_hazard_prevention_plan_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0133",
-  "title": "건설업 유해·위험방지계획서 실무 통합 가이드 (v2026.11.24)",
-  "category": "유해위험방지계획서",
-  "industry": "건설",
-  "date": "2026-11-24",
-  "desc": "산안법 제42조·별지 제17호·별표 10, 공단 56개 단위작업 코드 기준. 대상 공사 7개 유형 판정 → 현장조사 → 작성 → 공학적 검증 → 제출·심사 → 이행확인, 건진법 안전관리계획서와 구분 (15쪽). 구조계산서를 대신하지 않음.",
-  "file": "files/261124_construction_hazard_prevention_plan_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0132",
-  "title": "안전관리자 서류 목록 (건설현장 · 법적근거 포함)",
-  "category": "점검표 · 서식",
-  "industry": "건설",
-  "date": "2026-11-24",
-  "desc": "산안법 서류 항목별 중점 CHECK-POINT·법적근거 목록과 '당 현장 적용' 시트(착공 전 안전관리계획서·유해위험방지계획서 등). 엑셀 원본. 조문은 현행 법령과 대조 필요.",
-  "file": "files/261124_construction_safety_manager_document_list.xlsx",
-  "type": "XLSX"
- },
- {
-  "no": "SP-0131",
-  "title": "건설업 관리자 법규 준수프로그램 (2026 안전보건 교육 기본서 핵심정리)",
-  "category": "중처법 · 법규 교육",
-  "industry": "건설",
-  "date": "2026-11-24",
-  "desc": "공단 2026 안전보건 교육 기본서(건설업) 요약 + 관리자 교육용 법규 준수프로그램: 직책별 역할, 연간 일정표, 반기 자체점검표, 서류 보존기간, 운영 절차 (28장). 과태료·요율은 현행 법령과 대조 필요.",
-  "file": "files/261124_construction_manager_compliance_program.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0130",
-  "title": "제조업 관리자 법규 준수프로그램 (2026 안전보건 교육 기본서 핵심정리)",
-  "category": "중처법 · 법규 교육",
-  "industry": "제조",
-  "date": "2026-11-24",
-  "desc": "공단 2026 안전보건 교육 기본서(제조업) 요약 + 관리자 교육용 법규 준수프로그램: 담당자 선임, 방호조치·안전검사, 작업환경측정, 유해위험방지계획서·PSM, 연간 일정표, 반기 자체점검표 (28장). 과태료는 현행 법령과 대조 필요.",
-  "file": "files/261124_manufacturing_manager_compliance_program.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0129",
-  "title": "안전보건 교육 기본서 2026 개정판 - 건설업 (안전보건공단 원본)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-11-24",
-  "desc": "안전보건공단 발행 원본(건설업편, 36쪽). 산안법 주요 내용 16개 항목과 중대재해처벌법 주요 내용. 내용 수정 없이 업종별로 분리.",
-  "file": "files/261124_kosha_basic_safety_edu_construction_2026.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0128",
-  "title": "안전보건 교육 기본서 2026 개정판 - 제조업 (안전보건공단 원본)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-11-24",
-  "desc": "안전보건공단 발행 원본(제조업편, 48쪽). 산안법 주요 내용 21개 항목과 중대재해처벌법 주요 내용. 내용 수정 없이 업종별로 분리.",
-  "file": "files/261124_kosha_basic_safety_edu_manufacturing_2026.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0127",
-  "title": "안전보건 현황 공시 - 중견기업 실천 가이드",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-11-24",
-  "desc": "산안법 제10조의2 안전보건 현황 공시 가이드(2026.11, 행정예고 전 안) 정리와 중견기업 실천 방법(21장). 대상 판단, 공시 항목 7가지, 연간 일정, 투자비 분류, 중처법 반기점검 연계, 등록 전 점검표. 확정 고시 발표 시 재확인 필요.",
-  "file": "files/261124_safety_health_disclosure_midsize_guide.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0141",
-  "title": "발주자·시공자 안전서류 흐름 — 작업계획서·작업허가서는 왜 필요한가",
-  "category": "위험성평가 · JSA · 작업계획서",
-  "industry": "건설",
-  "date": "2026-11-27",
-  "desc": "설계발주 전부터 준공 전까지 누가·언제·무엇을·왜 작성하는지 정리. 안전보건대장·안전관리계획서 → 작업계획서 → 작업허가서 → TBM 흐름, 발주자 의무와 사고 발생 시 신고(CSI·고용노동부) (15쪽). 참고용, 현행 법령 대조 필요.",
-  "file": "files/261127_construction_owner_contractor_safety_docs_flow.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0149",
-  "title": "중대재해처벌법 판결 82건이 남긴 약속 — 사고예방과 2027 안전보건관리체계",
-  "category": "중대재해처벌법 판례집",
-  "industry": "공통",
-  "date": "2026-11-29",
-  "desc": "판결 82건 통계와 사례 기록부(개별 42건: 사고 개요·처벌·법원 지적·교훈), 재해유형별 예방대책(공단 삽화), 2027 위험성평가 과태료·반복 사망 과징금·대법원 2026도7102 판단 기준, 책임자 점검표 18항목·관리감독자 10가지·근로자 약속(50장). 조문은 2026.11 기준 요약, 법제처 대조 필요.",
-  "file": "files/261129_sapa82_cases_accident_prevention_2027_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0161",
-  "title": "건설업 산업안전보건관리비 — 계상·사용·감독 대응",
-  "category": "법령 · 중처법",
-  "industry": "건설",
-  "date": "2026-12-03",
-  "desc": "산안비 계상기준·요율·원가계산서 열람 대응 5단계·과태료, 사용 가능 100품목 판정표(가능/조건부/불가), 사용 불가 7원칙과 질의회시 사례 32건, 목적 외 사용 불이익·건진법 안전관리비 구분, 증빙 체크리스트(35장). 회시는 당시 고시 기준이므로 현행 고시 대조 필요.",
-  "file": "files/261203_construction_industrial_safety_cost_inspection_35.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0162",
-  "title": "명예산업안전감독관 — 선임 기준과 업무 방향 (2026.8.1. 개정 반영)",
-  "category": "안전보건관리체계 교육",
-  "industry": "공통",
-  "date": "2026-12-04",
-  "desc": "근로자대표 추천 시 의무 위촉(법 제23조제2항), 추천 유형 1~4호, 제출서류·서식, 임기·해촉, 사내·사외 감독관 업무, 교육·수당·포상·협의회, 사업장 활동계획(50장). 운영규정 예규 제252호 기준. 사업장 규모 제한·감독 참여 원칙 등은 고용노동부 FAQ 원문 대조 필요, 2021 교재 삽화는 출처 표시.",
-  "file": "files/261204_common_honorary_safety_inspector_selection_duties_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0163",
-  "title": "12대 핵심 안전수칙 및 점검표 — 제조업용 (재해통계·사례 반영, 57장)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-12-04",
-  "desc": "추락·부딪힘·끼임·화재·폭발·질식·폭염 12대 수칙, 유형별 점검표, 2023~2026 사고사망 통계, 대형 참사, 최근 사례·감독·판결, 2026~2027 개정 법령(57장). 2026년 수치는 잠정치, 조문·판결·보도 기반 사례는 확인 필요. 삽화는 고용노동부 안전한 일터 프로젝트(2025) 출처 표시.",
-  "file": "files/261204_manufacturing_12_core_safety_rules_stats_cases_57.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0164",
-  "title": "12대 핵심 안전수칙 및 점검표 — 건설업용 (재해통계·사례 반영, 57장)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-12-04",
-  "desc": "추락·부딪힘·끼임·화재·폭발·질식·폭염 12대 수칙, 유형별 점검표(철골 포함), 2023~2026 사고사망 통계, 대형 참사, 최근 추락 사례·감독·판결, 2026~2027 개정 법령(57장). 2026년 수치는 잠정치, 조문·판결·보도 기반 사례는 확인 필요. 삽화는 고용노동부 안전한 일터 프로젝트(2025) 출처 표시.",
-  "file": "files/261204_construction_12_core_safety_rules_stats_cases_57.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0165",
-  "title": "안전점검의 날 행사 PPT — 건설현장용 (사회자 멘트·체크리스트·삽화, 38장)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-12-05",
-  "desc": "안전점검의 날 행사 진행용 PPT: 사회자 멘트, 구역별 점검표, 추락·개구부·벽이음·중장비 사례, 조치·기록·보고 절차, 서명란(38장). 법적 근거 조문은 확인 필요. 삽화·사진은 출처 줄에 표시하며 공공누리 유형은 확인 필요.",
-  "file": "files/261205_construction_safety_inspection_day_ppt_38.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0166",
-  "title": "안전점검의 날 행사 PPT — 제조업 공장용 (사회자 멘트·체크리스트·LOTO, 32장)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-12-05",
-  "desc": "안전점검의 날 행사 진행용 PPT: 사회자 멘트, 방호장치·LOTO 점검, 전기·화재·화학물질 체크리스트, 조치·기록·보고 절차, 서명란(32장). 법적 근거 조문은 확인 필요. 삽화·사진은 출처 줄에 표시하며 공공누리 유형은 확인 필요.",
-  "file": "files/261205_manufacturing_safety_inspection_day_ppt_32.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0167",
-  "title": "신입 건설 안전관리자가 겪는 현실 — 6가지 현실·우수사례 사진·12대 핵심 안전수칙·법규 (건설, 40장)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-12-06",
-  "desc": "신입 안전관리자의 6가지 현실과 대응 요령, 현장 우수사례 사진 106장(추락·계단·낙하·전기·기계·굴착 등), 12대 핵심 안전수칙 법규 근거(건설업용), 법령 시행본 기준일(40장). 조문·시행일·수치는 법제처 현행 조문 확인 필요, 사진 출처·공공누리 유형 확인 필요.",
-  "file": "files/261206_common_new_safety_manager_reality_photos_law_40.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0168",
-  "title": "신입 제조업 안전관리자가 겪는 현실 — 6가지 현실·기계 방호·위험기계(안전인증·자율안전확인·안전검사)·지게차 크레인 컨베이어·작업계획서·LOTO (제조, 39장)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-12-06",
-  "desc": "제조업 신입 안전관리자의 6가지 현실, 제조업 12대 수칙, 위험기계 안전인증·자율안전확인신고·안전검사 대상, 지게차·크레인·컨베이어 중점사항·작업 전 점검·작업계획서·LOTO 7단계(39장). 조문·주기·품목은 법제처 현행 조문 확인 필요, 사진 출처·공공누리 유형 확인 필요.",
-  "file": "files/261206_manufacturing_new_safety_manager_reality_hazard_machines_loto_39.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0169",
-  "title": "제조업 산업안전보건위원회 운영과 중대재해처벌법 반기점검 — 개선 전후·회의록·일지·서명·사진·결과 게시·명예산업안전감독관 (제조, 30장)",
-  "category": "안전보건관리체계 교육",
-  "industry": "제조",
-  "date": "2026-12-06",
-  "desc": "제조업 설치대상(별표 9), 노사 동수 구성, 명예산업안전감독관 위촉 의무(2026.8.1), 2026 개정 반영, 중처법 반기점검 항목과 증빙, 회의 운영·회의록 개선 전후, 안건 작성 예시, 일지·서명부·사진·게시 증빙, 프레스·지게차·LOTO, 법규·증빙 체크리스트(30장). 조문·시행일은 법제처 현행 조문 확인 필요, 삽화 출처·공공누리 유형 확인 필요.",
-  "file": "files/261206_manufacturing_safety_committee_semiannual_check_before_after_30.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0170",
-  "title": "건설업 노사협의체·산업안전보건위원회와 중대재해처벌법 반기점검 — 개선 전후·회의록·일지·서명·사진·결과 게시·명예산업안전감독관 (건설, 30장)",
-  "category": "안전보건관리체계 교육",
-  "industry": "건설",
-  "date": "2026-12-06",
-  "desc": "건설업 설치기준(120억원)과 노사협의체 비교·구성, 명예산업안전감독관 위촉 의무(2026.8.1), 2026 개정 반영, 중처법 반기점검 항목과 증빙, 회의 운영·회의록 개선 전후, 안건 작성 예시, 일지·서명부·사진·게시 증빙, 개구부·안전대·타워크레인, 법규·증빙 체크리스트(30장). 조문·시행일은 법제처 현행 조문 확인 필요, 삽화 출처·공공누리 유형 확인 필요.",
-  "file": "files/261206_construction_labor_management_council_semiannual_check_before_after_30.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0171",
-  "title": "고용노동부·지자체 불시감독 대응 전략 — 노동감독관 직무집행법 2026.12.8 시행·보도 링크·준비서류 17종·제조업/건설업/30인 미만 (공통, 25장)",
-  "category": "법령 · 중처법",
-  "industry": "공통",
-  "date": "2026-12-07",
-  "desc": "「노동감독관 직무집행법」 2026.12.8 시행(근로감독관→노동감독관, 73년 만의 지방 위임), 5개 시도 332개소·감독관 30명·2027.4 전국 500여 명, 신문·방송 보도 및 공식자료 원문 링크 7건, 지역별 중점 업종, 지자체 위임 13개 법률과 제외 범위(신고사건·중처법·노조법·파견법), 감독 4단계와 시정기한, 실제 불시점검 사례(6대 지적·09:30 통보 13:30 방문), 감독관 핵심 검증 4가지, 사전 요청 3종·상시 보관 14종 서류, 통보 후 4시간 대응 절차, 제조업·건설업 현장 점검 항목, 게시·비치물, 30인 미만 규모별 의무(25장). 조문·수치는 2026.12 기준 요약이므로 법제처 현행 조문 대조 필요, 위임 13개 법률 목록·시정기한은 관할 지자체 공문 확인 필요.",
-  "file": "files/261207_common_surprise_labor_inspection_response_25.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0172",
-  "title": "안전보건관리체계 구축 실무 — 제조업 (제조, 50장)",
-  "category": "법령 · 중처법",
-  "industry": "제조",
-  "date": "2026-12-08",
-  "desc": "고용노동부 가이드북 7가지 핵심요소, 위험성평가 5단계·결정기법 4가지, 중대재해처벌법 시행령 제4조 9가지 의무와 반기 점검·갖출 서류, 사출성형기 끼임·지게차 부딪힘·클램프 깔림·집수조 질식 사례, 제조 우수사례 2곳, 자가진단 20항목·지원사업·1인 안전관리자 구축 로드맵(50장). 교육시간·선임기준·2026 위험성평가 개정은 현행 법령 대조 필요.",
-  "file": "files/261208_manufacturing_safety_health_management_system_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0173",
-  "title": "안전보건관리체계 구축 실무 — 건설업 (건설, 50장)",
-  "category": "법령 · 중처법",
-  "industry": "건설",
-  "date": "2026-12-08",
-  "desc": "고용노동부 가이드북 7가지 핵심요소, 위험성평가 5단계·결정기법 4가지, 중대재해처벌법 시행령 제4조 9가지 의무와 반기 점검·갖출 서류, 비계·달비계 추락·훅 해지장치 맞음 사례, 건설 우수사례와 근로자 눈높이 위험성 판단 기준표, 자가진단 20항목·지원사업·1인 안전관리자 구축 로드맵(50장). 교육시간·선임기준·2026 위험성평가 개정은 현행 법령 대조 필요.",
-  "file": "files/261208_construction_safety_health_management_system_50.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0174",
-  "title": "3정5S 관리감독자 교육 — 사례 중심 (제조, 30장)",
-  "category": "교육자료",
-  "industry": "제조",
-  "date": "2026-12-08",
-  "desc": "정리(적색표)·정돈(섀도우보드·라인)·청소(청소분담도·청소=점검)·청결·습관화와 정품·정량·정위치, 제조업 정리정돈 불량 재해 사례 6가지(넘어짐·깔림·지게차·끼임·공구 방치·화재), 효과, 관리감독자 일일 플로우·주간 점검표·월간 A~D 평가·코칭 5단계(30장). 안전보건규칙 조문·효과 수치는 원문 확인 필요.",
-  "file": "files/261208_manufacturing_3s5s_supervisor_training_cases_30.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0175",
-  "title": "3정5S 관리감독자 교육 — 사례 중심 (건설, 30장)",
-  "category": "교육자료",
-  "industry": "건설",
-  "date": "2026-12-08",
-  "desc": "정리(적색표)·정돈·청소·청결·습관화와 3정, 건설현장 정리정돈 불량 재해 사례 6가지(불안정 적치·통로 장애물·비계발판 과적·위험물 보관소·진흙 계단·화물차 각재 더미 위 작업), 개선 전후, 관리감독자 일일 플로우·주간 점검표·월간 평가·코칭(30장). 안전보건규칙 조문(제187조 등)은 원문 확인 필요.",
-  "file": "files/261208_construction_3s5s_supervisor_training_cases_30.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0176",
-  "title": "일일 안전뉴스 브리핑 제1호 (2026.12.11, 9쪽)",
-  "category": "최신 안전뉴스",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "하루치 산업안전 뉴스 16건을 법령·제도/통계/감독·점검/사고/지자체·기관동향으로 정리한 브리핑. 노동부 3분기 누적 산재 현황(재해자 118,028명 7.3%↑, 사망 1,564명), 위험성평가 과태료 2027.1.1 시행, 동절기 취약사업장 불시점검, 한화에어로 특별감독 473건, 추락사 기소율 7.3%. 법령 시행일 캘린더 7건, 현장 할 일 5가지, 매체·채널 점검목록 40곳 수록. 조문·시행일·수치는 법제처 원문 확인 필요.",
-  "file": "files/261211_common_daily_safety_news_briefing_no1.pdf",
-  "type": "PDF"
- },
- {
-  "no": "SP-0177",
-  "title": "고용노동부 공식 유튜브 — 작업별 안전수칙 영상",
-  "category": "안전 동영상",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "지게차 작업 안전수칙 등 작업별 안전 영상을 올리는 노동부 공식 채널. TBM·정기교육 도입부 영상으로 활용.",
-  "link": "https://www.youtube.com/@moelkorea",
-  "type": "유튜브"
- },
- {
-  "no": "SP-0178",
-  "title": "안전보건공단 안전문화실천추진단 — 동영상 자료실",
-  "category": "안전 동영상",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "유튜버 긱블 협업 쇼츠(지게차 안전벨트·안전모·끼임사고 방지·오폐수 작업장·온열질환·지붕추락·근골격계), 이과형 협업 쇼츠(질식), 달비계 작업 3대 핵심 안전수칙, 3대 기초안전수칙, 외국인 근로자 화재대피 가이드·안전보건표지 캠페인. 공단이 사업장 교육자료로 활용하라고 안내한 자료.",
-  "link": "https://www.kosha.or.kr/safety1team/tr/reference03.do",
-  "type": "유튜브"
- },
- {
-  "no": "SP-0179",
-  "title": "[쇼츠] 지게차 안전벨트 — 고용노동부·긱블 협업",
-  "category": "안전 동영상",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "노동부가 대국민 안전의식 개선과 산재예방을 위해 인플루언서와 협업해 만든 4편 중 1편. 1분 이내라 TBM 도입부에 바로 사용 가능.",
-  "link": "https://www.youtube.com/shorts/Jx6n6Bh8dPk",
-  "type": "유튜브"
- },
- {
-  "no": "SP-0180",
-  "title": "안전보건공단 공식 유튜브 「안전보건공단 안젤이」",
-  "category": "안전 동영상",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "공단 대표 채널. 중대재해 사고사례 재해예방 동영상, 캐릭터 안젤이 영상뉴스, 안전보건 교육 동영상을 올립니다. 공단 누리집·위기탈출 안전보건 앱에서도 같은 영상을 볼 수 있습니다. ※업로드 자료를 공단 동의 없이 수정·편집하거나 이를 활용해 다른 저작물을 만들면 저작권법에 저촉될 수 있습니다 — 교육에는 원본 그대로 사용하십시오.",
-  "link": "https://www.youtube.com/@koshamovie",
-  "type": "유튜브"
- },
- {
-  "no": "SP-0181",
-  "title": "안전보건공단 유튜브 — 외국인 근로자 안전보건",
-  "category": "안전 동영상",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "외국인 근로자용 안전보건 교육 동영상 채널. 용접작업 화재, 밀폐공간 질식 등 자주 발생하는 재해 예방 교육 동영상을 16개국 언어로 번역해 배포합니다. 외국인 근로자가 있는 위탁사업장 교육에 바로 사용 가능.",
-  "link": "https://www.youtube.com/@kosha_foreigner",
-  "type": "유튜브"
- },
- {
-  "no": "SP-0182",
-  "title": "안전보건공단 유튜브 — 안전문화",
-  "category": "안전 동영상",
-  "industry": "공통",
-  "date": "2026-12-11",
-  "desc": "안전문화실천추진단 채널. 유튜버 긱블·이과형 협업 쇼츠(지게차·안전모·끼임·질식·온열질환·지붕추락·근골격계), 3대 기초안전수칙 등 짧은 영상 중심. TBM 도입부 영상으로 적합.",
-  "link": "https://www.youtube.com/@kosha_safety_culture",
-  "type": "유튜브"
- }
+  {
+    "no": "SP-0160",
+    "title": "2026년 12월 정기 안전보건교육 — 제조업 (끼임·화재폭발·지게차)",
+    "category": "정기 안전보건교육",
+    "industry": "제조",
+    "date": "2026-12-02",
+    "desc": "1~9월 사고사망 통계(제조업 +10.9%)·중처법 판결·위험성평가 지침 개정·한파 5대 수칙, 11월 사고사례·회전체 끼임·LOTO·우수사례(들어가지 않고 일하는 장치)·화재폭발 시그널·화학물질 10수칙·지게차·실리카·밀폐공간, TBM·12월 점검·작업중지권·퀴즈 10문항, 별표5 반영표(34쪽). 법령·시행일은 원문 대조 필요.",
+    "file": "files/261202_manufacturing_dec_regular_safety_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0159",
+    "title": "2026년 12월 정기 안전보건교육 — 건설업 (동절기 추락·갈탄 질식·붕괴)",
+    "category": "정기 안전보건교육",
+    "industry": "건설",
+    "date": "2026-12-02",
+    "desc": "1~9월 사고사망 통계·중처법 판결·위험성평가 지침 개정·시행일 표·한파 5대 수칙, 동절기 4대 사고유형·갈탄 질식·채광창/비계 추락·조적벽 붕괴·양중·용접 화재·우수사례, TBM 6문·12월 점검 10항목·작업중지권·퀴즈 10문항, 별표5 반영표(33쪽). 법령·시행일은 원문 대조 필요.",
+    "file": "files/261202_construction_dec_regular_safety_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0158",
+    "title": "건설현장 공정별 안전점검 실무 — 가시설부터 준공까지 6단계 39개 공종 (50장)",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-12-01",
+    "desc": "가시설·토공·골조·비계·마감·준공 6단계별 핵심 안전기준과 39개 공종의 현장 확인 항목(공종별 8개)·사고 포인트·근거 조문, 굴착면 무너짐 사고사례, 준공 전 최종점검, TBM·위험성평가, 순회점검·협의체·합동점검·건진법·중처법 법적사항까지 공단 표지·삽화와 함께 정리(50장). 조문은 2026.12 기준 요약, 법제처 대조 필요.",
+    "file": "files/261201_construction_process_safety_inspection_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0157",
+    "title": "현장 안전관리자의 현실 — 실태조사·판례·신문·방송 보도로 본 근거와 대응",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-12-01",
+    "desc": "8가지 애로(서류·인력·고용·권한·형사책임·원하청·중복점검·고립)를 실태조사·판결문·신문·방송 보도 약 50건(원문 링크)으로 연결. 2026 제도 변화(공시제·안전관리계획서 간소화·노조법·선임 20인 합의·12.1 재해조사 확대·위험성평가 과태료), 판례 5가지 점검표, 작업중지 5단계, 1인·위탁 주간 업무표, 경영진 보고 양식(50장). 조문·수치는 2026.12 기준 요약, 법제처 대조 필요.",
+    "file": "files/261201_common_safety_manager_reality_news_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0156",
+    "title": "[블로그판] 현장 안전관리자의 현실 — 8가지 애로와 대응 (원문 링크 포함)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-12-01",
+    "desc": "PPT 50장의 웹 요약판. 숫자로 본 현실, 법적 역할, 8가지 애로와 근거 보도, 2026 제도 변화 연표, 판결문 원문 링크, 노란봉투법 역설, 작업중지 5단계, 핵심 기록 8가지, 방송 보도. 휴대폰에서 표 가로 스크롤.",
+    "file": "files/261201_common_safety_manager_reality_blog.html",
+    "type": "HTML"
+  },
+  {
+    "no": "SP-0155",
+    "title": "제조업·건설업 안전관리 법규 최신 검토 통합본 (엑셀 체크리스트)",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-11-30",
+    "desc": "18개 시트: 검토결과 24건, 법령기준·공식 원문 링크, 제조업·건설업 법정의무 체크리스트 각 24항목(●의무·△조건부·권고 구분, 상태 드롭다운), 공통 비치·보존서류(3년·2년·5년/30년 구분), 가스·소방·전기·위험물 개별법, 수정 전 원본 시트 보존. 규모 구간만으로 일괄 판정 금지. 조문·수치는 현행 법령 대조 필요.",
+    "file": "files/261130_common_safety_law_checklist_review.xlsx",
+    "type": "XLSX"
+  },
+  {
+    "no": "SP-0154",
+    "title": "제조업 JSA 위험성평가 (사망사고·SIF 반영)",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "제조",
+    "date": "2026-11-30",
+    "desc": "고위험작업 29종·기인물 33종의 실제 사망사고(SIF 1,134건)에서 뽑은 위험요인·감소대책을 골라 JSA 표 작성. 5×4 자동 등급, 해당없음 삭제, TBM 자동, 누락 점검, 인쇄 미리보기",
+    "link": "tools/jsa-manufacturing.html",
+    "type": "웹도구"
+  },
+  {
+    "no": "SP-0153",
+    "title": "건설업 JSA 위험성평가 (사망사고·SIF 반영)",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "건설",
+    "date": "2026-11-30",
+    "desc": "공종 32종·기인물 37종의 실제 사망사고(SIF 2,574건)에서 뽑은 위험요인·감소대책을 골라 JSA 표 작성. 5×4 자동 등급, 해당없음 삭제, TBM 자동, 누락 점검, 인쇄 미리보기",
+    "link": "tools/jsa-construction.html",
+    "type": "웹도구"
+  },
+  {
+    "no": "SP-0152",
+    "title": "JSA 위험성평가 웹도구 사용법",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "공통",
+    "date": "2026-11-30",
+    "desc": "제조·건설 JSA 웹도구 사용 순서 8단계, 5×4 위험성 기준, 화면 따라하기, 자주 묻는 질문 (3쪽)",
+    "file": "files/261130_common_jsa_tool_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0151",
+    "title": "제조업 JSA 작성사례 — 사출성형기 금형 교체·지게차 상차",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "제조",
+    "date": "2026-11-30",
+    "desc": "가상 사업장 작성 예시: LOTO 포함 비정형 작업 6단계, 지게차 상차 4단계, TBM·누락 점검·서명란 (2쪽)",
+    "file": "files/261130_manufacturing_jsa_example.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0150",
+    "title": "건설업 JSA 작성사례 — 지붕 판넬 교체·외부 강관비계",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "건설",
+    "date": "2026-11-30",
+    "desc": "가상 현장 작성 예시: 지붕 판넬 교체 6단계(선라이트 추락 예방), 외부비계 3단계, TBM·누락 점검·서명란 (2쪽)",
+    "file": "files/261130_construction_jsa_example.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0148",
+    "title": "안전보건표지 근로자교육",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-28",
+    "desc": "금지·경고·지시·안내 표지의 의미와 현장 적용 근로자 교육 (34쪽, 공단 자료 출처·공공누리 표시)",
+    "file": "files/261128_common_safety_signs_worker_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0124",
+    "title": "제조업 안전기준 보강교육 — 방폭·밀폐공간·분진",
+    "category": "공종 · 작업별 교육",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "방폭 설비, 밀폐공간 작업, 분진 폭발 예방 보강교육 (12쪽)",
+    "file": "files/261122_manufacturing_explosion_confined_dust_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0123",
+    "title": "기계설비 방호장치 점검교육",
+    "category": "공종 · 작업별 교육",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "기계설비 방호장치 종류와 작업 전 점검 요령 (18쪽)",
+    "file": "files/261122_machine_guard_inspection_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0122",
+    "title": "근로자대표 안전보건 훈시 교육자료 (60분)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "근로자대표가 진행하는 60분 안전보건 훈시용 자료 — 작업중지·정비 시 잠금 등",
+    "file": "files/261122_worker_rep_safety_talk_60min.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0110",
+    "title": "위험성평가 지침 개정 전후 비교",
+    "category": "중처법 · 법규 교육",
+    "industry": "공통",
+    "date": "2026-11-21",
+    "desc": "사업장 위험성평가에 관한 지침 개정 전후 주요 변경사항 비교 (14쪽). 현행 고시 대조 필요",
+    "file": "files/261121_common_risk_guideline_before_after.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0109",
+    "title": "안전관리자 필수 안전보건자료집",
+    "category": "안전보건관리체계 교육",
+    "industry": "공통",
+    "date": "2026-11-21",
+    "desc": "안전관리자가 자주 쓰는 법령·서식·교육자료 바로가기 모음 (26쪽)",
+    "file": "files/261121_common_safety_manager_essential_materials.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0093",
+    "title": "건설현장 추락 중심 안전보건교육 (사고사례 추가판)",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-11-15",
+    "desc": "건설현장 추락재해 사고사례와 예방대책 근로자 교육 (13쪽)",
+    "file": "files/261115_construction_fall_focused_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0092",
+    "title": "근로자 안전보건교육 — 다시는 반복하지 않기",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-15",
+    "desc": "반복 재해 예방, 위험 발견·개선 제안 실천형 근로자 교육 (18쪽)",
+    "file": "files/261115_worker_edu_never_again.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0094",
+    "title": "도급업체 안전관리 (건설)",
+    "category": "안전보건관리체계 교육",
+    "industry": "건설",
+    "date": "2026-11-16",
+    "desc": "건설업 도급·하도급 안전관리, 연계법령, 점검표 (18쪽)",
+    "file": "files/261116_contractor_safety_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0082",
+    "title": "관리감독자 교육 — 안전은 내 업무 (건설)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-04",
+    "desc": "건설업 관리감독자의 직무와 작업 전 확인사항 (46쪽)",
+    "file": "files/261104_supervisor_edu_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0081",
+    "title": "관리감독자 교육 — 안전은 내 업무 (제조)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-04",
+    "desc": "제조업 관리감독자의 직무와 작업 전 확인사항 (48쪽)",
+    "file": "files/261104_supervisor_edu_manufacturing.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0084",
+    "title": "건설업 발주자 — 안전보건대장·유해위험방지계획서·안전관리계획서",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-05",
+    "desc": "발주자 단계별 안전보건대장과 계획서 대상·작성 흐름 (36쪽). 금액 기준은 현행 법령 대조 필요",
+    "file": "files/261105_construction_owner_ledger_plans.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0083",
+    "title": "제조업 유해위험방지계획서 작성 흐름도와 심사 내용",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-05",
+    "desc": "제조업 계획서 작성 흐름과 공단 심사 항목 (21쪽)",
+    "file": "files/261105_manufacturing_hpp_flow_review.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0139",
+    "title": "제조업 유해위험방지계획서 컨설팅 작성 실무매뉴얼",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "제조업 계획서 컨설팅 관점의 작성 실무 (44쪽)",
+    "file": "files/261124_manufacturing_hpp_consulting_manual.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0138",
+    "title": "제조업 유해위험방지계획서 절차별 실무가이드",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "대상 판단부터 제출·확인까지 절차별 실무 (32쪽)",
+    "file": "files/261124_manufacturing_hpp_step_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0137",
+    "title": "건설업 유해위험방지계획서 절차별 실무가이드",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "대상 판단부터 제출·확인까지 절차별 실무 (35쪽)",
+    "file": "files/261124_construction_hpp_step_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0136",
+    "title": "제조업 유해위험방지계획서 — 심사자 관점 실무",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "심사자가 보는 보완 요구 포인트와 작성 요령 (32쪽)",
+    "file": "files/261124_manufacturing_hpp_reviewer_view.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0135",
+    "title": "건설업 유해위험방지계획서 — 심사자 관점 실무",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "심사자가 보는 보완 요구 포인트와 작성 요령 (31쪽)",
+    "file": "files/261124_construction_hpp_reviewer_view.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0121",
+    "title": "안전보건규칙 기계·기구 기본수칙 만화교육 (샘플)",
+    "category": "공종 · 작업별 교육",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "공단 만화 삽화로 보는 기계·기구 기본수칙 (8쪽 샘플)",
+    "file": "files/261122_common_machine_rules_cartoon.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0120",
+    "title": "안전보건규칙 추락·붕괴 만화교육 (건설 샘플)",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-11-22",
+    "desc": "공단 만화 삽화로 보는 추락·붕괴 예방 수칙 (12쪽 샘플)",
+    "file": "files/261122_construction_fall_collapse_cartoon.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0119",
+    "title": "안전보건규칙 기계 방호 만화교육 (제조 샘플)",
+    "category": "공종 · 작업별 교육",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "공단 만화 삽화로 보는 기계 방호 수칙 (9쪽 샘플)",
+    "file": "files/261122_manufacturing_machine_guard_cartoon.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0118",
+    "title": "업종별 중대재해 손실액 (샘플)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "업종별 중대재해 발생 시 손실 규모 요약 (6쪽 샘플)",
+    "file": "files/261122_common_industry_loss_sample.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0117",
+    "title": "건설 안전보건관리체계·위험성평가 (샘플)",
+    "category": "안전보건관리체계 교육",
+    "industry": "건설",
+    "date": "2026-11-22",
+    "desc": "건설현장 안전보건관리체계와 위험성평가 요약 (6쪽 샘플)",
+    "file": "files/261122_construction_system_risk_sample.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0116",
+    "title": "제조 중대재해 기업 손실금액 (샘플)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "제조업 중대재해 발생 시 기업 손실금액 요약 (6쪽 샘플)",
+    "file": "files/261122_manufacturing_loss_amount_sample.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0064",
+    "title": "2026년 1월 정기안전보건교육 — 산업안전보건법",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(1월): 산업안전보건법 주요 내용, 근로자 권리·의무, 작업중지권",
+    "file": "files/2610_regular_edu_01_law.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0063",
+    "title": "2026년 2월 정기안전보건교육 — 위험성평가",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(2월): 위험성평가 절차와 근로자 참여",
+    "file": "files/2610_regular_edu_02_risk.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0062",
+    "title": "2026년 3월 정기안전보건교육 — 화재·폭발 대피",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(3월): 화재·폭발 사고 시 대피 요령",
+    "file": "files/2610_regular_edu_03_fire.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0061",
+    "title": "2026년 4월 정기안전보건교육 — 봄철 춘곤증 예방",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(4월): 봄철 춘곤증과 졸음 재해 예방",
+    "file": "files/2610_regular_edu_04_spring.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0060",
+    "title": "2026년 5월 정기안전보건교육 — 유해·위험 작업환경",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(5월): 유해·위험 작업환경 관리",
+    "file": "files/2610_regular_edu_05_environment.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0059",
+    "title": "2026년 6월 정기안전보건교육 — 직장 내 괴롭힘 예방",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(6월): 직장 내 괴롭힘 예방 및 관리",
+    "file": "files/2610_regular_edu_06_harassment.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0058",
+    "title": "2026년 7월 정기안전보건교육 — 폭염·여름철 건강관리",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(7월): 폭염 온열질환 예방과 여름철 건강관리",
+    "file": "files/2610_regular_edu_07_heat.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0057",
+    "title": "2026년 8월 정기안전보건교육 — 전기감전재해 예방",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(8월): 전기 감전재해 예방",
+    "file": "files/2610_regular_edu_08_electric.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0056",
+    "title": "2026년 9월 정기안전보건교육 — 보호구 종류·착용요령",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(9월): 보호구의 종류와 올바른 착용요령",
+    "file": "files/2610_regular_edu_09_ppe.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0055",
+    "title": "2026년 10월 정기안전보건교육 — 직무스트레스 예방",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-30",
+    "desc": "근로자 정기교육 월별 교안(10월): 직무스트레스 예방",
+    "file": "files/2610_regular_edu_10_stress.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0054",
+    "title": "11월 정기안전보건교육 — 건설업",
+    "category": "정기 안전보건교육",
+    "industry": "건설",
+    "date": "2026-10-30",
+    "desc": "건설업 11월 정기안전보건교육 교안 (50쪽)",
+    "file": "files/2610_regular_edu_11_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0050",
+    "title": "2026년 11월 안전보건교육 — 화재예방",
+    "category": "정기 안전보건교육",
+    "industry": "공통",
+    "date": "2026-10-22",
+    "desc": "겨울철 대비 화재예방 교육 교안 (30쪽)",
+    "file": "files/2610_edu_11_fire_prevention.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0073",
+    "title": "건설안전교육 01 — 철골공사",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "철골공사 추락·낙하 위험과 안전대책 근로자 교육",
+    "file": "files/2610_construction_edu_01_steel.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0072",
+    "title": "건설안전교육 02 — 사다리작업",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "사다리작업 추락 위험과 안전수칙 근로자 교육",
+    "file": "files/2610_construction_edu_02_ladder.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0071",
+    "title": "건설안전교육 03 — 고소작업대",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "고소작업대 끼임·전도·추락 위험과 안전수칙 근로자 교육",
+    "file": "files/2610_construction_edu_03_aerial_lift.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0070",
+    "title": "건설안전교육 04 — 지붕작업",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "지붕작업 채광창·선라이트 추락 위험과 안전대책 근로자 교육",
+    "file": "files/2610_construction_edu_04_roof.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0069",
+    "title": "건설안전교육 05 — 비계작업",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "비계 조립·해체·사용 시 추락 위험과 안전대책 근로자 교육",
+    "file": "files/2610_construction_edu_05_scaffold.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0068",
+    "title": "건설안전교육 06 — 개구부·단부",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "개구부·단부 추락 위험과 덮개·안전난간 설치 근로자 교육",
+    "file": "files/2610_construction_edu_06_opening.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0067",
+    "title": "건설안전교육 07 — 건설장비",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "건설장비 충돌·전도·끼임 위험과 안전수칙 근로자 교육",
+    "file": "files/2610_construction_edu_07_equipment.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0066",
+    "title": "건설안전교육 08 — 화재·폭발",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "용접·용단 등 화기작업 화재·폭발 예방 근로자 교육",
+    "file": "files/2610_construction_edu_08_fire.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0065",
+    "title": "건설안전교육 10 — 12대 기인물 위험성평가",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-10-31",
+    "desc": "건설현장 12대 기인물별 위험성평가 근로자 교육",
+    "file": "files/2610_construction_edu_10_risk.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0053",
+    "title": "건설현장 근로자 안전보건교육 (102쪽)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-10-28",
+    "desc": "건설현장 근로자 대상 종합 안전보건교육 교안",
+    "file": "files/2610_construction_worker_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0052",
+    "title": "제조현장 근로자 안전보건교육 (106쪽)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-10-28",
+    "desc": "제조현장 근로자 대상 종합 안전보건교육 교안",
+    "file": "files/2610_manufacturing_worker_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0049",
+    "title": "건설·제조 안전보건관리의 주요내용",
+    "category": "안전보건관리체계 교육",
+    "industry": "공통",
+    "date": "2026-10-22",
+    "desc": "건설업·제조업 안전보건관리 주요 내용 요약 (15쪽)",
+    "file": "files/2610_safety_management_basics.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0048",
+    "title": "산업재해 예방 안전실무 종합교육",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-10-22",
+    "desc": "5대 재해(추락·끼임·낙하·화재 등) 예방 안전실무 핵심정리 (13쪽)",
+    "file": "files/2610_accident_prevention_course.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0047",
+    "title": "건설업 관리자 안전보건 이행서류 가이드",
+    "category": "안전보건관리체계 교육",
+    "industry": "건설",
+    "date": "2026-10-22",
+    "desc": "건설업 관리자가 갖춰야 할 안전보건 이행서류 안내 (39쪽). 요율·통계는 현행 기준 확인 필요",
+    "file": "files/2610_construction_manager_docs_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0046",
+    "title": "제조업 관리자 안전보건 이행서류 가이드",
+    "category": "안전보건관리체계 교육",
+    "industry": "제조",
+    "date": "2026-10-22",
+    "desc": "제조업 관리자가 갖춰야 할 안전보건 이행서류 안내 (36쪽). 과태료 금액은 현행 기준 확인 필요",
+    "file": "files/2610_manufacturing_manager_docs_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0147",
+    "title": "2027 안전보건 연간 사업계획서 — 제조업 (엑셀 서식)",
+    "category": "점검표 · 서식",
+    "industry": "제조",
+    "date": "2026-11-28",
+    "desc": "14개 시트: 목표(KPI)·경영방침·조직, 법정의무 체크리스트 30항목, 중처법 9개 호 이행, 월별 안전·보건계획(○→● 입력 시 이행률 자동), 교육계획(반기 6h/12h), 위험성평가 공정 예시(위험도 자동), 안전검사 차기일 자동, 예산·비상대응·반기점검. 노란 칸 입력. 조문은 현행 법령 대조 필요.",
+    "file": "files/261128_manufacturing_2027_safety_annual_plan.xlsx",
+    "type": "XLSX"
+  },
+  {
+    "no": "SP-0146",
+    "title": "2027 안전보건 연간 사업계획서 — 건설업 (엑셀 서식)",
+    "category": "점검표 · 서식",
+    "industry": "건설",
+    "date": "2026-11-28",
+    "desc": "14개 시트: 목표·방침·조직, 법정의무 체크리스트 26항목, 중처법 이행, 월별 안전·보건계획(이행률 자동), 교육계획(기초교육 4h 포함), 공종별 위험성평가 예시, 계획서 대상 1차 판정·산업안전보건관리비 계산(요율은 고시 확인 입력), 예산·비상대응·반기점검. 조문은 현행 법령 대조 필요.",
+    "file": "files/261128_construction_2027_safety_annual_plan.xlsx",
+    "type": "XLSX"
+  },
+  {
+    "no": "SP-0145",
+    "title": "2027 안전보건 연간계획 발표자료 — 제조업 (56쪽)",
+    "category": "안전보건관리체계 교육",
+    "industry": "제조",
+    "date": "2026-11-28",
+    "desc": "방침·KPI·조직, 산업안전보건위원회, 법정의무, 2026~2028 법령 변화(위험성평가 과태료 2027.1.1), 중처법 9개 호, 위험성평가 절차·예시, 교육, 기계·설비 10대 안전기준, 보건·월별 일정·예산·비상대응. 참고용, 현행 법령 대조 필요.",
+    "file": "files/261128_manufacturing_2027_safety_annual_plan.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0144",
+    "title": "2027 안전보건 연간계획 발표자료 — 건설업 (56쪽)",
+    "category": "안전보건관리체계 교육",
+    "industry": "건설",
+    "date": "2026-11-28",
+    "desc": "방침·KPI·조직, 도급 체계·협력업체 평가, 법정의무, 법령 변화(위험성평가 과태료 50억 이상 현장 2027.1.1), 중처법 9개 호, 공종별 위험성평가, 교육, 추락 등 10대 안전기준, 계절별 대응·작업계획서 13종·예산. 참고용, 현행 법령 대조 필요.",
+    "file": "files/261128_construction_2027_safety_annual_plan.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0140",
+    "title": "화학물질 위험성평가 기록부 (입력·자동판정·인쇄)",
+    "category": "화학물질 위험성평가",
+    "industry": "공통",
+    "date": "2026-11-26",
+    "desc": "공정·화학물질을 넣으면 노출수준×유해성으로 위험도를 바로 계산하고 관리기준·감소대책·결재란과 함께 인쇄합니다. 노출기준 722종 내장, CSV 저장",
+    "link": "tools/chemical-risk.html",
+    "type": "웹도구"
+  },
+  {
+    "no": "SP-0143",
+    "title": "건설공사 안전관리 업무절차 (설계발주 전 ~ 준공 전 흐름도)",
+    "category": "점검표 · 서식",
+    "industry": "건설",
+    "date": "2026-11-27",
+    "desc": "설계사·설계감독·시공사·공사감독(감리)별 업무 흐름, 산안법·건진법 발주자 의무사항, 사고 발생 시 신고 절차(CSI·고용노동부), 업무별 벌칙 기준을 한 장으로 정리한 그림. 법령 수치는 현행 법령과 대조 필요.",
+    "file": "files/261127_construction_safety_procedure_poster.jpg",
+    "type": "JPG"
+  },
+  {
+    "no": "SP-0142",
+    "title": "건설장비 작업계획서 · 작업 시작 전 점검표 (40종)",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "건설",
+    "date": "2026-11-27",
+    "desc": "하역운반·건설기계·양중·굴착·탑승 장비별 작업 시작 전 점검표와 차량계 장비 작업계획서(목차 바로가기, D.B 자동 입력). 엑셀 원본, 사진 압축으로 용량 축소(9.7MB → 4.5MB).",
+    "file": "files/261127_construction_equipment_plan_check.xlsx",
+    "type": "XLSX"
+  },
+  {
+    "no": "SP-0074",
+    "title": "산업현장 대형재해 안전보건법규 요약보고 (2026.11 개정판)",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-03",
+    "desc": "최근 대형재해 사례와 관련 안전보건법규 요약 (58쪽, 보도된 사고 사례 포함)",
+    "file": "files/2611_major_disaster_law_summary.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0095",
+    "title": "협력업체 사망사고 – 원청 책임 사례분석 (업데이트판)",
+    "category": "중대재해처벌법 판례집",
+    "industry": "공통",
+    "date": "2026-11-17",
+    "desc": "협력업체 사망사고가 원청에 미치는 영향과 사례 업데이트 (57쪽)",
+    "file": "files/2611_contractor_fatality_cases_update.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0045",
+    "title": "고용노동부 보도자료 – 2026년 3분기 재해조사대상 사망사고 현황",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-10-20",
+    "desc": "3분기 재해조사대상 사망사고 발생 현황 통계 (고용노동부 보도자료 원문)",
+    "file": "files/2610_moel_press_q3_fatality_stats.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0003",
+    "title": "1인 안전관리자 법정 실무 서식집",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-10-04",
+    "desc": "1인 안전관리자가 쓰는 법정 실무 서식 모음 (98쪽)",
+    "file": "files/2610_solo_manager_forms.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0002",
+    "title": "관리자 최소시간 체크리스트",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-10-04",
+    "desc": "관리자가 최소 시간으로 확인할 핵심 점검 항목 (5쪽)",
+    "file": "files/2610_manager_min_time_checklist.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0108",
+    "title": "산업안전보건법 · 중대재해처벌법 핵심정리 (교육용 PPT)",
+    "category": "중처법 · 법규 교육",
+    "industry": "공통",
+    "date": "2026-11-21",
+    "desc": "두 법 비교, 역할 체계, 산안법 공통 의무, 중처법 9개 항목, 2026년 변동사항 12장. 2026.11 기준, 현행 조문 대조 필요.",
+    "file": "files/261121_common_sanan_jungcheo_summary.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0107",
+    "title": "안전경영책임계획 – 산안법 · 중처법 연계안",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-21",
+    "desc": "공공기관 안전경영책임계획 목차 9개 항목별 연계 조문 · 작성 내용 · 증빙, 연간 일정.",
+    "file": "files/261121_common_safety_plan_link.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0090",
+    "title": "비상대응 시나리오 ① 안전사고",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-11-12",
+    "desc": "안전사고 발생 시 신고·구호·보고 단계별 비상대응 시나리오 (PPT를 PDF로 변환)",
+    "file": "files/2611_emergency_01_accident.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0089",
+    "title": "비상대응 시나리오 ② 화재·폭발",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-11-12",
+    "desc": "화재·폭발 상황 비상대응 시나리오 (PPT를 PDF로 변환)",
+    "file": "files/2611_emergency_02_fire.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0088",
+    "title": "비상대응 시나리오 ③ 톨루엔 누출·화재",
+    "category": "점검표 · 서식",
+    "industry": "제조",
+    "date": "2026-11-12",
+    "desc": "화학물질(톨루엔) 누출·화재 비상대응 시나리오 (PPT를 PDF로 변환)",
+    "file": "files/2611_emergency_03_toluene.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0087",
+    "title": "비상대응 시나리오 ④ 현장 추락",
+    "category": "점검표 · 서식",
+    "industry": "건설",
+    "date": "2026-11-12",
+    "desc": "건설현장 추락사고 비상대응 시나리오 (PPT를 PDF로 변환)",
+    "file": "files/2611_emergency_04_fall.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0086",
+    "title": "비상대응 시나리오 ⑤ 끼임",
+    "category": "점검표 · 서식",
+    "industry": "제조",
+    "date": "2026-11-12",
+    "desc": "제조업 끼임사고 비상대응 시나리오 (PPT를 PDF로 변환)",
+    "file": "files/2611_emergency_05_caught.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0091",
+    "title": "중대재해 기관별 대응 준비서류",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-13",
+    "desc": "중대재해 발생 시 노동부·경찰·공단 등 기관별 대응과 준비서류 (PPT를 PDF로 변환)",
+    "file": "files/2611_serious_accident_agency_docs.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0099",
+    "title": "안전관련기관 사망사고와 중처법 적용",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-18",
+    "desc": "공공·안전관련기관 사망사고와 중대재해처벌법 적용 (PPT를 PDF로 변환)",
+    "file": "files/2611_safety_agency_fatality.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0098",
+    "title": "관리감독자 중처법 처벌사례 50장",
+    "category": "중처법 · 법규 교육",
+    "industry": "공통",
+    "date": "2026-11-18",
+    "desc": "관리감독자 대상 처벌사례 중심 교육자료 (PPT를 PDF로 변환)",
+    "file": "files/2611_supervisor_penalty_cases_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0097",
+    "title": "관리감독자 중대재해처벌법 교육자료 50장 (제조)",
+    "category": "중처법 · 법규 교육",
+    "industry": "제조",
+    "date": "2026-11-18",
+    "desc": "제조업 관리감독자 교육용 (PPT를 PDF로 변환)",
+    "file": "files/2611_supervisor_edu_manufacturing_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0096",
+    "title": "관리감독자 중대재해처벌법 교육자료 50장 (건설)",
+    "category": "중처법 · 법규 교육",
+    "industry": "건설",
+    "date": "2026-11-18",
+    "desc": "건설업 관리감독자 교육용 (PPT를 PDF로 변환)",
+    "file": "files/2611_supervisor_edu_construction_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0080",
+    "title": "중대재해예방 자율점검 매뉴얼",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-11-04",
+    "desc": "중대재해 예방을 위한 자율점검 매뉴얼 요약 (PPT를 PDF로 변환)",
+    "file": "files/2611_self_check_manual.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0079",
+    "title": "원·하청 협력안전관리 가이드북",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-04",
+    "desc": "원청·하청 협력 안전관리 요약 (PPT를 PDF로 변환)",
+    "file": "files/2611_subcontract_guidebook.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0078",
+    "title": "중대산업재해 대응절차서",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-04",
+    "desc": "중대산업재해 발생 시 대응 절차 (PPT를 PDF로 변환)",
+    "file": "files/2611_response_procedure.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0077",
+    "title": "중대재해처벌법 대응실무책임자 과정",
+    "category": "중처법 · 법규 교육",
+    "industry": "공통",
+    "date": "2026-11-04",
+    "desc": "대응 실무책임자 교육 과정 요약 (PPT를 PDF로 변환)",
+    "file": "files/2611_response_officer_course.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0076",
+    "title": "중대재해처벌법 핵심 체크포인트",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-04",
+    "desc": "경영책임자 의무 핵심 점검 사항 (PPT를 PDF로 변환)",
+    "file": "files/2611_key_checkpoints.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0075",
+    "title": "중소기업 안전관리 가이드북",
+    "category": "안전보건관리체계 교육",
+    "industry": "공통",
+    "date": "2026-11-04",
+    "desc": "중소기업 안전관리 기본 가이드 (PPT를 PDF로 변환)",
+    "file": "files/2611_sme_guidebook.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0106",
+    "title": "건설기술진흥법 벌점 · 행정처분 사례 근로자교육",
+    "category": "중처법 · 법규 교육",
+    "industry": "건설",
+    "date": "2026-11-21",
+    "desc": "건진법 벌점·행정처분 사례 중심 근로자 교육 (PPT를 PDF로 변환)",
+    "file": "files/2611_construction_penalty_points.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0105",
+    "title": "사다리 · 말비계 추락예방 교육",
+    "category": "공종 · 작업별 교육",
+    "industry": "공통",
+    "date": "2026-11-20",
+    "desc": "이동식 사다리·말비계 추락예방 교육자료 (PPT를 PDF로 변환)",
+    "file": "files/2611_ladder_fall_prevention.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0104",
+    "title": "산업재해 최신 법령 교육",
+    "category": "중처법 · 법규 교육",
+    "industry": "공통",
+    "date": "2026-11-20",
+    "desc": "최근 개정 법령 중심 교육자료 (PPT를 PDF로 변환)",
+    "file": "files/2611_latest_law_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0103",
+    "title": "안전작업허가(PTW) 운영 실무 (제조)",
+    "category": "점검표 · 서식",
+    "industry": "제조",
+    "date": "2026-11-20",
+    "desc": "제조업 안전작업허가제 운영 방법 (PPT를 PDF로 변환)",
+    "file": "files/2611_ptw_manufacturing.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0102",
+    "title": "사전작업허가제(PTW) 운영 실무 (건설)",
+    "category": "점검표 · 서식",
+    "industry": "건설",
+    "date": "2026-11-20",
+    "desc": "건설현장 사전작업허가제 운영 방법 (PPT를 PDF로 변환)",
+    "file": "files/2611_ptw_construction.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0101",
+    "title": "공사관계자 안전업무 가이드북 핵심정리",
+    "category": "안전보건관리체계 교육",
+    "industry": "건설",
+    "date": "2026-11-19",
+    "desc": "발주·설계·시공·감리 관계자별 안전업무 요약 (PPT를 PDF로 변환)",
+    "file": "files/2611_construction_guidebook.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0100",
+    "title": "산업재해 · 안전보건 정기 업데이트",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-19",
+    "desc": "최근 산업재해·법령 동향 정기 정리 (PPT를 PDF로 변환)",
+    "file": "files/2611_periodic_update.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0085",
+    "title": "도급업체 안전관리 (제조)",
+    "category": "법령 · 중처법",
+    "industry": "제조",
+    "date": "2026-11-09",
+    "desc": "제조업 도급·수급업체 안전관리 (PPT를 PDF로 변환)",
+    "file": "files/2611_contractor_safety_manufacturing.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0001",
+    "title": "1인 안전관리자 중대재해예방 교육자료",
+    "category": "안전보건관리체계 교육",
+    "industry": "공통",
+    "date": "2026-10-03",
+    "desc": "1인 안전관리자용 중대재해 예방 교육 (PPT를 PDF로 변환)",
+    "file": "files/2610_solo_manager_edu.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0038",
+    "title": "특별교육 1. 고압실작업 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_01.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0037",
+    "title": "특별교육 2. 가스용접용단 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_02.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0036",
+    "title": "특별교육 3. 밀폐장소용접 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_03.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0035",
+    "title": "특별교육 4. 위험물취급 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_04.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0034",
+    "title": "특별교육 5. 가스발생장치 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_05.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0033",
+    "title": "특별교육 6. 반응기교반기 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_06.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0032",
+    "title": "특별교육 7. 화학설비탱크내작업 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_07.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0031",
+    "title": "특별교육 8. 호퍼저장탱크 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_08.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0030",
+    "title": "특별교육 9. 건조설비 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_09.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0029",
+    "title": "특별교육 12. 목재가공기계 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_12.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0028",
+    "title": "특별교육 15. 건설용리프트곤돌라 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_15.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0027",
+    "title": "특별교육 16. 주물단조 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_16.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0026",
+    "title": "특별교육 18. 콘크리트파쇄기 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_18.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0025",
+    "title": "특별교육 19. 지반굴착 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_19.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0024",
+    "title": "특별교육 20. 흙막이지보공 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_20.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0023",
+    "title": "특별교육 21. 터널굴착 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_21.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0022",
+    "title": "특별교육 22. 암석굴착 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_22.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0021",
+    "title": "특별교육 23. 2m 이상 적재해체 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_23.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0020",
+    "title": "특별교육 24. 선박하역 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_24.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0019",
+    "title": "특별교육 25. 거푸집동바리 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_25.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0018",
+    "title": "특별교육 26. 비계조립해체 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_26.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0017",
+    "title": "특별교육 27. 철골조립해체 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_27.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0016",
+    "title": "특별교육 28. 목조건축물 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_28.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0015",
+    "title": "특별교육 29. 콘크리트구조물해체 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_29.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0014",
+    "title": "특별교육 30. 타워크레인설치해체 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_30.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0013",
+    "title": "특별교육 31. 보일러 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_31.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0012",
+    "title": "특별교육 32. 압력용기 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_32.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0011",
+    "title": "특별교육 35. 관리대상유해물질 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_35.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0010",
+    "title": "특별교육 36. 로봇작업 교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_36.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0009",
+    "title": "특별교육 37. 석면해체제거 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_37.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0008",
+    "title": "특별교육 39. 타워크레인신호 교안",
+    "category": "특별교육",
+    "industry": "건설",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_39.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0007",
+    "title": "특별교육 밀폐공간 통합교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_confined.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0006",
+    "title": "특별교육 크레인 통합교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_crane.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0005",
+    "title": "특별교육 프레스 통합교안",
+    "category": "특별교육",
+    "industry": "제조",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_press.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0004",
+    "title": "특별교육 하역운반기계 통합교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-17",
+    "desc": "특별안전보건교육 통합 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_handling.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0043",
+    "title": "특별교육 공통내용 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-18",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_00.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0042",
+    "title": "특별교육 10. 집재장치 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-18",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_10.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0041",
+    "title": "특별교육 17. 정전활선작업 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-18",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_17.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0040",
+    "title": "특별교육 33. 방사선업무 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-18",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_33.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0039",
+    "title": "특별교육 38. 화재위험작업 교안",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-18",
+    "desc": "특별안전보건교육 대상 작업 근로자 교육 교안 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_38.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0044",
+    "title": "특별교육 대상 작업순서 · 위험성평가 (39종)",
+    "category": "특별교육",
+    "industry": "공통",
+    "date": "2026-10-19",
+    "desc": "39개 대상 작업별 작업순서·유해위험요인·안전점검·위험성평가 요약 (PPT를 PDF로 변환)",
+    "file": "files/2610_special_39_risk.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0051",
+    "title": "1인 안전관리자 법정 주기 업무 캘린더 (2026 개정 반영)",
+    "category": "점검표 · 서식",
+    "industry": "공통",
+    "date": "2026-10-25",
+    "desc": "일·월·분기·반기·연 주기별 법정 업무와 증빙 정리 (공통·제조·건설) (PPT를 PDF로 변환)",
+    "file": "files/2610_solo_manager_calendar.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0115",
+    "title": "유해위험기계 안전인증·자율안전확인 (제조업 50장)",
+    "category": "공종 · 작업별 교육",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "안전인증·자율안전확인신고·안전검사 비교, 프레스·크레인·연삭기·로봇 등 기계별 위험성 예방대책 (PPT를 PDF로 변환)",
+    "file": "files/261122_manufacturing_certification_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0114",
+    "title": "건설장비·가설기자재 안전인증·자율안전확인 (건설업 50장)",
+    "category": "공종 · 작업별 교육",
+    "industry": "건설",
+    "date": "2026-11-22",
+    "desc": "장비 반입 관리, 타워크레인·리프트·고소작업대·비계·안전대 등 위험성 예방대책 (PPT를 PDF로 변환)",
+    "file": "files/261122_construction_certification_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0113",
+    "title": "안전 기본수칙과 보건관리 (공통 50장)",
+    "category": "교육자료",
+    "industry": "공통",
+    "date": "2026-11-22",
+    "desc": "기계·기구 기본수칙 + 유해물질·소음·폭염·밀폐공간·근골격계·건강진단 (PPT를 PDF로 변환)",
+    "file": "files/261122_common_health_basics_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0112",
+    "title": "근로자 중심 안전보건교육 (건설업 92장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-22",
+    "desc": "출근부터 무사퇴근까지 9단원 — 항목별 공단 삽화, 장마다 예방대책, 추락·붕괴·양중·장비·감전·화재·질식 사고사례(공단 KEY MESSAGE) (PPT를 PDF로 변환)",
+    "file": "files/261122_construction_worker_centered_92.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0111",
+    "title": "근로자 중심 안전보건교육 (제조업 92장)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-22",
+    "desc": "출근부터 무사퇴근까지 9단원 — 항목별 공단 삽화, 장마다 예방대책, 끼임·지게차·크레인·감전·화재·질식 사고사례(공단 KEY MESSAGE) (PPT를 PDF로 변환)",
+    "file": "files/261122_manufacturing_worker_centered_92.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0126",
+    "title": "건설업 산업안전보건관리비 항목별 사용불가 내역 (2026 개정판)",
+    "category": "법령 · 중처법",
+    "industry": "건설",
+    "date": "2026-11-23",
+    "desc": "고용노동부고시 제2025-11호 기준 — 항목별 사용불가 사례·사용가능 예외·한도(20%·15%·5%)·현장 체크리스트, 2026 액상 이온음료 안내 반영 (20장, PPT를 PDF로 변환)",
+    "file": "files/261123_construction_safety_cost_not_allowed_2026.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0125",
+    "title": "고용노동부 사망재해 조사·지적사항·금전제재 (2027 시행 제도 반영)",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-23",
+    "desc": "3개년(2023~2025) 재해조사 사망사고·업종·유형, 과태료·벌금·과징금 구분, 2026 대기업 감독 사례 + 2027 시행(위험성평가 과태료·신고포상금·작업중지 확대·반복 사망 과징금·산안비 확대) 타임라인·점검표 (28장, PPT를 PDF로 변환)",
+    "file": "files/261123_fatality_inspection_sanctions_2027.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0134",
+    "title": "제조업 유해·위험방지계획서 실무 통합 가이드 (v2026.11.24)",
+    "category": "유해위험방지계획서",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "산안법 제42조·별지 제16호 기준. 대상 판정(13개 업종 300kW·5종 특정설비) → 자료 수집 → 공단 계획서 장별 작성법 → 도면 정합성 → 심사·보완 → 시운전 확인·변경관리 (15쪽). 제출 전 관할 공단 지사 최신 기준 확인 필요.",
+    "file": "files/261124_manufacturing_hazard_prevention_plan_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0133",
+    "title": "건설업 유해·위험방지계획서 실무 통합 가이드 (v2026.11.24)",
+    "category": "유해위험방지계획서",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "산안법 제42조·별지 제17호·별표 10, 공단 56개 단위작업 코드 기준. 대상 공사 7개 유형 판정 → 현장조사 → 작성 → 공학적 검증 → 제출·심사 → 이행확인, 건진법 안전관리계획서와 구분 (15쪽). 구조계산서를 대신하지 않음.",
+    "file": "files/261124_construction_hazard_prevention_plan_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0132",
+    "title": "안전관리자 서류 목록 (건설현장 · 법적근거 포함)",
+    "category": "점검표 · 서식",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "산안법 서류 항목별 중점 CHECK-POINT·법적근거 목록과 '당 현장 적용' 시트(착공 전 안전관리계획서·유해위험방지계획서 등). 엑셀 원본. 조문은 현행 법령과 대조 필요.",
+    "file": "files/261124_construction_safety_manager_document_list.xlsx",
+    "type": "XLSX"
+  },
+  {
+    "no": "SP-0131",
+    "title": "건설업 관리자 법규 준수프로그램 (2026 안전보건 교육 기본서 핵심정리)",
+    "category": "중처법 · 법규 교육",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "공단 2026 안전보건 교육 기본서(건설업) 요약 + 관리자 교육용 법규 준수프로그램: 직책별 역할, 연간 일정표, 반기 자체점검표, 서류 보존기간, 운영 절차 (28장). 과태료·요율은 현행 법령과 대조 필요.",
+    "file": "files/261124_construction_manager_compliance_program.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0130",
+    "title": "제조업 관리자 법규 준수프로그램 (2026 안전보건 교육 기본서 핵심정리)",
+    "category": "중처법 · 법규 교육",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "공단 2026 안전보건 교육 기본서(제조업) 요약 + 관리자 교육용 법규 준수프로그램: 담당자 선임, 방호조치·안전검사, 작업환경측정, 유해위험방지계획서·PSM, 연간 일정표, 반기 자체점검표 (28장). 과태료는 현행 법령과 대조 필요.",
+    "file": "files/261124_manufacturing_manager_compliance_program.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0129",
+    "title": "안전보건 교육 기본서 2026 개정판 - 건설업 (안전보건공단 원본)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-11-24",
+    "desc": "안전보건공단 발행 원본(건설업편, 36쪽). 산안법 주요 내용 16개 항목과 중대재해처벌법 주요 내용. 내용 수정 없이 업종별로 분리.",
+    "file": "files/261124_kosha_basic_safety_edu_construction_2026.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0128",
+    "title": "안전보건 교육 기본서 2026 개정판 - 제조업 (안전보건공단 원본)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-11-24",
+    "desc": "안전보건공단 발행 원본(제조업편, 48쪽). 산안법 주요 내용 21개 항목과 중대재해처벌법 주요 내용. 내용 수정 없이 업종별로 분리.",
+    "file": "files/261124_kosha_basic_safety_edu_manufacturing_2026.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0127",
+    "title": "안전보건 현황 공시 - 중견기업 실천 가이드",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-11-24",
+    "desc": "산안법 제10조의2 안전보건 현황 공시 가이드(2026.11, 행정예고 전 안) 정리와 중견기업 실천 방법(21장). 대상 판단, 공시 항목 7가지, 연간 일정, 투자비 분류, 중처법 반기점검 연계, 등록 전 점검표. 확정 고시 발표 시 재확인 필요.",
+    "file": "files/261124_safety_health_disclosure_midsize_guide.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0141",
+    "title": "발주자·시공자 안전서류 흐름 — 작업계획서·작업허가서는 왜 필요한가",
+    "category": "위험성평가 · JSA · 작업계획서",
+    "industry": "건설",
+    "date": "2026-11-27",
+    "desc": "설계발주 전부터 준공 전까지 누가·언제·무엇을·왜 작성하는지 정리. 안전보건대장·안전관리계획서 → 작업계획서 → 작업허가서 → TBM 흐름, 발주자 의무와 사고 발생 시 신고(CSI·고용노동부) (15쪽). 참고용, 현행 법령 대조 필요.",
+    "file": "files/261127_construction_owner_contractor_safety_docs_flow.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0149",
+    "title": "중대재해처벌법 판결 82건이 남긴 약속 — 사고예방과 2027 안전보건관리체계",
+    "category": "중대재해처벌법 판례집",
+    "industry": "공통",
+    "date": "2026-11-29",
+    "desc": "판결 82건 통계와 사례 기록부(개별 42건: 사고 개요·처벌·법원 지적·교훈), 재해유형별 예방대책(공단 삽화), 2027 위험성평가 과태료·반복 사망 과징금·대법원 2026도7102 판단 기준, 책임자 점검표 18항목·관리감독자 10가지·근로자 약속(50장). 조문은 2026.11 기준 요약, 법제처 대조 필요.",
+    "file": "files/261129_sapa82_cases_accident_prevention_2027_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0161",
+    "title": "건설업 산업안전보건관리비 — 계상·사용·감독 대응",
+    "category": "법령 · 중처법",
+    "industry": "건설",
+    "date": "2026-12-03",
+    "desc": "산안비 계상기준·요율·원가계산서 열람 대응 5단계·과태료, 사용 가능 100품목 판정표(가능/조건부/불가), 사용 불가 7원칙과 질의회시 사례 32건, 목적 외 사용 불이익·건진법 안전관리비 구분, 증빙 체크리스트(35장). 회시는 당시 고시 기준이므로 현행 고시 대조 필요.",
+    "file": "files/261203_construction_industrial_safety_cost_inspection_35.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0162",
+    "title": "명예산업안전감독관 — 선임 기준과 업무 방향 (2026.8.1. 개정 반영)",
+    "category": "안전보건관리체계 교육",
+    "industry": "공통",
+    "date": "2026-12-04",
+    "desc": "근로자대표 추천 시 의무 위촉(법 제23조제2항), 추천 유형 1~4호, 제출서류·서식, 임기·해촉, 사내·사외 감독관 업무, 교육·수당·포상·협의회, 사업장 활동계획(50장). 운영규정 예규 제252호 기준. 사업장 규모 제한·감독 참여 원칙 등은 고용노동부 FAQ 원문 대조 필요, 2021 교재 삽화는 출처 표시.",
+    "file": "files/261204_common_honorary_safety_inspector_selection_duties_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0163",
+    "title": "12대 핵심 안전수칙 및 점검표 — 제조업용 (재해통계·사례 반영, 57장)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-12-04",
+    "desc": "추락·부딪힘·끼임·화재·폭발·질식·폭염 12대 수칙, 유형별 점검표, 2023~2026 사고사망 통계, 대형 참사, 최근 사례·감독·판결, 2026~2027 개정 법령(57장). 2026년 수치는 잠정치, 조문·판결·보도 기반 사례는 확인 필요. 삽화는 고용노동부 안전한 일터 프로젝트(2025) 출처 표시.",
+    "file": "files/261204_manufacturing_12_core_safety_rules_stats_cases_57.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0164",
+    "title": "12대 핵심 안전수칙 및 점검표 — 건설업용 (재해통계·사례 반영, 57장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-12-04",
+    "desc": "추락·부딪힘·끼임·화재·폭발·질식·폭염 12대 수칙, 유형별 점검표(철골 포함), 2023~2026 사고사망 통계, 대형 참사, 최근 추락 사례·감독·판결, 2026~2027 개정 법령(57장). 2026년 수치는 잠정치, 조문·판결·보도 기반 사례는 확인 필요. 삽화는 고용노동부 안전한 일터 프로젝트(2025) 출처 표시.",
+    "file": "files/261204_construction_12_core_safety_rules_stats_cases_57.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0165",
+    "title": "안전점검의 날 행사 PPT — 건설현장용 (사회자 멘트·체크리스트·삽화, 38장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-12-05",
+    "desc": "안전점검의 날 행사 진행용 PPT: 사회자 멘트, 구역별 점검표, 추락·개구부·벽이음·중장비 사례, 조치·기록·보고 절차, 서명란(38장). 법적 근거 조문은 확인 필요. 삽화·사진은 출처 줄에 표시하며 공공누리 유형은 확인 필요.",
+    "file": "files/261205_construction_safety_inspection_day_ppt_38.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0166",
+    "title": "안전점검의 날 행사 PPT — 제조업 공장용 (사회자 멘트·체크리스트·LOTO, 32장)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-12-05",
+    "desc": "안전점검의 날 행사 진행용 PPT: 사회자 멘트, 방호장치·LOTO 점검, 전기·화재·화학물질 체크리스트, 조치·기록·보고 절차, 서명란(32장). 법적 근거 조문은 확인 필요. 삽화·사진은 출처 줄에 표시하며 공공누리 유형은 확인 필요.",
+    "file": "files/261205_manufacturing_safety_inspection_day_ppt_32.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0167",
+    "title": "신입 건설 안전관리자가 겪는 현실 — 6가지 현실·우수사례 사진·12대 핵심 안전수칙·법규 (건설, 40장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-12-06",
+    "desc": "신입 안전관리자의 6가지 현실과 대응 요령, 현장 우수사례 사진 106장(추락·계단·낙하·전기·기계·굴착 등), 12대 핵심 안전수칙 법규 근거(건설업용), 법령 시행본 기준일(40장). 조문·시행일·수치는 법제처 현행 조문 확인 필요, 사진 출처·공공누리 유형 확인 필요.",
+    "file": "files/261206_common_new_safety_manager_reality_photos_law_40.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0168",
+    "title": "신입 제조업 안전관리자가 겪는 현실 — 6가지 현실·기계 방호·위험기계(안전인증·자율안전확인·안전검사)·지게차 크레인 컨베이어·작업계획서·LOTO (제조, 39장)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-12-06",
+    "desc": "제조업 신입 안전관리자의 6가지 현실, 제조업 12대 수칙, 위험기계 안전인증·자율안전확인신고·안전검사 대상, 지게차·크레인·컨베이어 중점사항·작업 전 점검·작업계획서·LOTO 7단계(39장). 조문·주기·품목은 법제처 현행 조문 확인 필요, 사진 출처·공공누리 유형 확인 필요.",
+    "file": "files/261206_manufacturing_new_safety_manager_reality_hazard_machines_loto_39.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0169",
+    "title": "제조업 산업안전보건위원회 운영과 중대재해처벌법 반기점검 — 개선 전후·회의록·일지·서명·사진·결과 게시·명예산업안전감독관 (제조, 30장)",
+    "category": "안전보건관리체계 교육",
+    "industry": "제조",
+    "date": "2026-12-06",
+    "desc": "제조업 설치대상(별표 9), 노사 동수 구성, 명예산업안전감독관 위촉 의무(2026.8.1), 2026 개정 반영, 중처법 반기점검 항목과 증빙, 회의 운영·회의록 개선 전후, 안건 작성 예시, 일지·서명부·사진·게시 증빙, 프레스·지게차·LOTO, 법규·증빙 체크리스트(30장). 조문·시행일은 법제처 현행 조문 확인 필요, 삽화 출처·공공누리 유형 확인 필요.",
+    "file": "files/261206_manufacturing_safety_committee_semiannual_check_before_after_30.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0170",
+    "title": "건설업 노사협의체·산업안전보건위원회와 중대재해처벌법 반기점검 — 개선 전후·회의록·일지·서명·사진·결과 게시·명예산업안전감독관 (건설, 30장)",
+    "category": "안전보건관리체계 교육",
+    "industry": "건설",
+    "date": "2026-12-06",
+    "desc": "건설업 설치기준(120억원)과 노사협의체 비교·구성, 명예산업안전감독관 위촉 의무(2026.8.1), 2026 개정 반영, 중처법 반기점검 항목과 증빙, 회의 운영·회의록 개선 전후, 안건 작성 예시, 일지·서명부·사진·게시 증빙, 개구부·안전대·타워크레인, 법규·증빙 체크리스트(30장). 조문·시행일은 법제처 현행 조문 확인 필요, 삽화 출처·공공누리 유형 확인 필요.",
+    "file": "files/261206_construction_labor_management_council_semiannual_check_before_after_30.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0171",
+    "title": "고용노동부·지자체 불시감독 대응 전략 — 노동감독관 직무집행법 2026.12.8 시행·보도 링크·준비서류 17종·제조업/건설업/30인 미만 (공통, 25장)",
+    "category": "법령 · 중처법",
+    "industry": "공통",
+    "date": "2026-12-07",
+    "desc": "「노동감독관 직무집행법」 2026.12.8 시행(근로감독관→노동감독관, 73년 만의 지방 위임), 5개 시도 332개소·감독관 30명·2027.4 전국 500여 명, 신문·방송 보도 및 공식자료 원문 링크 7건, 지역별 중점 업종, 지자체 위임 13개 법률과 제외 범위(신고사건·중처법·노조법·파견법), 감독 4단계와 시정기한, 실제 불시점검 사례(6대 지적·09:30 통보 13:30 방문), 감독관 핵심 검증 4가지, 사전 요청 3종·상시 보관 14종 서류, 통보 후 4시간 대응 절차, 제조업·건설업 현장 점검 항목, 게시·비치물, 30인 미만 규모별 의무(25장). 조문·수치는 2026.12 기준 요약이므로 법제처 현행 조문 대조 필요, 위임 13개 법률 목록·시정기한은 관할 지자체 공문 확인 필요.",
+    "file": "files/261207_common_surprise_labor_inspection_response_25.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0172",
+    "title": "안전보건관리체계 구축 실무 — 제조업 (제조, 50장)",
+    "category": "법령 · 중처법",
+    "industry": "제조",
+    "date": "2026-12-08",
+    "desc": "고용노동부 가이드북 7가지 핵심요소, 위험성평가 5단계·결정기법 4가지, 중대재해처벌법 시행령 제4조 9가지 의무와 반기 점검·갖출 서류, 사출성형기 끼임·지게차 부딪힘·클램프 깔림·집수조 질식 사례, 제조 우수사례 2곳, 자가진단 20항목·지원사업·1인 안전관리자 구축 로드맵(50장). 교육시간·선임기준·2026 위험성평가 개정은 현행 법령 대조 필요.",
+    "file": "files/261208_manufacturing_safety_health_management_system_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0173",
+    "title": "안전보건관리체계 구축 실무 — 건설업 (건설, 50장)",
+    "category": "법령 · 중처법",
+    "industry": "건설",
+    "date": "2026-12-08",
+    "desc": "고용노동부 가이드북 7가지 핵심요소, 위험성평가 5단계·결정기법 4가지, 중대재해처벌법 시행령 제4조 9가지 의무와 반기 점검·갖출 서류, 비계·달비계 추락·훅 해지장치 맞음 사례, 건설 우수사례와 근로자 눈높이 위험성 판단 기준표, 자가진단 20항목·지원사업·1인 안전관리자 구축 로드맵(50장). 교육시간·선임기준·2026 위험성평가 개정은 현행 법령 대조 필요.",
+    "file": "files/261208_construction_safety_health_management_system_50.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0174",
+    "title": "3정5S 관리감독자 교육 — 사례 중심 (제조, 30장)",
+    "category": "교육자료",
+    "industry": "제조",
+    "date": "2026-12-08",
+    "desc": "정리(적색표)·정돈(섀도우보드·라인)·청소(청소분담도·청소=점검)·청결·습관화와 정품·정량·정위치, 제조업 정리정돈 불량 재해 사례 6가지(넘어짐·깔림·지게차·끼임·공구 방치·화재), 효과, 관리감독자 일일 플로우·주간 점검표·월간 A~D 평가·코칭 5단계(30장). 안전보건규칙 조문·효과 수치는 원문 확인 필요.",
+    "file": "files/261208_manufacturing_3s5s_supervisor_training_cases_30.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0175",
+    "title": "3정5S 관리감독자 교육 — 사례 중심 (건설, 30장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-12-08",
+    "desc": "정리(적색표)·정돈·청소·청결·습관화와 3정, 건설현장 정리정돈 불량 재해 사례 6가지(불안정 적치·통로 장애물·비계발판 과적·위험물 보관소·진흙 계단·화물차 각재 더미 위 작업), 개선 전후, 관리감독자 일일 플로우·주간 점검표·월간 평가·코칭(30장). 안전보건규칙 조문(제187조 등)은 원문 확인 필요.",
+    "file": "files/261208_construction_3s5s_supervisor_training_cases_30.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0176",
+    "title": "일일 안전뉴스 브리핑 제1호 (2026.12.11, 9쪽)",
+    "category": "최신 안전뉴스",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "하루치 산업안전 뉴스 16건을 법령·제도/통계/감독·점검/사고/지자체·기관동향으로 정리한 브리핑. 노동부 3분기 누적 산재 현황(재해자 118,028명 7.3%↑, 사망 1,564명), 위험성평가 과태료 2027.1.1 시행, 동절기 취약사업장 불시점검, 한화에어로 특별감독 473건, 추락사 기소율 7.3%. 법령 시행일 캘린더 7건, 현장 할 일 5가지, 매체·채널 점검목록 40곳 수록. 조문·시행일·수치는 법제처 원문 확인 필요.",
+    "file": "files/261211_common_daily_safety_news_briefing_no1.pdf",
+    "type": "PDF"
+  },
+  {
+    "no": "SP-0177",
+    "title": "고용노동부 공식 유튜브 — 작업별 안전수칙 영상",
+    "category": "안전 동영상",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "지게차 작업 안전수칙 등 작업별 안전 영상을 올리는 노동부 공식 채널. TBM·정기교육 도입부 영상으로 활용.",
+    "link": "https://www.youtube.com/@moelkorea",
+    "type": "유튜브"
+  },
+  {
+    "no": "SP-0178",
+    "title": "안전보건공단 안전문화실천추진단 — 동영상 자료실",
+    "category": "안전 동영상",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "유튜버 긱블 협업 쇼츠(지게차 안전벨트·안전모·끼임사고 방지·오폐수 작업장·온열질환·지붕추락·근골격계), 이과형 협업 쇼츠(질식), 달비계 작업 3대 핵심 안전수칙, 3대 기초안전수칙, 외국인 근로자 화재대피 가이드·안전보건표지 캠페인. 공단이 사업장 교육자료로 활용하라고 안내한 자료.",
+    "link": "https://www.kosha.or.kr/safety1team/tr/reference03.do",
+    "type": "유튜브"
+  },
+  {
+    "no": "SP-0179",
+    "title": "[쇼츠] 지게차 안전벨트 — 고용노동부·긱블 협업",
+    "category": "안전 동영상",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "노동부가 대국민 안전의식 개선과 산재예방을 위해 인플루언서와 협업해 만든 4편 중 1편. 1분 이내라 TBM 도입부에 바로 사용 가능.",
+    "link": "https://www.youtube.com/shorts/Jx6n6Bh8dPk",
+    "type": "유튜브"
+  },
+  {
+    "no": "SP-0180",
+    "title": "안전보건공단 공식 유튜브 「안전보건공단 안젤이」",
+    "category": "안전 동영상",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "공단 대표 채널. 중대재해 사고사례 재해예방 동영상, 캐릭터 안젤이 영상뉴스, 안전보건 교육 동영상을 올립니다. 공단 누리집·위기탈출 안전보건 앱에서도 같은 영상을 볼 수 있습니다. ※업로드 자료를 공단 동의 없이 수정·편집하거나 이를 활용해 다른 저작물을 만들면 저작권법에 저촉될 수 있습니다 — 교육에는 원본 그대로 사용하십시오.",
+    "link": "https://www.youtube.com/@koshamovie",
+    "type": "유튜브"
+  },
+  {
+    "no": "SP-0181",
+    "title": "안전보건공단 유튜브 — 외국인 근로자 안전보건",
+    "category": "안전 동영상",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "외국인 근로자용 안전보건 교육 동영상 채널. 용접작업 화재, 밀폐공간 질식 등 자주 발생하는 재해 예방 교육 동영상을 16개국 언어로 번역해 배포합니다. 외국인 근로자가 있는 위탁사업장 교육에 바로 사용 가능.",
+    "link": "https://www.youtube.com/@kosha_foreigner",
+    "type": "유튜브"
+  },
+  {
+    "no": "SP-0182",
+    "title": "안전보건공단 유튜브 — 안전문화",
+    "category": "안전 동영상",
+    "industry": "공통",
+    "date": "2026-12-11",
+    "desc": "안전문화실천추진단 채널. 유튜버 긱블·이과형 협업 쇼츠(지게차·안전모·끼임·질식·온열질환·지붕추락·근골격계), 3대 기초안전수칙 등 짧은 영상 중심. TBM 도입부 영상으로 적합.",
+    "link": "https://www.youtube.com/@kosha_safety_culture",
+    "type": "유튜브"
+  },
+  {
+    "title": "철골조 공장 신축공사 공정별 안전교육 (건설, 33장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-12-12",
+    "desc": "매트기초 → 철골 세우기·조립 → 판넬 → 사무실 내부 마감까지 공정별 위험요인과 예방대책. 작업계획서·작업허가서·TBM 작성 포함(33장). 조문·시행일은 법제처 현행 조문 확인 필요, 삽화 출처·공공누리 유형 확인 필요.",
+    "file": "files/261212_construction_steel_factory_new_build_training.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "단독주택 신축공사 공정별 안전교육 (건설, 34장)",
+    "category": "교육자료",
+    "industry": "건설",
+    "date": "2026-12-12",
+    "desc": "터파기·기초 → 골조 → 지붕 → 외벽·창호 → 설비·전기 → 내부 마감까지 공정별 위험요인과 예방대책. 작업계획서·작업허가서·TBM 작성 포함(34장). 조문·시행일은 법제처 현행 조문 확인 필요, 삽화 출처·공공누리 유형 확인 필요.",
+    "file": "files/261212_construction_detached_house_new_build_training.pdf",
+    "type": "PDF"
+  }
 ]
