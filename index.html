@@ -27,7 +27,9 @@ a{color:inherit}
 @media(max-width:640px){.toplink{display:none}.logo span{font-size:17px}}
 /* 배너 */
 .hero{background:linear-gradient(100deg,#d6ecfb 0%,#eaf6ff 55%,#fff6c7 100%);border-bottom:4px solid var(--yel)}
-.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding-block:clamp(10px,2vw,20px)}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:clamp(8px,1.2vw,12px)}
+.hero .txt{flex:1 1 240px}
+.hero .quick{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px}
 .hero .mark{height:clamp(48px,6vw,72px);width:auto;flex:none}
 .hero h1{margin:0;font-size:clamp(20px,2.8vw,30px);font-weight:900;line-height:1.1;letter-spacing:-.5px}
 .hero h1 em{font-style:normal;color:var(--grn)}
@@ -134,10 +136,11 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
 
 <section class="hero"><div class="wrap">
   <img class="mark" src="img/logo.svg?v=2" alt="" width="160" height="140">
-  <div>
+  <div class="txt">
     <h1>세이프티플럼 <em>AI</em> 안전관리자 자료실</h1>
     <p>안전한 오늘, 행복한 내일을 만드는 산업안전 실무 자료</p>
-    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">
+  </div>
+  <div class="quick">
     <a class="blogbtn" style="margin-top:0" href="https://safetyplum.blogspot.com" target="_blank" rel="noopener">▶ 블로그 · 업무 자료실</a>
     <a class="blogbtn" style="margin-top:0" href="https://kefplaza.com/web/pages/gc78056b.do" target="_blank" rel="noopener">경총 안전자료실</a>
     <a class="blogbtn" style="margin-top:0" href="https://www.cak.or.kr/lay1/bbs/S1T8C48/A/16/list.do" target="_blank" rel="noopener">종건 대한건설협회</a>
@@ -146,7 +149,6 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
     <a class="blogbtn" style="margin-top:0" href="https://portal.kosha.or.kr/easymode" target="_blank" rel="noopener">산업안전포털 쉬운모드</a>
     <a class="blogbtn" style="margin-top:0" href="https://portal.kosha.or.kr/archive/imprtnDsstrAlrame/CSADV50000/CSADV50000M01" target="_blank" rel="noopener">중대재해 사이렌</a>
     <a class="blogbtn" style="margin-top:0" href="https://safety.labortoday.co.kr/mx/companies" target="_blank" rel="noopener">중대재해 감시 플랫폼</a>
-    </div>
   </div>
   <div class="slogan">안전이 최우선입니다!<small>함께 만드는 안전한 일터</small></div>
 </div></section>
