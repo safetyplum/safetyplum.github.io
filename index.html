@@ -283,7 +283,7 @@ fetch("files.json",{cache:"no-store"}).then(r=>r.json()).then(load)
 <script data-goatcounter="https://safetyplum.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 fetch("https://safetyplum.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){document.getElementById("vcnt").textContent=d.count;document.getElementById("visits-total").hidden=false}}).catch(()=>{});
-(function(){var t=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));var s=t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");fetch("https://safetyplum.goatcounter.com/counter/TOTAL.json?start="+s+"&end="+s).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count!==undefined){document.getElementById("vcnt-today").textContent=d.count;document.getElementById("visits").hidden=false}}).catch(()=>{});})();
+(function(){var t=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));var s=t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");fetch("https://safetyplum.goatcounter.com/counter/TOTAL.json?start="+s).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count!==undefined){document.getElementById("vcnt-today").textContent=d.count;document.getElementById("visits").hidden=false}}).catch(()=>{});})();
 </script>
 </body>
 </html>
