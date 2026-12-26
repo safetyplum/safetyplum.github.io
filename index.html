@@ -1,314 +1,394 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>세이프티플럼 AI 안전관리자 자료실</title>
-<link rel="icon" type="image/png" href="img/favicon.png?v=2">
-<link rel="apple-touch-icon" href="img/favicon.png?v=2">
-<meta name="description" content="산업안전보건법 · 중대재해처벌법 실무 양식, 점검표, 교육자료, 웹도구를 무료로 공유하는 안전자료실">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#eaf4fb;--panel:#ffffff;--ink:#111111;--sub:#4a5560;--line:#c9dcea;--sky:#cfe6f6;--sky2:#dcefff;
---yel:#ffd400;--org:#c45a00;--grn:#1f8a4c;--focus:#0b5cad}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,14px)}
-/* 상단 줄 */
-.topbar{background:var(--panel);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px;text-decoration:none;white-space:nowrap}
-.logo img{width:40px;height:40px;object-fit:contain;flex:none}
-.topbar input{flex:1;max-width:460px;margin-left:auto;font:inherit;border:1px solid var(--line);border-radius:999px;padding:9px 16px;min-height:44px;background:var(--bg)}
-.toplink{font-size:14px;white-space:nowrap;text-decoration:none;font-weight:500}
-@media(max-width:640px){.toplink{display:none}.logo span{font-size:17px}}
-/* 배너 */
-.hero{background:linear-gradient(100deg,#d6ecfb 0%,#eaf6ff 55%,#fff6c7 100%);border-bottom:4px solid var(--yel)}
-.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:clamp(8px,1.2vw,12px)}
-.hero .txt{flex:1 1 240px}
-.hero .quick{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px}
-.hero .mark{height:clamp(48px,6vw,72px);width:auto;flex:none}
-.hero h1{margin:0;font-size:clamp(20px,2.8vw,30px);font-weight:900;line-height:1.1;letter-spacing:-.5px}
-.hero h1 em{font-style:normal;color:var(--grn)}
-.hero p{margin:4px 0 0;font-size:clamp(12px,1.2vw,14px);font-weight:500}
-.blogbtn{display:inline-block;margin-top:8px;font-size:12px;white-space:nowrap;font-weight:700;text-decoration:none;background:var(--yel);border:1px solid var(--ink);border-radius:8px;padding:5px 10px}
-.slogan{display:none;margin-left:auto;font-weight:900;font-size:clamp(18px,2.4vw,28px);line-height:1.35;color:#0b3d6b;border-left:5px solid var(--org);padding-left:16px}
-.slogan small{display:block;font-size:.62em;font-weight:700;color:var(--sub)}
-.adslot{max-width:1240px;margin:18px auto 0;padding:0 max(4vw,14px);text-align:center}
-.adslot small{display:block;font-size:12px;color:var(--sub);margin-bottom:4px}
-.adslot ins{display:block;min-height:90px}
-/* 메뉴 */
-.menu{background:var(--sky);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.menu .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.menu button{flex:none;font:inherit;font-size:14px;font-weight:700;background:none;border:0;border-bottom:3px solid transparent;padding:9px 11px 6px;min-height:40px;cursor:pointer;color:var(--ink)}
-.menu button[aria-pressed=true]{border-bottom-color:var(--org)}
-/* 분류 카드 */
-.top{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:10px;align-items:start;margin:10px 0}
-.top .box{display:flex;flex-direction:column;justify-content:flex-start}
-.top .box h3{font-size:15px}.top .box p{font-size:12px}
-.card.lk{text-decoration:none}
-.card.lk .n{background:#ffd400;border-color:#111;font-weight:700}
-.top .stat b{font-size:17px}
-.top .stat div{font-size:11.5px}
-.top .stat{margin-top:10px}
-.top aside p{font-size:14.5px;line-height:1.65}
-.use{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
-.use li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.6}
-.use li::before{content:"";position:absolute;left:3px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--y,#ffd400)}
-.ask{display:block;margin-top:12px;text-align:center;font-weight:700;font-size:14px;text-decoration:none;
-background:#ffd400;border:1px solid #111;border-radius:8px;padding:10px;min-height:44px;line-height:1.6}
-@media(max-width:900px){.top{grid-template-columns:1fr}}
-.cards{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
-@media(max-width:900px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 4px 6px;min-height:44px;text-align:center;cursor:pointer;font:inherit;color:var(--ink);transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(11,61,107,.12)}
-.card svg{width:22px;height:22px;stroke:#0b3d6b;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card b{display:block;font-size:13px;line-height:1.25;margin-top:2px}
-.card small{display:block;font-size:11px;line-height:1.3;color:var(--sub)}
-.card .n{display:inline-block;margin-top:3px;font-size:11px;font-weight:700;background:var(--sky2);border-radius:999px;padding:1px 10px}
-.card.hot{background:#fff1e6;border-color:#f3c39b}.card.hot svg{stroke:var(--org)}
-.card.tool{background:#fff9d6;border-color:#ecd66b}
-/* 본문 2단 */
-.main{margin-bottom:24px}
-@media(max-width:900px){.main{grid-template-columns:1fr}}
-.h2{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}
-.h2 h2{margin:0;font-size:22px;border-left:5px solid var(--grn);padding-left:10px}
-.h2 a{font-size:14px;color:var(--sub);text-decoration:none}
-.news{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
-@media(max-width:900px){.news{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:560px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.post{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none}
-.post .thumb{display:flex;align-items:center;gap:4px;padding:3px 6px;background:var(--sky)}
-.post .thumb span{font-size:10px;font-weight:700;color:#0b3d6b}
-.badge{font-style:normal;font-size:10px;font-weight:700;background:var(--yel);border-radius:4px;padding:1px 5px}
-.badge.r{background:#ffd9bf}
-.post .tx{padding:6px 8px;flex:1;display:flex;flex-direction:column}
-.post b{font-size:12px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.post small{margin-top:auto;padding-top:4px;font-size:10px;color:var(--sub)}
-/* 오른쪽 */
-.side{display:grid;gap:14px}
-.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
-.box h3{margin:0 0 4px;font-size:13px}
-.box p{margin:0;font-size:11px;line-height:1.45}
-.promise{margin-top:5px!important;font-weight:900;font-size:12px!important;color:var(--grn)}
-.stat{display:flex;gap:5px;margin-top:6px}
-.stat div{flex:1;background:var(--bg);border-radius:6px;padding:3px;text-align:center;font-size:10px}
-.stat b{display:block;font-size:14px}
-.rank{list-style:none;margin:0;padding:0}
-.rank li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
-.rank li:first-child{border-top:0}
-.rank i{font-style:normal;font-weight:900;width:22px;text-align:center}
-.rank span{flex:1}.rank em{font-style:normal;font-weight:700;font-size:13px;background:var(--sky2);border-radius:999px;padding:1px 9px}
-.btnY{display:flex;align-items:center;justify-content:center;min-height:32px;margin-top:6px;font-size:12px;border-radius:8px;background:var(--yel);color:#111;text-decoration:none;font-weight:700}
-/* 전체 목록 */
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
-select,.tools input{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
-.tools input{flex:1 1 240px}
-.list{background:var(--panel);border:1px solid var(--line);border-radius:12px}
-.row{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
-.row:first-child{border-top:0}
-.kind{font-size:13px;font-weight:700;text-align:center;border:1px solid var(--line);border-radius:6px;padding:6px 0;background:var(--sky)}
-.t{font-weight:700;margin:0;overflow-wrap:anywhere}
-.m{font-size:13px;color:var(--sub);margin:2px 0 0}
-.m span+span::before{content:" · "}
-.d{font-size:14px;margin:4px 0 0;color:var(--sub)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--yel);color:#111;text-decoration:none;font-weight:700;white-space:nowrap}
-.empty{padding:36px 16px;text-align:center;color:var(--sub)}
-@media(max-width:600px){.row{grid-template-columns:52px minmax(0,1fr)}.row .btn{grid-column:1/-1}}
-.pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:16px}
-.pg{min-width:44px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--panel);border-radius:8px;cursor:pointer;font:inherit}
-.pg[aria-current=page]{background:var(--yel);border-color:var(--yel);font-weight:700}
-.pg:disabled{opacity:.4;cursor:default}
-.pginfo{width:100%;text-align:center;font-size:13px;color:var(--sub)}
-.notice{border:1px solid var(--org);color:var(--org);border-radius:10px;padding:12px 16px;font-size:14px;margin:22px 0;background:var(--panel)}
-footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;line-height:1.8;padding:20px 0}
-.m .no{font-weight:700;color:#2E6DA4;letter-spacing:.02em}
-</style>
-<link rel="canonical" href="https://safetyplum.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="세이프티플럼 안전관리자 자료실">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:url" content="https://safetyplum.github.io/">
-<meta property="og:title" content="세이프티플럼 AI 안전관리자 자료실">
-<meta property="og:description" content="산업안전보건법 · 중대재해처벌법 실무 양식, 점검표, 교육자료, 웹도구를 무료로 공유하는 안전자료실">
-<meta property="og:image" content="https://safetyplum.github.io/img/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="세이프티플럼 AI 안전관리자 자료실">
-<meta name="twitter:description" content="산업안전보건법 · 중대재해처벌법 실무 양식, 점검표, 교육자료, 웹도구를 무료로 공유하는 안전자료실">
-<meta name="twitter:image" content="https://safetyplum.github.io/img/og.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"세이프티플럼 안전관리자 자료실",
-"alternateName":"세이프티플럼","url":"https://safetyplum.github.io/",
-"description":"산업안전보건법·중대재해처벌법 실무 양식, 점검표, 교육자료, 웹도구를 무료로 공유하는 안전자료실",
-"inLanguage":"ko-KR",
-"publisher":{"@type":"Organization","name":"한국재해예방관리원(주)","url":"https://safetyplum.github.io/"},
-"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://safetyplum.github.io/catalogue.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}
-</script>
-</head>
-<body>
-<header class="topbar"><div class="wrap">
-  <a class="logo" href="./"><img src="img/logo.svg?v=2" alt="" width="40" height="40"><span>안전관리자 자료실</span></a>
-  <input type="search" id="q" placeholder="자료 검색 (예: 위험성평가, 지게차)" aria-label="자료 검색">
-  <a class="toplink" href="https://safetyplum.blogspot.com" target="_blank" rel="noopener">구글 블로그</a>
-  <a class="toplink" href="https://cafe.daum.net/ansansafery" target="_blank" rel="noopener">다음 카페</a>
-  <a class="toplink" href="https://blog.naver.com/safetyplum" target="_blank" rel="noopener">네이버 블로그</a>
-  <a class="toplink" href="https://koshanet.tistory.com" target="_blank" rel="noopener">티스토리 블로그</a>
-</div></header>
-
-<section class="hero"><div class="wrap">
-  <img class="mark" src="img/logo.svg?v=2" alt="" width="160" height="140">
-  <div class="txt">
-    <h1>세이프티플럼 <em>AI</em> 안전관리자 자료실</h1>
-    <p>안전한 오늘, 행복한 내일을 만드는 산업안전 실무 자료</p>
-  </div>
-  <div class="quick">
-    <a class="blogbtn" style="margin-top:0" href="https://anjeonbriefing.blogspot.com" target="_blank" rel="noopener">▶ 안전뉴스 브리핑</a>
-    <a class="blogbtn" style="margin-top:0" href="https://koshanet.tistory.com" target="_blank" rel="noopener">티스토리 · 자료 목록</a>
-    <a class="blogbtn" style="margin-top:0" href="https://kefplaza.com/web/pages/gc78056b.do" target="_blank" rel="noopener">경총 안전자료실</a>
-    <a class="blogbtn" style="margin-top:0" href="https://www.cak.or.kr/lay1/bbs/S1T8C48/A/16/list.do" target="_blank" rel="noopener">종건 대한건설협회</a>
-    <a class="blogbtn" style="margin-top:0" href="https://www.kosca.or.kr/bbs/list.do?bbsId=BBS000340&amp;menuId=MENU001123" target="_blank" rel="noopener">전건 대한전문건설협회</a>
-    <a class="blogbtn" style="margin-top:0" href="https://smartsearch.kosha.or.kr" target="_blank" rel="noopener">안전보건법령 스마트검색</a>
-    <a class="blogbtn" style="margin-top:0" href="https://portal.kosha.or.kr/easymode" target="_blank" rel="noopener">산업안전포털 쉬운모드</a>
-    <a class="blogbtn" style="margin-top:0" href="https://portal.kosha.or.kr/archive/imprtnDsstrAlrame/CSADV50000/CSADV50000M01" target="_blank" rel="noopener">중대재해 사이렌</a>
-    <a class="blogbtn" style="margin-top:0" href="https://safety.labortoday.co.kr/mx/companies" target="_blank" rel="noopener">중대재해 감시 플랫폼</a>
-  </div>
-  <div class="slogan">안전이 최우선입니다!<small>함께 만드는 안전한 일터</small></div>
-</div></section>
-
-<nav class="menu" aria-label="분류 메뉴"><div class="wrap" id="menu"></div></nav>
-
-<main class="wrap">
-  <div class="top">
-    <div class="cards" id="cards"></div>
-    <aside class="box">
-      <h3>🌱 자료실 소개</h3>
-      <p>산업현장의 안전을 위한 법령 요약, 교육자료, 점검표, 웹도구를 쉽고 정확하게 공유합니다. 회사명 없는 일반 자료만 올립니다.</p>
-      <div class="stat"><div>등록 자료<b id="cnt">–</b></div><div>웹도구<b id="tcnt">–</b></div><div id="visits">오늘 방문<b id="vcnt-today">–</b></div><div id="visits-total" hidden>누적 방문<b id="vcnt"></b></div></div>
-    </aside>
-  </div>
-
-  <div class="main">
-    <section>
-      <div class="h2"><h2>최신 자료</h2><a href="#all">전체보기 ›</a></div>
-      <div class="news" id="news"></div> 
-    </section>
-    <ul class="rank" id="rank" hidden></ul>
-  </div>
-
-  <section id="all">
-    <div class="h2"><h2 id="alltitle">전체 자료</h2></div>
-    <div class="tools">
-      <input type="search" id="q2" placeholder="자료명 · 설명 검색" aria-label="목록 검색">
-      <select id="ind" aria-label="업종"><option value="">전체 업종</option><option>공통</option><option>제조</option><option>건설</option></select>
-      <select id="sort" aria-label="정렬"><option value="new">최신순</option><option value="name">이름순</option></select>
-    </div>
-    <div class="list" id="list"><div class="empty">자료 목록을 불러오는 중입니다…</div></div>
-    <nav class="pager" id="pager" aria-label="쪽 이동"></nav>
-  </section>
-  <p class="notice">법령 관련 자료는 작성일 기준입니다. 사용 전 국가법령정보센터 현행 조문과 안전보건공단 안전보건법령 스마트검색으로 대조하시기 바랍니다.</p>
-</main>
-  <!-- 광고 칸(맨 아래): 애드센스 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX·data-ad-slot 값을 실제 값으로 교체, hidden 삭제 -->
-  <div class="adslot" id="adslot" hidden>
-    <small>광고</small>
-    <!--
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
-    -->
-  </div>
- <footer><div class="wrap">
-  한국재해예방관리원(주) · 노동부지정 재해예방전문기관 · 안전관리전문기관<br>
-  블로그: <a href="https://safetyplum.blogspot.com" target="_blank" rel="noopener">safetyplum.blogspot.com</a> · 카페: <a href="https://cafe.daum.net/ansansafery" target="_blank" rel="noopener">cafe.daum.net/ansansafery</a> · 티스토리: <a href="https://koshanet.tistory.com" target="_blank" rel="noopener">koshanet.tistory.com</a> · 참고: <a href="https://safety.labortoday.co.kr/mx/companies" target="_blank" rel="noopener">중대재해 감시 플랫폼</a> · 자료실: safetyplum.github.io
-</div></footer>
-<script>
-{
-const ICON={
- board:'<path d="M21 12a8 8 0 0 1-8 8H7l-4 3V8a4 4 0 0 1 4-4h6a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/>',
- plan2:'<path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5"/><path d="M9 13l2 2 4-4"/>',
- video:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9Z"/>',
- news:'<path d="M4 5h11v14H5a1 1 0 0 1-1-1V5Z"/><path d="M15 8h4a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-4"/><path d="M7 8h5M7 11h5M7 14h5"/>',
- law:'<path d="M12 4v16M6 20h12M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/>',
- chem:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7 15h10"/>',
- risk:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 13l2 2 4-4"/>',
- plan:'<path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/>',
- edu:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',
- spec:'<path d="M12 2l3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z"/>',
- form:'<path d="M3 7h7l2 2h9v11H3z"/>',
- acc:'<path d="M12 3a6 6 0 0 0-6 6v6h12V9a6 6 0 0 0-6-6zM4 19h16M12 1v1M4 6l1 1M20 6l-1 1"/>',
- cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h3"/>',
- work:'<path d="M12 3l7 18H5zM9.5 13h5M7.5 17h9"/>',
- lawedu:'<path d="M3 6h12v13H3zM15 9h6v10h-6M6 10h6M6 13h6"/>',
- sys:'<rect x="9" y="2" width="6" height="4" rx="1"/><rect x="2" y="18" width="6" height="4" rx="1"/><rect x="16" y="18" width="6" height="4" rx="1"/><path d="M12 6v4M5 18v-4h14v4"/>'
-};
-const LINKS=[
- {t:"안전수칙 포스터",s:"현장 게시용",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/110.html",n:"바로가기",cls:"tool"},
- {t:"건의 · 정보공유",s:"자료 요청·오류 신고",i:"board",u:"board.html",n:"바로가기",cls:"hot"},
-];
-const CATS=[
- {c:"최신 안전뉴스",s:"매일 발행 브리핑",i:"news",cls:"hot"},
- {c:"법령 · 중처법",s:"법령·질의회시",i:"law"},
- {c:"화학물질 위험성평가",s:"CHARM·웹도구",i:"chem",cls:"tool"},
- {c:"위험성평가 · JSA · 작업계획서",s:"JSA·TBM·작업계획서",i:"risk"},
- {c:"유해위험방지계획서",s:"제조·건설",i:"plan"},
- {c:"안전관리계획서",s:"건진법·시공계획서",i:"plan2"},
- {c:"안전 동영상",s:"노동부·공단 영상",i:"video"},
- {c:"교육자료",s:"교안·동영상",i:"edu"},
- {c:"정기 안전보건교육",s:"월별 정기교육",i:"cal"},
- {c:"공종 · 작업별 교육",s:"공종·기계·작업",i:"work"},
- {c:"중처법 · 법규 교육",s:"중처법·법규준수",i:"lawedu"},
- {c:"안전보건관리체계 교육",s:"체계·산안위·도급",i:"sys"},
- {c:"특별교육",s:"39개 작업",i:"spec"},
- {c:"점검표 · 서식",s:"점검표·계획서",i:"form"},
- {c:"중대재해처벌법 판례집",s:"판결·양형·재발방지",i:"acc",cls:"hot"}
-];
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let rows=[],cat="전체",page=1;
-const mq=matchMedia("(max-width:600px)");let PER=mq.matches?10:20;
-mq.addEventListener("change",()=>{PER=mq.matches?10:20;page=1;render()});
-const n=c=>c==="전체"?rows.length:rows.filter(r=>r.category===c).length;
-const href=r=>esc(r.file||r.link);
-function setCat(c,scroll){cat=c;page=1;render();if(scroll)$("#all").scrollIntoView({behavior:"smooth"})}
-function render(){
-  $("#menu").innerHTML=["전체",...CATS.map(x=>x.c)].map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${c==="전체"?"홈":esc(c)}</button>`).join("");
-  $("#cards").innerHTML=CATS.map(x=>`<button class="card ${x.cls||""}" data-c="${esc(x.c)}"><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.c.replace(" · ","·"))}</b><small>${esc(x.s)}</small><span class="n">${n(x.c)}건</span></button>`).join("")
-    +LINKS.map(x=>`<a class="card lk ${x.cls||""}" href="${esc(x.u)}"${x.u.startsWith("http")?' target="_blank" rel="noopener"':""}><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.t)}</b><small>${esc(x.s)}</small><span class="n">${esc(x.n)}</span></a>`).join("");
-  const latest=[...rows].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.no||"").localeCompare(a.no||"")).slice(0,6);
-  $("#news").innerHTML=latest.map(r=>`<a class="post" href="${href(r)}" target="_blank" rel="noopener"><div class="thumb"><span>${esc(r.type||"PDF")}</span><em class="badge ${r.category==="중대재해처벌법 판례집"?"r":""}">${esc(r.category.replace(" · ","·"))}</em></div><div class="tx"><b>${esc(r.title)}</b><small>${r.no?esc(r.no)+" · ":""}${esc(r.date)} · ${esc(r.industry)}</small></div></a>`).join("");
-  $("#rank").innerHTML=CATS.map(x=>({...x,k:n(x.c)})).filter(x=>x.k).sort((a,b)=>b.k-a.k).slice(0,5).map((x,i)=>`<li><i>${i+1}</i><span>${esc(x.c)}</span><em>${x.k}건</em></li>`).join("");
-  const tools=rows.filter(r=>r.type==="웹도구").length;$("#cnt").textContent=rows.length-tools;$("#tcnt").textContent=tools;
-  $("#alltitle").textContent=cat==="전체"?"전체 자료":cat;
-  const q=($("#q2").value||$("#q").value).trim().toLowerCase(),ind=$("#ind").value;
-  let v=rows.filter(r=>(cat==="전체"||r.category===cat)&&(!ind||r.industry===ind)&&(!q||(r.title+" "+(r.desc||"")+" "+(r.no||"")).toLowerCase().includes(q)));
-  v.sort($("#sort").value==="name"?(a,b)=>a.title.localeCompare(b.title,"ko"):(a,b)=>(b.date||"").localeCompare(a.date||"")||(b.no||"").localeCompare(a.no||""));
-  const pages=Math.max(1,Math.ceil(v.length/PER));if(page>pages)page=pages;
-  $("#list").innerHTML=v.length?v.slice((page-1)*PER,page*PER).map(r=>`<div class="row"><div class="kind">${esc(r.type||"파일")}</div><div><p class="t">${esc(r.title)}</p><p class="m">${r.no?`<span class="no">${esc(r.no)}</span>`:""}<span>${esc(r.category)}</span><span>${esc(r.industry)}</span><span>${esc(r.date)}</span></p>${r.desc?`<p class="d">${esc(r.desc)}</p>`:""}</div><a class="btn" href="${href(r)}" target="_blank" rel="noopener">열기</a></div>`).join("")
-    :`<div class="empty">${rows.length?"조건에 맞는 자료가 없습니다.":"아직 등록된 자료가 없습니다."}</div>`;
-  let pg="";
-  if(pages>1){pg+=`<button class="pg" data-p="${page-1}" ${page===1?"disabled":""}>이전</button>`;
-    for(let i=1;i<=pages;i++)pg+=`<button class="pg" data-p="${i}" aria-current="${i===page?"page":"false"}">${i}</button>`;
-    pg+=`<button class="pg" data-p="${page+1}" ${page===pages?"disabled":""}>다음</button><span class="pginfo">${v.length}건 중 ${(page-1)*PER+1}–${Math.min(page*PER,v.length)}</span>`}
-  $("#pager").innerHTML=pg;
-}
-$("#menu").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setCat(b.dataset.c,b.dataset.c!=="전체")});
-$("#cards").addEventListener("click",e=>{const b=e.target.closest(".card");if(b)setCat(b.dataset.c,true)});
-$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"){$("#q2").value=$("#q").value;setCat("전체",true)}});
-["#q2","#ind","#sort"].forEach(s=>$(s).addEventListener("input",()=>{page=1;render()}));
-$("#pager").addEventListener("click",e=>{const b=e.target.closest(".pg");if(!b||b.disabled)return;page=+b.dataset.p;render();$("#all").scrollIntoView({behavior:"smooth"})});
-const load=d=>{rows=d;render()};
-fetch("files.json",{cache:"no-store"}).then(r=>r.json()).then(load)
-  .catch(()=>{if(window.PREVIEW_DATA)load(window.PREVIEW_DATA);else $("#list").innerHTML='<div class="empty">목록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div>'});
-}
-</script>
-<script data-goatcounter="https://safetyplum.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script>
-fetch("https://safetyplum.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){document.getElementById("vcnt").textContent=d.count;document.getElementById("visits-total").hidden=false}}).catch(()=>{});
-(function(){var t=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));var s=t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");fetch("https://safetyplum.goatcounter.com/counter/TOTAL.json?start="+s).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count!==undefined){document.getElementById("vcnt-today").textContent=d.count;document.getElementById("visits").hidden=false}}).catch(()=>{});})();
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세이프티플럼 안전뉴스 브리핑</title><meta name="description" content="제조업·건설업 안전관리자 실무 자료, 안전수칙 SOP 작업표준 335종">
+<style>body{font-family:sans-serif;margin:0;background:#f4f6fa;color:#111;line-height:1.6}main{max-width:900px;margin:auto;padding:16px}
+.banner{background:#0b3d91;color:#fff;padding:32px 18px;border-radius:14px;text-align:center}.banner h1{margin:0;font-size:34px}
+.btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:16px 0}
+.btn{background:#f7c600;color:#111;font-weight:bold;text-align:center;padding:16px 10px;border-radius:10px;text-decoration:none}
+.card{background:#fff;border-radius:12px;padding:18px;margin:14px 0}input{width:100%;padding:14px;font-size:18px;box-sizing:border-box;border:2px solid #0b3d91;border-radius:10px}
+li{margin:7px 0}.quick{background:#fff;border:3px solid #f7c600;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.quick h2{margin-top:0;font-size:26px;text-align:center}
+.quick ol{list-style:none;padding:0;margin:0}
+.quick li{margin:10px 0}
+.quick a{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff8d6;border:2px solid #f7c600;border-radius:10px;padding:16px;font-size:19px;font-weight:bold;text-decoration:none;color:#111}
+.quick a:hover,.quick a:active{background:#f7c600}
+.quick small{display:block;font-size:14px;font-weight:normal;color:#444;margin-top:3px}
+.quick .go{flex:none;background:#0b3d91;color:#fff;border-radius:999px;padding:6px 12px;font-size:15px}
+a{color:#0b3d91}h2{background:#0b3d91;color:#fff;padding:12px 16px;border-radius:8px}</style></head><body><main>
+<div class="banner"><h1>세이프티플럼 안전뉴스 브리핑</h1><p>제조업·건설업 안전관리자 실무 자료실 — 안전수칙 SOP 작업표준 335종</p></div>
+<section class="quick" id="quick"><h2>안전수칙 바로가기</h2><p style="text-align:center;margin:0 0 8px">누르면 바로 이동합니다.</p><ol>
+<li><a href="https://anjeonbriefing.blogspot.com/search/label/안전뉴스%20브리핑"><span>1. 안전뉴스 브리핑<small>매일 안전뉴스 모음</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/20.html"><span>2. JSA 안전수칙 — 공통<small>공통 JSA 포스터</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/jsa-38.html"><span>3. JSA 안전수칙 — 제조<small>제조 JSA 38종</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/jsa-27.html"><span>4. JSA 안전수칙 — 건설<small>건설 JSA 27종</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/110.html"><span>5. 안전수칙 포스터 110종<small>현장 게시용 포스터</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html"><span>6. 안전수칙 SOP 작업표준 전체 305종<small>엑셀·검색창 포함</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-76.html"><span>7. SOP 공통 76종<small>공통 기인물</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html"><span>8. SOP 제조 121종<small>제조 기인물 (전체 글에서 보기)</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html"><span>9. SOP 건설 108종<small>건설 기인물 (전체 글에서 보기)</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-30.html"><span>10. 관리적 사항 30종<small>관리수칙·관리절차·관리표준</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/blog-post.html"><span>11. 안전수칙 법령 중처법 380장<small>법령·노동부 지적 그림</small></span><span class="go">이동 ›</span></a></li>
+<li><a href="https://drive.google.com/uc?export=download&id=1gVUuk_yL1KpJ3faisEH_RgHkkWperldD"><span>12. 전체 335개 목록 엑셀 다운로드<small>번호·제목·링크 엑셀</small></span><span class="go">이동 ›</span></a></li>
+</ol></section>
+<div class="btns">
+<a class="btn" href="https://anjeonbriefing.blogspot.com/search/label/안전뉴스%20브리핑">안전뉴스 브리핑</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/20.html">JSA 안전수칙</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/110.html">안전수칙 포스터 110종</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html">안전수칙 SOP 작업표준 전체 305종</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/sop-76.html">SOP 공통 76종</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html">SOP 제조 121종</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html">SOP 건설 108종</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/sop-30.html">SOP 관리적 사항 30종</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com/2026/12/blog-post.html">안전수칙 법령 중처법 380장</a>
+<a class="btn" href="https://anjeonbriefing.blogspot.com">구글블로그</a>
+<a class="btn" href="https://koshanet.tistory.com/48">티스토리</a>
+<a class="btn" href="https://blog.naver.com/safetyplum">네이버 블로그</a>
+</div>
+<div class="card"><h2>최신 자료</h2><ul>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/15-20261225.html">일일 안전뉴스 브리핑 제15호 — 2026.12.25</a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-305_1.html">기인물 안전수칙 SOP 포스터 305종 (엑셀·검색창)</a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-76.html">공통 기인물 안전수칙 SOP 포스터 76종</a></li>
+<li><a href="https://anjeonbriefing.blogspot.com/2026/12/sop-30.html">관리적 사항 관리수칙 SOP 포스터 30종</a></li>
+<li><a href="https://koshanet.tistory.com/48">티스토리 기인물 305종</a></li>
+</ul>
+<p><a class="btn" style="display:block" href="https://drive.google.com/uc?export=download&id=1gVUuk_yL1KpJ3faisEH_RgHkkWperldD">전체 335개 목록 엑셀 다운로드</a></p></div>
+<div class="card"><h2>제목 검색 — 335개</h2>
+<input id="q" type="search" placeholder="찾고 싶은 기인물을 입력하세요 (예: 사다리, 지게차, 용접)" oninput="f()">
+<p id="cnt">전체 335개 — 제목을 누르면 원본이 다운로드됩니다.</p>
+<ul id="list"><li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1emdV9OL_Bp9CwrjoISoqP-RL5802NOM_">001. 사다리 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1CHwyix_8XQcDiaxdrX9R3l2h57hsu8-z">002. 비계 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1p7EJC480Mn2CShw7uf0LZvFo7QJORW4B">003. 이동식비계 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1YqO3ZQ-Lin0sLYQIn8qfGlfGw2D3Xq6k">004. 고소작업대 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1vK_oxyjLbxP_bJdwboSLKSAvM1b1GyJ-">005. 지게차 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1C8ixkbTR0oQ0jigMwdASh0UPCBcBbx76">006. 굴착기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1hHWFKLgfpcSU1XwfD3kl0NFJth4cSrj0">007. 이동식크레인 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1W6HJFxvfOS7FsMnKMqfHpTUdItoFIsVj">008. 타워크레인 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1XDt6pNYdvywANTU5iSftJmXE-pZL1oBX">009. 덤프트럭 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1KEK_yYbODuA9LDXBCACoP-l7Ng-ub8sn">010. 화물자동차 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=15B4slPb9lyrXDMpdJifuY9bK6OKP9hVv">011. 컨베이어 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Yn0Sw2dE2Dsg2ioMicio-jExKiu9nI_i">012. 프레스 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1j4gJW-zjwslJ1RmH0VzqPPwFdHf6zXfw">013. 전단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1PmilCMnktt3vV4apH5XkPXGun0mCqYzh">014. 절곡기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1VamSPEQu2LU221r-48UoF3v23926JZOp">015. 롤러기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1687Hk77n5-Ue937jOJgN5pqQiCn1v7Ne">016. 사출성형기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1MmcYnqEDhcxFEmSQu95yWX96AYIWYx0n">017. 혼합기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1QYCzV5YO_Go1WcNIwwyK-msCrpnY2A0B">018. 파쇄기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1uWjxisVLQ6sIxlxz7OnVsmPj0r6nGtbI">019. 분쇄기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1yTFxGXuDagK8XRao5MkWjS5T7wcgnaoG">020. 선반 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1sr45XGHbbyKlxzUdeZzT6D2A8gHu-MlA">021. 밀링머신 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1j4p3o-yVBjLSu4pfG7ES3tnoUwgpKtCD">022. 드릴링머신 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Kzm-SMRk5lNvVukLFdsvRKahivojKd8l">023. 연삭기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=18W0kDOdafV3xeqpof81BWOvhOZTZpSqk">024. 휴대용연삭기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1j3Yh6dD5jzLeKah1zXKYmIvCS70ht7Ma">025. 전기톱 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1_3O79kiQtZaVVV6keUbbyFR-TRRn-N-t">026. 원형톱 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1EdWpJ2JMr7uUsjZcj7vB7v9Z9BL0Hi2y">027. 아크용접기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=18jKT0Ex1UJkzdXk94SZ77Rthh8ofzR4q">028. 가스용접절단기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1cC3ayUS8lpjTXTPuHkVSqIrutVpIaS4M">029. 고압가스용기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1pgDKA9eSWAIDM-v6msLK0JWcP0EVxTDj">030. 공기압축기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=15HF5E4VmKXlO6cs6CzHGr1UV2sVlZdEi">031. 압력용기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1nk8r6y5bvVQzdc3ibISr_EgDBJ1oz5sk">032. 보일러 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1M6xWp_Yw_tkTSvoeQHGIwHQk574-mGSb">033. 천장크레인 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1_oysKQuNd3XS5Q7qZnUlEY7nqZ71jgFu">034. 호이스트 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=17esSlsUPDk4Q0Q4NwrJoek-2f3ljM50J">035. 화물용리프트 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1vfVC6rfYNeCWFxGt81f7Uc34JAnYPuh1">036. 승강기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1WXfAvk_aY6s3JguDZOkQaT5Ie3G5Cm1U">037. 전동대차 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Sr9l7htl7Ts9Pw9PSP1rUURbrhp1SEma">038. 손수레 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1E52CDxI5MuNW9JHzCHpO3WAjBZsVZVxp">039. 핸드파렛트트럭 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1cdWAtY9Io905VQq5hfXIdLFqgbxaFtdy">040. 적재랙 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1nlXTplhz39ck6AXnOgCqIo4DpPiYOYai">041. 배전반 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=166yIpUI3VXKgtFuzsa4ERQ2hdA8-I5T3">042. 변압기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ommdRSlceRZR4JtPR9JpYp9MmWpfVPbb">043. 전동기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=11aCGjcFlsXrJLbaBJL0Z17SPDId0Uk8M">044. 발전기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1WbUXwW3HGQCBZz8DANmPyPwimdlHmnus">045. 축전지충전기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ZJxJnDPQIzFU9w-7D6l3ZG9DVy5pBBNO">046. 화학물질저장탱크 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1DT8GtBnaL8_2BwUdIG6eRIuIH9SlLmq0">047. 위험물저장탱크 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1lRNj92Pay7aI10ijwtbik-C6CxeooIOO">048. 반응기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1iKn5SgeDYewrxc6Vule-95C_qYzBTmMR">049. 건조기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1H7puPKL2Kp1hl8Ex0L_lYx2xSBLI5_E1">050. 가열로 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1WJFuwR6nGJiTtrQv3AlrZvGJElfM-3Bo">051. 용해로 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1nA0P5O96nCMiycPSKZ_zp8ivjOnGG-Ag">052. 다이캐스팅기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=12WdId7H6Y6fliyadw5NmeLuoVsCZkm_W">053. 열처리로 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=11B_pojl1Q-y9aF9b4gSVuV3fcGe3ICL9">054. 도금설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1bEL8ghpKTiYOvVdV1-FW8yA7zRdd8nkC">055. 도장부스 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1vOyQulE3xOJ-qH0hC_bC8m6pNHOtFLK1">056. 집진기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1pDWBES7RqlGlwCqEHk5LUPQX2JtiupWO">057. 국소배기장치 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Dvn1mLTRah8zs6ZpOuLc9XmxTUHsC0Yh">058. 송풍기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1WCe1FewnynZqV4_r0FXGljdxt4MsmysL">059. 펌프 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1XzoPIKhs1bREuotPoVR7fmaRp3OYbJz3">060. 배관·밸브 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1aWUt93jobZ6IwjYTESRxqR4oteSAgRd2">061. 산업용로봇 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1In-7BUVpdPIxQQscad72QlAKmZrZ8Yye">062. 무인운반차 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=10yZFzP6jqa1gmijtwR_153A0HECEaPyI">063. 포장기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1a-FLOFR0e76M8o9cZx46kAsFks4-HUxH">064. 실링기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1O94OXNrSej0QB0BesnwAIVhr0oOqROkY">065. 육절기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1H4OH7DO0UNIhzXyiksiSykYaw0ixG9o4">066. 수압대패 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1m6tX75Tca_PUEI15Xom0m0DoPDMElOEk">067. 띠톱기계 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1_gDXK8Rxss-kxob9jDz6bxGSQcyV1xzP">068. 재봉기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1LfYc1IMLp5xjVub0Qd7un7aKLu6Q1cBz">069. 염색기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1wAsykBVak5xw8qwnC1L5MBy2PGqRMh36">070. 인쇄기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1iZEHYd8vtguSBBzsSFJ8fAfqBzovgJY7">071. 초지기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ou07EpDT_cftvwUkk1e7LxWcV84iK0C6">072. 압출기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1AZpvcl_aeK8JOf9J5NDIKi8nIS3eogiw">073. 캘린더기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1xH5l3EtfsV1_BR24CewrKJS0sybFDlrX">074. 블로성형기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1PUJYYdw6tiXj_it-ntSmDVHOZuKMT2mT">075. 진공성형기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1kBkS1qkNawB6gWPK3p_a3TB7cXVDW4_s">076. 레이저절단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1b29mv8d74LgZ_O55Y00n1S0rtcU15xBb">077. 플라즈마절단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1hQP7hmQRvuM0E38YCu-ixU0GZCd4JnKW">078. 워터젯절단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1uAFzvMFF3YVCjY18OIfpOufgO1MkxvjB">079. 방전가공기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1XeRbTzrIUikpEAc98x8eqpQ78xV1OwaN">080. 머시닝센터 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1-HDpADwNjOJ64w8i5VQ-HCQSvmcsAJMU">081. 호빙머신 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1lNpNm_d5JALEt20f59wC4TkblgF7svHN">082. 보링머신 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1QcKQuvZn-hF1sztbQiAMOFGryf4jRV7c">083. 평삭기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Y7QbiSXj6aTg3VQv4ZsemvbPH6k2S43e">084. 금속절단톱 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1hli73esz6p1DioJNMOrzIpjfzg0e3gyZ">085. 태핑머신 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1k9Cw844QtpcajOEGu72D_6rVMZtfy4ik">086. 로더 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1GWuNzJQRk3w6h7KS9_F1AJdCQCYtwTpN">087. 불도저 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1A_yx7xVM2bi2odpwCO1cXJ6ET9-ht_Ja">088. 콘크리트펌프카 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1sbiJgOkKtHo_3ijpfj2KFwGQEaLlibqW">089. 콘크리트믹서트럭 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1x7ckihdDZLVBnDCxoejH-LhcZ0MCr0qD">090. 건설용리프트 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1dZmhtoaJ3N0dfzWlS3X2PYvVwlZu9zRU">091. 곤돌라 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=15Z0hKrp_xMK4W1sT1-d7HxEd51anUXkn">092. 항타기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1hAY2HZlsDzdZUMl71ch103FSyGArA7T8">093. 천공기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1QKd05nNNk34lNr6YY67ECJPmIUp0px95">094. 건설용롤러 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1bbnV8AKTuW5uDJJyZ4hxJ7PJHYGlignm">095. 모터그레이더 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1CsocPr3dXd0htId-Iwtc6Jp5sh9ZfCAq">096. 아스팔트피니셔 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1-oit_3cheqT-IJxsBRX-J1xqcxTcxQOT">097. 철근절단기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Erg1GwQHxDqiapu189JuUlW2vQTIvoTL">098. 철근절곡기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1gkXqYpTMVLm7dtWEUnNg4aQh1DUUM10N">099. 콘크리트절단기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1yFscDSLyxM6euhOcOmsx784P8s82IZ5j">100. 착암기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ZegmXTKDb7wri3cUms1iWvajGi4jVdub">101. 램머 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1McoG6ZFJZStUpyj42BXdyviqEjIc-5yo">102. 콘크리트진동기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1s0qtLg1s_nJYtufXiBhh0IOWr0qn1qDq">103. 거푸집 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1C3DFgsZVl4KA6SBmtahQ9PEeX5jEUfh-">104. 동바리 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1SkUZNat2rUsql2cB6k3tlcLRGFiARHp_">105. 가설통로 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1srYbqbPtsOB0iKHKwEfjnX9IUIezbJWf">106. 흙막이가시설 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1nF3rTlR2OnQfbXbcwWjcyrmYOvbVHIDD">107. 개구부덮개 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1-cMLVjk-0zJxOvaSKrW65iHkY3ZgzuH0">108. 추락방지망 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1sK0t6OJ_ODnL32IySsXhynQ4NQ-dfI8B">109. TBM굴착기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Cq5S0MIL6BsOI8xb-2lekdh56kR2Nzjv">110. 쉴드머신 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ClKcZi-cMTuVSTJtG0ftPS-Tq7_0mDv1">111. 바지선 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1afF3BX938BgcmzVjrsrwLQNEpW9O7jFn">112. 해상크레인 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1MD64egGDE1t-uzSBNg_dece9sVVm7iUt">113. 런칭거더 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1s7nPWw9rpJ0yOCrd2Reuzt1slYsxUDBl">114. 아스팔트믹싱플랜트 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1s3vCE1Pl1AiDoxLkbCGoJ8JEHAFKjBM0">115. 콘크리트배칭플랜트 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1wWUt_Mo8ybKZNJjr2dL3xqHtCV2YlHAq">116. 석재절단기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ebDxBFJyw-g4PiyZtNOR43qmbxnRRNl7">117. 타일절단기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1iws_iJ5sLtxYbsV_ss7he0RgOWn4dTYB">118. 전동드릴 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1hcs-PZfZaco5POz7VXrO6DCFrMCo4ylu">119. 임팩트렌치 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Lgotnt7o-5adeYdXIr7fcKfrv0ceu8n2">120. 공압공구 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=10uZO55tD94ZxYAVR7HcasDtt7QEpkPW3">121. 유압잭 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1EtIipT9jFiZNtpZFd6BsOk9nke2X545i">122. 체인블록 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1DpZEKOcRphFsRyIXfHM2cWw6vu7o3LYF">123. 레버호이스트 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=11JAbACERr14qLl8bomG5IgvUjVrspIEN">124. 와이어로프·슬링 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=14Fohtq7RI5uiWj5SVRMVtDGCqshMhigo">125. 줄걸이클램프 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1zW-6gxQARIHqHhfZkToUZq5XZbgNyT2o">126. 가스검지기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1hfwHCLt1FxxmUETR57oCjroGgEoTM1D5">127. 산소농도측정기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1LsYz9RsF97Po_kM0SFanCT7NW0tOL9UR">128. 검전기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=10dP5dJVfj_i9tO6bXAXwCQ9qbKMjjA_P">129. 접지설비 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1abinLxxAtnusmO-Fp-hWSSFNDDnrOL46">130. 누전차단기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1O0IljjPQN_PqH7vp-nwfxE6MV8qqRJeZ">131. 시스템비계 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1l3hxVZOnutD7zn26AGgzLqzzSrqxF9DY">132. 달비계 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1vFcORGUEcrhI7DDw37ctXK-rH9tQYidu">133. 안전난간 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Pq92vDmy1kNrsgDftSCFUZWfOEisFFMK">134. 낙하물방지망 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1aN5AopHH7HZ3pzyqVOvGcWZhdtCB64FL">135. 방호선반 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1OrG-zLki83wqZGlge-bCfF-zOG1CXUfq">136. 가설계단 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1TZachCp5p9YdWAHJNaxZmdlsW3JQPyc1">137. 작업발판 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1P0sgexh5tkK0zVK24r8j4pDI5kvd4spo">138. 가설울타리 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1S0p_ICeE3IJUxhCI2PYzvm7j8X1x3B4X">139. 크롤러크레인 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1DCpl40v34gNG3dVZG9bUZ-Njh_csB-aw">140. 카고크레인 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=11gIcxKj0hmnK3KhhiXNYNKv6_0BCtfQW">141. 윈치 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ziTU0xIvoBGOA4wssj-M1CpGVDfDZk15">142. 스크레이퍼 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1dguONh8ETj-WUOxxrIbm6BpzqVUgtb8N">143. 아스팔트살포기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=18A2D8vZu6CWdih6mCEhj5alZAanxcpjy">144. 숏크리트머신 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ZVBxZX8T2_grtH9zJ14tGAdHtHJi2_-C">145. 그라우팅머신 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=18ab_Hmd3spQMBtl4hVUdzyXo5_kcTW0e">146. 플레이트콤팩터 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1RVbJqYMRaQHXXEcCGxFc1RLkFecs-kfO">147. 바이브로해머 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=12LO7GKLdFeMpTtdGZoV-0Qrngp8HcLPK">148. 어스오거 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=153c-XNEJhhiEvxIb0FCvmsanUgYHb6qx">149. 트렌치커터 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=11ikOb_g9wM8tq14x37xn5bDT6SJtH4p1">150. 로드헤더 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1816STVuh_d5E1aoNG87_ZR_jOlv8EuT2">151. 점보드릴 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1qh9W5qEuGflCHE4D-jGfhOLzpGi2j1cC">152. 차량탑재형고소작업대 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1VvnGC_B8HO92BeW_leOQ47Wn7tlVOitm">153. 철근결속기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=174E-0GDkoVHo9RtDWRZCIdvvH8BUHff9">154. 콘크리트연마기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1A8uS9VME5DZR2jL_1N-oZG9e3E2cdWNS">155. 와이어쏘 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1KrUI1vsxO-tFk5mol5V4GxigBSBlnpem">156. 코어드릴 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1r5GlvNXKWOUGXVRWzvxtWtrXjCfJIQMp">157. 벽돌절단기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1vTOmB3siiBxtdMnAVzyf89KNKljnqNNY">158. 모르타르펌프 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1cgOba_vfM3j5Rj16fZykcihejKSybviv">159. 임시배전반 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ZQkZKr2ir1WsEATjHrHYMXJ7hnRADdiP">160. 클라이밍폼 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1xhNf1h0jWwBGNI2U0aDSrABEtgjJFfIP">161. 압연기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1MQTWRa1P8lmWIHPMUmXAx0kt2rua0HMN">162. 단조프레스 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1T4VEnzg0v3Ijw_NfnZPq06QghYPHEHLT">163. 스폿용접기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1jyIgMAqkeBMpATeIkgtSEDDC7rStAggG">164. 용접로봇 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1bY2b3xCz-Nyn9i1poShPQyl4QLXjfeGc">165. 분체도장설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1w00S85Va03DJpXS4AjaAp7P_Ma5u5mB8">166. 산업용세척기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1AZ_poeogYlegHC9CCYB1o7_JT25-1UQD">167. 열교환기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=14XMp6Sfh6EDuegYhfYQ0rvoBsXLr3KzA">168. 냉각탑 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1D5avvx0JtodgkbhQXUeBwQAs91MIJCCF">169. 진공펌프 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=144CRKCKIwwdmEUoJt4mIklNHa20yEYJZ">170. 유압유닛 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1dUSKIUuf2EQbk_hOo12iqJaMz2uWJg7k">171. 자동창고 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ha99Dw9rkxrCYRWSYTkftlNnr6fBr_2n">172. 스태커크레인 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=13uo14Uf3zV3v93jSzrkeFZqcZfGPn1xp">173. 버킷엘리베이터 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1eDBmNIg4nOTqnIXM2E-nQP-HFYHFdIs4">174. 스크루컨베이어 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1jEc246E8a1sQ7R1B4GqwZwLQ_RFDlikM">175. 진동피더 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1_0JPJH0OcZqaCBIEbbdcs6U5hCn7AyA_">176. 계량포장기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1dyJk7_RDSulF1ioXyMiNHO4nAj9uXmZE">177. 라벨부착기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1W_GC8Myl2eRzQNdLkLiObk_t_gqzcazX">178. 비전검사기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ZDwovw0Chsp1TdbyH03uoqFFEAIc_Ygd">179. 금형교환장치 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=11H5i3UVRWQIH4ZfP3cCZ_0xgwzsHs-PU">180. 에어컴프레서건조기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Csw9gApH1yCIyfjqgmVqg8VcGD9u5ve7">181. 고압세척기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=19Ib6DxWVrbyq7qs5McLZBT9EWdvMDbs3">182. 산업용청소기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Sz_U4T3Fv6CzcVY1wQK9q7Vj2twYMtyE">183. 리치지게차 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=14b7A4wOic1gEHnFklu7_GyCovARMLev1">184. 오더피커 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1AzIkt6CbozzZuz-tJkhWlK5X44pR8j4i">185. 전동파렛트트럭 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1V9NU4rLfqFxfENmj8YHNPlhvfKd69K9Q">186. 수직반송기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1TarchoHIuRCCZ_OyPz5m1PIZBsTM4c3u">187. 도크레벨러 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1iPFmEZON2AARctUALM-TwJh7QRQBtAcT">188. 이동식조명탑 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Kv574vy_bTkeBs0kduqttmmhCwohwvnW">189. 에어호스릴 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1vYh_pm77Ky1iRYJkRrrNCJFMe6u__KRV">190. 전선릴 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1OxaV2Es662LBGeb8WmeoBfkU1EtBpOMo">191. 이동식환풍기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1pnjTHn2J0YqrZrnqH0b15bF6cYUo7i1X">192. 방폭등 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1rJ0L58QIi6bfldUA7klphdZYYEbHaOhK">193. 비상샤워설비 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=16AFA3HwWFfB4vXWrVuGIiCKFtMWQMkYw">194. 세안설비 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Wzy5KElwDeSegqXLj1MiB-0zw4SKRTOE">195. 유압브레이커 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1xdCy6t2DZpURINAa7Yab_Cx-P42xr91Z">196. 진동롤러 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1sXdYG4z3m4VK02WqO55-t7HfydKYGEiN">197. 갱폼 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ucaBe8otT8dSCnqnWLQ3g2RB10TwkyzM">198. 알루미늄폼 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1omTNOYIzcYRDAgWA8cjT4mg2qNQdJqYe">199. 시스템동바리 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=12EDCnLhO6Yywg9PzziVIstwjqxR-1Rnz">200. 건설용승강기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=19RSo6iSCm_C9uyFVLDtzW520SdDCa7kN">201. 지붕 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1a1gh1TSQVZ-0_4RHGc1FnxOuCElT1fOs">202. 바닥·통로 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1xcPdjjgDAjM7CifrKIpcOWg5pmpZ2aoL">203. 계단 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1ZZYSmaeuRWUMPQJHgj5UpFaxq_KmThDP">204. 중량물·적재물 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Q1TFwU-rir7QEV1ySv8h3rQNVmkIWNfB">205. 유기용제 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1qfWAuezrbqjPmDmzudrl70SQxDRinWEe">206. 산·알칼리 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1kFW4FUmPCwpRhcBmmL114s9cbOxw1si1">207. 유해가스 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Uvacn8JFOXF_t0CyFYT8sd_lNsD5PStc">208. 고압전선·활선 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1wWxEKFuyjsNzrycSLAsMLy7Nt5AEel9M">209. 전기케이블·이동전선 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1D9AApewtjBbEKzE4upIWMog_8MlCM_Ik">210. 토사·사면 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1TL0AauDAJzyiKo1tNfkdmBqCGLB1vEMd">211. 철골구조물 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Ryh6aY70gbzZAUj6gckQvKXi5LeVCnZr">212. 발파·폭약 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1z9KvxHcQrQYnpsExyIrthTYX1t8VivDe">213. 철거구조물 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1c8O14rj24qint3UbASn3O7rI4AibckMi">214. 동력전달부 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1t4jVANLTzFlXNE5JS8m_mFbKzezPKebg">215. 회전축 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1rcviKW5CUciFeOJC6FNHAnhWKzsx2tCW">216. 냉동설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1xS092TH0ZChoSrK83hcCAro4xpgsvvaj">217. 소각로 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1rKMmoKRY8jdjwTRHFlE2vFXxorh9y9vs">218. 분진 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1SinThLVu3QYAJpgetom82uj9VXyzMkjn">219. 석면 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=19ohUL_Cqc5DoXXrktYBeWC2r0CJ1y5bx">220. 파렛트·드럼통 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Avs93HEt9y-1hgTwAQJuFu6pfkzUccvM">221. 철근다발·H빔 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1CACCaVNJnolKjIWk6ZcWu-IhDvarpgsJ">222. 컨테이너·트레일러 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Y3kgGLElyyO-3K6t1MpQaEL3cyi8yTNd">223. 예초기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1Bhc-vmR9qkxaSfnqaMgwsDPWnCrEJylr">224. 체인톱 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1lBm7CtPE79NsfXnOgbo0A4cL2t8u0dXA">225. 반죽기·식품절단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=19SlXeiPWe1IHY7jDwrx5cEIFn1HNdZt_">226. 직기·방적기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ImpzuaNZWoeKroITVxWsLdyYFq3FnlvA">227. 샌드블라스트 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Du1VHyHKerAPm_hsC3E3AE4ToV4dIk7Z">228. 증기배관·고온표면 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1hpNMLzSp9b69xAkJ37T_-7N0in2DIj3l">229. 액화질소·저온물질 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1iQ6TtOJ173tONu_hTPBp-r8bEozy0Ab4">230. 데릭·지브크레인 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1GZsas4AuMeJwme_cXD8Z1RY1pvzNvIUR">246. 활선작업 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1PWRsMVrPtgT9ybZeLDQUu6y99UDvnU-o">247. 정전작업·잠금표지 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=152fkdNNNTKCAKrMsfSM4v13zxZ7jlkvQ">248. 검전·접지 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1C1940eqCpfOYqtdAqRFuqwew9wCLL5Sb">249. 가설전기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1L0wcInJOAOeCzYEPoe1U6zzjByKhWMdv">250. 임시배선 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1g8RJTCLY_w3KOS1DFbDbRCWpXVrQ3swS">251. 분전함 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1bnAaAOhpvOCC3Kng2jJ-kyp5TuO1803q">252. 누전 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1MR8JrXm6Z2EldZvKxc14pmFgu21NEnOY">253. 절연보호구 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1vHolxRwfUBZsE84CQ2gwBGvLrag3IHQX">254. 절연공구 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1MhlM40g09R0SNepSC56h_DP7-cZUwKwt">255. 고압수전설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Ma3wn3BQ2x3J_9jvwzi2gzATnthBEOQ6">256. 변전실 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1fTUDLws7WCF2x_yoaodZ45EmUY1iwKSh">257. 전기실 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1sDDe1Q8EqbJwaBZz9INmJRDIZBRCVDlA">258. 케이블트레이 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1k3c5Fe2etj67XoHFexxmKIGhg9FUEHCJ">259. 피뢰·서지 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1EsJ4X7hiqbygNsfB9XSatwBWgTTlYrao">260. 전기자동차충전 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=195fdgst2cZvd886Kqydlv4nsXQoXgKew">261. 화공배관 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Owsw45mBhbZlB-dnNyX0qbKYgijdjZUT">262. 화학물질 저장·취급 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=10TFE9wBsgkXCx_PR9bp7q4mjAIGBuRIw">263. 유해화학물질 누출 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1rl7UTzo5TnxkGH8XIyCIfZNY61gBJBw_">264. 반응폭주 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1qytHNnehCOllHKMJSVDd_yzMEkl7-ksi">265. 배관플랜지·가스켓 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1su8HvsqCsaAcXSFmb89Qsq5SsjcUz494">266. 밸브조작 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1aDI2uJTVg0vTK8HFwa3jafEbOruEHXNp">267. 펌프씰누출 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1T-fWRk7_pqGi5v4_VnE07Y5RrlgJg7dQ">268. 열교환기누출 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1q_aARO8LUeumluHWo5VW8EO0oMDpy2B_">269. 증류탑 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=19bQUES-qb7-r_2VOMJw5sSGWpbA_Umck">270. 세정·플러싱 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1SrQwdnGZ9LO9CMXIGMhIKBSZiRtWKXss">271. 질소퍼지 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1nfFxmgV2JDmnhwp0TRgfXtQ-qQNnndJP">272. 수소설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ekqGzqXa5q7jFWJy2KU5uuGenp6mfLti">273. 암모니아설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1iQFN_4CtQDBvHZayxOLJEjcT1FWZEcpw">274. 염소설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1qED8DLYz6D-rLrOh70zFBoQ9jXmZkKfv">275. 폐수처리설비 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ovuyHFUanY5RFfJ0Gg2xhOh9v8vOhJ7_">231. 데크플레이트용접 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1GKKWGnJAXVL3bKSTMdJ_Kd_CH6t1AxFe">232. 용접불티 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1dCbgxvCfSaWE3D07Zj8Bc4-T73fwncO7">233. 용접흄·가스 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1tWB3anPCja0pchz-4sfbnwxkyBHhz_cS">234. 절단불티 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1rwSh-cWuc1TWDR2-5vDo7vI7pwJvH8b5">235. 그라인더불티 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1ZiMGE_J55ay8WQwtLc_YhmlqjN4ls2zm">236. 우레탄폼·단열재 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1JtXFimWVj6q68joEPQ5FpFar5oN7_xKh">237. 가연성자재적치 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1aOZitrH5iZaRXYrdO1M60wB00uS258ad">238. 임시소방시설 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1DTnCPMnABfDF5M97qhf0LEZ_E_dKY4MH">239. 소화기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=16drPGkp6h-RM0Zl-NujIfNxbnamOBaem">240. 화재감시자 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1gsK4UQzEx0XJpXPuK3rBWE5uEySbcZ4V">241. 방화포·불티방지포 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1Kq7dppiKyGL9nBTpwjNrFLz3bSS7q4Y3">242. LPG용기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=11NIcwk-D6uowLPCPKg1l5dUADEfInmpJ">243. 산소·아세틸렌용기 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1bgGUMQuPS7ouvE3llXxDZV7vpPXFjJ41">244. 전기화재·아크 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=19e00FnSU6N94JN8g5pEflgOO5Yqc7_jT">245. 정전기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1IKmd9aGkF0bud8e3sDA8I5HTmitRcnWp">276. 텔레핸들러 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=13wDtQxF48cFBq2YdSPQPjgff0RjqFGPM">277. 스키드로더 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1UjEptsx1KE_LdvP09ZcTJVbxJhsLepGz">278. 백호로더 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1pi2pMALbATFHs5xxxXLjdy2Y6DzKXcHH">279. 미니굴착기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=17H73bLow65DBvPXGo9psDQRaUAQd7ieW">280. 압쇄기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1MhI8AzA7BAWiXekl7J6zxIk4I_OAj_N-">281. 도로밀링기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1e1Zz3f4UchlGdDIm89gaXr5WKnchn8I6">282. 살수차·노면청소차 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=14xHZYQdjHdtanPLIBE3_dz1eDvQJmIuP">283. 콘크리트피니셔 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1etXRMCYutE6oYeUmYUYYOqYASLLqMjst">284. 에어리스도장기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1r9Cu85n6tcGZEVwYQ0MemDJgWeWb9H7e">285. 각도절단기·테이블쏘 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1WdOgq9DlFwmGg0bJuMJHrhitVmw94xal">286. 철근압접기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=14EFhKHiVR5CGYiv4pAcLkvsyrFWwdNO_">287. 용접발전기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1n833y02w4zIDK6T8egg1w3PTd75BxO3X">288. 준설선 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1H5CJqHbrc6SG-TRCscLcj31Nlk3KbBrp">289. 유리흡착기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="건설"><a href="https://drive.google.com/uc?export=download&id=1p-_tHAwvLChyN3smqRtIS1FxoFocQ8U_">290. 우레탄분사기 안전수칙·안전절차·작업표준 (건설)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1hltjPxk-2UV_myt5HZ203ZBmxZjEI5MA">291. CO2용접기·TIG용접기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Nn0b0gof_rBwom7--Cpv_IoCfXjPfqtc">292. 금속밴드쏘 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1BDG6s2EQjI9tgQ6MCmjqTl-MO9J68I_Y">293. 고속절단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1LOJHr7GNrKwRydKbrdG6tejqOLo1W0dT">294. 에어해머 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=13dzO24MwPZmljmWgM3llNVkyouw8ALV-">295. 주조조형기·탈사기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1Hjpiq171dfR3Leme_iGwbnp5Uo_-LbCS">296. 신선기·인발기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1OpeXrh8Oy3vveA3LZ3_PN9azPQm5hIlg">297. 고무가류프레스·밴버리혼련기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=18cuZ_uKtCIimQ-c7p3eUoogYYDUhFCP4">298. 볼밀 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1oC7hT6B32gDQIDGjwC31E5BMmis4jJOg">299. 원단재단기·종이재단기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1wkhesG8594JYR3LM7ZCnRZXfVYJfzQ5B">300. 편직기 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1JtSrtnbt82JwuCbVGbU2iJjHyPdQYzAJ">301. 쇼트블라스트 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1QKlJALlsACt1mJFNDrIeMRaMIFeYiGhb">302. 차량용리프트 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1c0HyNh6AF8HDsRKW5bFvdstrQ31XE68u">303. 에스컬레이터·무빙워크 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="공통"><a href="https://drive.google.com/uc?export=download&id=1hjVe6LegdHmeB1DNK4JZSEErOyBrgkLg">304. 리치스태커·컨테이너크레인 안전수칙·안전절차·작업표준 (공통)</a></li>
+<li data-cat="제조"><a href="https://drive.google.com/uc?export=download&id=1ctTij_4J3-c9sNqUFmawOmf5sWRs1Xy0">305. CNC선반 안전수칙·안전절차·작업표준 (제조)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1OrjmSsp7-KCfFu_L08eeuM6vTLWWkQ0i">M01. 안전보건관리체계 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1NXqXMAmbRvm0g-SGEu8nbSsBPxHWfpZJ">M02. 안전보건경영방침 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1lMGawoO4bdfk9d5-CV44VNgHTbOOZ8mL">M03. 위험성평가 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1B6kWWh6Fu0ckTOfwQuuZX3fxQBIsSszd">M04. 작업안전분석(JSA) 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1lD02awZkCZwA9A1SY70Ta23TJwkYF1DB">M05. TBM 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1uR8SqmgItrIbuHjdT8qtWCIC_cydIjNw">M06. 안전교육 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1G1tFN-9gtJ0Aq5VvBYp5roIyCuUy2aOr">M07. 특별교육 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1p4iaU3_AK4Z5QigiapHJAyrMRryukW25">M08. 신규채용교육 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1xM1uc3_ntbNroayGOHy8_RezigpZ3vPg">M09. 작업허가 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1_EoZrnhjOn_Q5TWpkV8AQxrtG-VH0nIP">M10. 화기작업허가 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1IsayG1F_Sb60NrB9vcNinB30sflLFvs3">M11. 밀폐공간작업허가 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1ILjM8d9hSxi7N-naKhT_RxL1C1VG3hcl">M12. 정기점검 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=10RxVYZI5_0ufQqBXtVeltdKDbzYXy23w">M13. 일상점검 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1iJuj2_r3yqIzqtGKuBT_CChYqPWHl-KL">M14. 정밀안전진단 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1-9G3QLmjklk42GxQYM7EChziTx-EaOVK">M15. 사고조사 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1AjweKOmOqi64YKZT6p43w2RxzoeQVkSM">M16. 아차사고보고 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1PK3rpZeHfUwzVWyXR72v6t9YnM5OJ3d3">M17. 비상대응훈련 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=15NY4QyY9vlV8t_vXh39ke2DSkHSgSUpF">M18. 도급업체관리 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1dS8gzTwMy3TkdPZQt04nE99_8ek4VuWI">M19. 보호구지급·착용관리 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1UFRaj9epb23hCe-3ZPTmwHRVuaR7jGkU">M20. 건강검진 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1A4nJ5bOwnBEYPG0N9nOH-aKBXauEImjX">M21. 작업환경측정 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1ROxXmCirHrhXO2miOal_LvpnEcpV0-We">M22. 물질안전보건자료(MSDS) 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1JyTa8riSSQKrt5f-RIuYO4zcjJQJ_d5U">M23. 안전보건위원회 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1YYKxYqV_tunZwdrQTZ4xtXth_YGI4G2k">M24. 안전관리자선임 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=18bLgQXajaQ_PXZYiA72KVN3jMowZM9DZ">M25. 관리감독자업무 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=121aHOoXv-C_ckMjrUWo9cLLRroMlJpP9">M26. 안전보건표지 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=14fBEg863H_Nsm8F7o7vSZ6v6vOdKclIA">M27. 작업계획서 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1UPQ6SYaR_IxzJO2cT7VYbfmVgliZX0Xh">M28. 유해위험방지계획서 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=1vjFpGVtcrvwDIfpDysha27yAowLQbJWg">M29. 안전관리계획서 안전수칙·안전절차·작업표준 (관리)</a></li>
+<li data-cat="관리"><a href="https://drive.google.com/uc?export=download&id=15qwcUpoXvxImEa0wJJPeQaAUPnWqAiop">M30. 기록·문서관리 안전수칙·안전절차·작업표준 (관리)</a></li></ul></div>
+<p style="text-align:center;color:#555">자료는 참고용이며, 제출 전 담당자 최종 확인이 필요합니다.</p>
+</main><script>function f(){var q=document.getElementById('q').value.trim(),n=0;document.querySelectorAll('#list li').forEach(function(li){var ok=!q||li.textContent.indexOf(q)>-1;li.style.display=ok?'':'none';if(ok)n++});document.getElementById('cnt').textContent='검색 결과 '+n+'개 — 제목을 누르면 원본이 다운로드됩니다.'}</script>
+</body></html>
