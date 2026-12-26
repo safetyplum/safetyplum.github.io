@@ -1,6 +1,6 @@
 # 자료를 새로 올리면 sitemap.xml 을 자동으로 다시 만든다.
 # files.json 이나 files/ 폴더가 바뀐 커밋에서만 동작하므로 무한 반복은 생기지 않는다.
-name: 사이트맵 자동 갱신
+name: 사이트맵 · 전체목록 자동 갱신
 
 on:
   push:
@@ -10,6 +10,7 @@ on:
       - "files.json"
       - "tools/**"
       - "gen_sitemap.py"
+      - "gen_catalogue.py"
   workflow_dispatch:
 
 permissions:
@@ -20,15 +21,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: 사이트맵 생성
-        run: python3 gen_sitemap.py
+      - name: 전체목록·사이트맵 생성
+        run: |
+          python3 gen_catalogue.py
+          python3 gen_sitemap.py
       - name: 변경분 반영
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain sitemap.xml)" ]; then
-            git add sitemap.xml
-            git commit -m "사이트맵 자동 갱신"
+          if [ -n "$(git status --porcelain sitemap.xml catalogue.html)" ]; then
+            git add sitemap.xml catalogue.html
+            git commit -m "사이트맵·전체목록 자동 갱신"
             git push
           else
             echo "변경 없음"
