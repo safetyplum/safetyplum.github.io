@@ -1,0 +1,24 @@
+title: "세이프티플럼 안전뉴스 브리핑"
+description: "제조업·건설업 안전관리자 실무 자료와 안전뉴스 브리핑"
+lang: "ko-KR"
+timezone: "Asia/Seoul"
+remote_theme: "mmistakes/minimal-mistakes"
+plugins:
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+permalink: /:categories/:year/:month/:day/:title/
+paginate: 10
+paginate_path: "/page:num/"
+defaults:
+  - scope:
+      path: "_posts"
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
