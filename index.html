@@ -123,7 +123,7 @@ select,.tools input{font:inherit;color:var(--ink);background:var(--panel);border
 .pg{min-width:44px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--panel);border-radius:8px;cursor:pointer;font:inherit}
 .pg[aria-current=page]{background:var(--yel);border-color:var(--yel);font-weight:700}
 .pg:disabled{opacity:.4;cursor:default}
-.pginfo{width:100%;text-align:center;font-size:13px;color:var(--sub)}
+.pginfo{width:100%;text-align:center;font-size:13px;color:var(--sub)} .pgbig{display:flex;gap:10px;width:100%;margin-top:12px;align-items:center;justify-content:center} .pg.big{flex:1;max-width:280px;min-height:58px;font-size:18px;font-weight:900;background:var(--yel);border-color:#111} .pg.big:disabled{opacity:.4;cursor:default} .pgbig span{font-weight:900;white-space:nowrap}
 .notice{border:1px solid var(--org);color:var(--org);border-radius:10px;padding:12px 16px;font-size:14px;margin:22px 0;background:var(--panel)}
 footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;line-height:1.8;padding:20px 0}
 .m .no{font-weight:700;color:#2E6DA4;letter-spacing:.02em}
@@ -294,11 +294,11 @@ function render(){if(rows.length)LINKS[0].s="모든 자료 한 화면 "+rows.len
   const pages=Math.max(1,Math.ceil(v.length/PER));if(page>pages)page=pages;
   $("#list").innerHTML=v.length?v.slice((page-1)*PER,page*PER).map(r=>`<div class="row"><div class="kind">${esc(r.type||"파일")}</div><div><p class="t">${esc(r.title)}</p><p class="m">${r.no?`<span class="no">${esc(r.no)}</span>`:""}<span>${esc(r.category)}</span><span>${esc(r.industry)}</span><span>${esc(r.date)}</span></p>${r.desc?`<p class="d">${esc(r.desc)}</p>`:""}</div><a class="btn" href="${href(r)}" target="_blank" rel="noopener">열기</a>${ppt(r)}</div>`).join("")
     :`<div class="empty">${rows.length?"조건에 맞는 자료가 없습니다.":"아직 등록된 자료가 없습니다."}</div>`;
-  let pg="";
+  let pg="";$("#pager").innerHTML="";
   if(pages>1){pg+=`<button class="pg" data-p="${page-1}" ${page===1?"disabled":""}>이전</button>`;
     for(let i=1;i<=pages;i++)pg+=`<button class="pg" data-p="${i}" aria-current="${i===page?"page":"false"}">${i}</button>`;
     pg+=`<button class="pg" data-p="${page+1}" ${page===pages?"disabled":""}>다음</button><span class="pginfo">${v.length}건 중 ${(page-1)*PER+1}–${Math.min(page*PER,v.length)}</span>`}
-  $("#pager").innerHTML=pg;
+  if(pages>1)pg+=`<div class="pgbig"><button class="pg big" data-p="${page-1}"${page===1?"disabled":""}>← 이전장</button><span>${page} / ${pages}장</span><button class="pg big" data-p="${page+1}"${page===pages?"disabled":""}>다음장 →</button></div>`;$("#pager").innerHTML=pg;
 }
 $("#menu").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setCat(b.dataset.c,b.dataset.c!=="전체")});
 $("#cards").addEventListener("click",e=>{const b=e.target.closest(".card:not(.lk)");if(b&&b.dataset.c)setCat(b.dataset.c,true)});
