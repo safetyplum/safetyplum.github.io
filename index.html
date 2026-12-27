@@ -251,7 +251,7 @@ const ICON={
 };
 const LINKS=[
  {t:"전체 자료목록",s:"모든 자료 한 화면",i:"form",u:"catalogue.html",n:"바로가기"},
- {t:"안전수칙 종류별 바로가기 · JSA",s:"작업안전분석 20종",i:"risk",u:"https://anjeonbriefing.blogspot.com/2026/12/20.html",n:"바로가기",cls:"tool"}, {t:"안전수칙 종류별 바로가기 · 포스터",s:"현장 게시용 110종",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/sop.html",n:"바로가기",cls:"tool"}, {t:"안전수칙 종류별 바로가기 · SOP",s:"작업표준 안내",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/sop.html",n:"바로가기",cls:"tool"}, {t:"안전수칙 종류별 바로가기 · 노동부지적",s:"지적사항·바로가기",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/blog-post.html",n:"바로가기",cls:"tool"},
+ {t:"안전수칙 종류별 바로가기 · JSA",s:"작업안전분석 85종",i:"risk",u:"https://anjeonbriefing.blogspot.com/2026/12/20.html",n:"바로가기",cls:"tool"}, {t:"안전수칙 종류별 바로가기 · 포스터",s:"현장 게시용 110종",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/sop.html",n:"바로가기",cls:"tool"}, {t:"안전수칙 종류별 바로가기 · SOP",s:"작업표준 안내 335종",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/sop.html",n:"바로가기",cls:"tool"}, {t:"안전수칙 종류별 바로가기 · 노동부지적",s:"지적사항 380장",i:"form",u:"https://anjeonbriefing.blogspot.com/2026/12/blog-post.html",n:"바로가기",cls:"tool"},
  {t:"건의 · 정보공유",s:"자료 요청·오류 신고",i:"board",u:"board.html",n:"바로가기",cls:"hot"},
 ];
 const CATS=[
@@ -279,7 +279,7 @@ mq.addEventListener("change",()=>{PER=mq.matches?10:20;page=1;render()});
 const n=c=>c==="전체"?rows.length:rows.filter(r=>r.category===c).length;
 const href=r=>esc(r.file||r.link);
 function setCat(c,scroll){cat=c;page=1;render();if(scroll)$("#all").scrollIntoView({behavior:"smooth"})}
-function render(){
+function render(){if(rows.length)LINKS[0].s="모든 자료 한 화면 "+rows.length+"건";
   $("#menu").innerHTML=["전체",...CATS.map(x=>x.c)].map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${c==="전체"?"홈":esc(c)}</button>`).join("");
   $("#cards").innerHTML=CATS.map(x=>`<button class="card ${x.cls||""}" data-c="${esc(x.c)}"><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.c.replace(" · ","·"))}</b><small>${esc(x.s)}</small><span class="n">${n(x.c)}건</span></button>`).join("")
     +LINKS.map(x=>`<a class="card lk ${x.cls||""}" href="${esc(x.u)}"${x.u.startsWith("http")?' target="_blank" rel="noopener"':""}><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.t)}</b><small>${esc(x.s)}</small><span class="n">${esc(x.n)}</span></a>`).join("");
