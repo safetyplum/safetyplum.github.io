@@ -44,7 +44,14 @@ for c in order:
         meta = " · ".join(x for x in [it.get("date"), it.get("industry"), it.get("type"), it.get("no")] if x)
         desc = html.escape(it.get("desc") or "")
         link = f'<a href="{html.escape(u)}">{t}</a>' if u else t
-        out.append(f'<li>{link} <span class="meta">({html.escape(meta)})</span>'
+        ex = ""
+        for x in (it.get("extra") or []):
+            xf = x.get("file") or ""
+            if xf:
+                dd, _, nn = xf.rpartition("/")
+                xu = BASE + (dd + "/" if dd else "") + quote(nn)
+                ex += f' · <a href="{html.escape(xu)}">{html.escape(x.get("label") or "다운로드")}</a>'
+        out.append(f'<li>{link}{ex} <span class="meta">({html.escape(meta)})</span>'
                    + (f"<br>{desc}" if desc else "") + "</li>")
     out.append("</ul>")
 

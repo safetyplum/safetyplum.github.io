@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>261228_제조_공장 도급공사 안전관리계획서</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',sans-serif;background:#DCEBF5;color:#111;line-height:1.65;padding:20px 12px 60px;font-size:15px}
+.wrap{max-width:1040px;margin:0 auto}
+header{background:#fff;border:3px solid #0B4A6F;border-radius:14px;padding:26px 24px;text-align:center;margin-bottom:18px}
+header .tag{display:inline-block;background:#FFD400;font-weight:700;font-size:13px;padding:4px 14px;border-radius:20px;margin-bottom:10px}
+header h1{font-size:27px;font-weight:900;letter-spacing:-.5px}
+header h2{font-size:16px;font-weight:500;color:#333;margin-top:6px}
+.fillline{margin-top:14px;font-size:14px;color:#222;border-top:1px dashed #bbb;padding-top:12px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.fillline span{border-bottom:1px solid #666;padding:0 26px 1px}
+.guide{background:#FFFBE6;border:2px solid #FFD400;border-radius:12px;padding:16px 18px;margin-bottom:18px}
+.guide b{display:block;font-size:16px;margin-bottom:7px}
+.guide ul{padding-left:19px}
+.guide li{margin:4px 0}
+section{background:#fff;border:2px solid #9FC4DA;border-radius:14px;padding:22px 20px;margin-bottom:18px}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:15px;border-bottom:3px solid #0B4A6F;padding-bottom:9px}
+.sec-h .no{background:#0B4A6F;color:#fff;font-weight:900;font-size:15px;width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex:none}
+.sec-h h3{font-size:20px;font-weight:900}
+h4{font-size:16px;font-weight:900;margin:18px 0 9px;color:#0B4A6F}
+h4:first-of-type{margin-top:4px}
+table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:14px}
+th{background:#0B4A6F;color:#fff;font-weight:700;padding:9px 8px;border:1px solid #0B4A6F;text-align:center}
+td{border:1px solid #9FC4DA;padding:9px 10px;vertical-align:top}
+td.c{text-align:center}
+td.k{background:#EAF3F9;font-weight:700;text-align:center;white-space:nowrap}
+tr:nth-child(even) td:not(.k){background:#FBFDFE}
+ul.d{padding-left:19px;margin:4px 0}
+ul.d li{margin:4px 0}
+.note{background:#FFF1E0;border-left:5px solid #E87A00;padding:10px 13px;font-size:13.5px;margin:10px 0;border-radius:0 7px 7px 0}
+.note b{color:#C25E00}
+.law{background:#EAF3F9;border-left:5px solid #0B4A6F;padding:10px 13px;font-size:13.5px;margin:10px 0;border-radius:0 7px 7px 0}
+.chk{display:inline-block;width:14px;height:14px;border:1.5px solid #555;vertical-align:-2px;margin-right:5px}
+.org{text-align:center;padding:10px 0}
+.org .lv{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:7px 0}
+.org .bx{border:2px solid #0B4A6F;border-radius:8px;padding:8px 14px;font-size:13.5px;font-weight:700;background:#F4F9FC;min-width:150px}
+.org .bx.top{background:#0B4A6F;color:#fff}
+.org .bx.y{background:#FFD400;border-color:#C9A400}
+.org .bar{width:2px;height:16px;background:#0B4A6F;margin:0 auto}
+.org .bx small{display:block;font-weight:400;font-size:12px;margin-top:2px}
+.work{border:2px solid #9FC4DA;border-radius:10px;margin:12px 0;overflow:hidden}
+.work .wt{background:#EAF3F9;font-weight:900;padding:9px 13px;font-size:15px;border-bottom:2px solid #9FC4DA}
+.work .wb{padding:11px 13px}
+.work .lab{display:inline-block;background:#E87A00;color:#fff;font-size:12px;font-weight:700;padding:2px 9px;border-radius:4px;margin-bottom:5px}
+.work .lab.g{background:#0B4A6F}
+form input[type=text],form input[type=date],form input[type=number],form select,form textarea{font-family:inherit;font-size:14px;width:100%;padding:6px 8px;border:1px solid #9FC4DA;border-radius:5px;background:#fff}
+form textarea{min-height:58px;resize:vertical}
+.fgrid{display:grid;grid-template-columns:140px 1fr 140px 1fr;gap:0;border:1px solid #9FC4DA;border-radius:8px;overflow:hidden}
+.fgrid .fl{background:#EAF3F9;font-weight:700;font-size:13.5px;padding:9px 10px;border-bottom:1px solid #9FC4DA;display:flex;align-items:center}
+.fgrid .fv{padding:6px 8px;border-bottom:1px solid #9FC4DA;border-left:1px solid #9FC4DA}
+.fgrid .fl.wide,.fgrid .fv.wide{grid-column:span 3}
+.fgrid .fv.full{grid-column:span 3}
+.req{color:#D33;font-weight:900}
+.cklist label{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px}
+.cklist input{margin-top:5px;width:16px;height:16px;flex:none;accent-color:#E87A00}
+.rt-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rt{min-width:1050px;font-size:12.5px}
+.rt th{padding:7px 5px;font-size:12.5px}
+.rt td{padding:7px 6px}
+.lvl{font-weight:900;text-align:center}
+.lv-h{background:#FFE0D4}
+.lv-m{background:#FFF6D9}
+.lv-l{background:#E6F4EA}
+footer{text-align:center;font-size:12.5px;color:#333;background:#fff;border:2px solid #9FC4DA;border-radius:12px;padding:16px}
+@media(max-width:820px){
+ .fgrid{grid-template-columns:120px 1fr}
+ .fgrid .fl.wide,.fgrid .fv.wide,.fgrid .fv.full{grid-column:span 1}
+ header h1{font-size:21px}
+}
+@media print{body{background:#fff;padding:0}section{break-inside:avoid}.rt{min-width:0;font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="tag">제조업 사업장 도급공사</div>
+  <h1>공장 도급공사 안전관리계획서</h1>
+  <h2>수급업체 작성용 양식 · 작성 예시 (위험성평가 예시 포함)</h2>
+  <div class="fillline">
+    <div>도급인(공장) <span>&nbsp;</span></div>
+    <div>수급업체 <span>&nbsp;</span></div>
+    <div>작성일 <span>&nbsp;</span></div>
+  </div>
+</header>
+
+<div class="guide">
+  <b>■ 이 자료를 쓰는 방법</b>
+  <ul class="d">
+    <li><b>작성 주체</b> : 공장에서 공사·수리·설치 작업을 수행하는 <b>수급업체(협력업체)</b>가 작성합니다.</li>
+    <li><b>제출·승인</b> : 작업 착수 전까지 <b>도급인(공장)의 안전보건 담당부서</b>에 제출하고 승인을 받습니다.</li>
+    <li><b>적용 범위</b> : 공장 내 내장·수장공사, 설비 설치·해체, 중량물 인양 등 수급업체가 수행하는 모든 작업.</li>
+    <li>빈칸(○○, 밑줄, 입력란)은 현장 실정에 맞게 채우고, 해당 없는 항목은 「해당 없음」으로 적습니다.</li>
+  </ul>
+</div>
+
+<section>
+  <div class="sec-h"><div class="no">1</div><h3>공사현황</h3></div>
+
+  <h4>1-1. 공사개요</h4>
+  <table>
+    <tr><td class="k" style="width:120px">공 사 명</td><td colspan="3"></td></tr>
+    <tr><td class="k">도급인(공장)</td><td></td><td class="k" style="width:120px">작업 장소</td><td>○○공장 ○○동 ○층</td></tr>
+    <tr><td class="k">수급업체</td><td></td><td class="k">현장 책임자</td><td>성명 / 연락처</td></tr>
+    <tr><td class="k">공사금액</td><td>원</td><td class="k">공사기간</td><td>20○○.○○.○○ ~ 20○○.○○.○○</td></tr>
+    <tr><td class="k">주요 공정</td><td colspan="3">가설공사 · 철거공사 · 금속공사(용접) · 목공사 · 수장공사 · 바닥공사 · 도장공사 · 창호 및 유리공사 · 중량물 인양(이동식크레인) · 폐기물처리 및 준공청소</td></tr>
+    <tr><td class="k">가동 여부</td><td colspan="3"><span class="chk"></span>가동 중(생산 병행) &nbsp; <span class="chk"></span>부분 정지 &nbsp; <span class="chk"></span>전면 정지(셧다운)</td></tr>
+  </table>
+  <div class="note"><b>※ 공장 특유 확인사항</b> &nbsp;가동 중 작업은 생산설비 기동·정지, 배관 내 잔류물, 기존 근로자 동선과 겹치는 문제가 있으므로 <b>작업구역 분리와 LOTO(잠금·표지)</b> 계획을 반드시 함께 적습니다.</div>
+
+  <h4>1-2. 인력 · 기계기구 · 장비 투입 현황</h4>
+  <table>
+    <tr><th style="width:22%">성명</th><th style="width:28%">직종</th><th style="width:20%">동종경력</th><th>보유 자격 / 특별교육 이수</th></tr>
+    <tr><td></td><td></td><td>○○년</td><td></td></tr>
+    <tr><td></td><td></td><td>○○년</td><td></td></tr>
+    <tr><td></td><td></td><td>○○년</td><td></td></tr>
+  </table>
+  <table>
+    <tr><td class="k" style="width:120px">가설설비</td><td>이동식비계, 말비계, 이동식사다리(A형) 등</td></tr>
+    <tr><td class="k">기계기구·장비</td><td>고속절단기, 타정총, 용접기, 핸드그라인더, 목재가공용 둥근톱, 이동식크레인(○○톤), 지게차 등</td></tr>
+    <tr><td class="k">반입 장비 검사</td><td>안전검사·자율안전확인 신고 대상 여부 및 유효기간 확인 결과 첨부</td></tr>
+  </table>
+
+  <h4>1-3. 안전관리 목표</h4>
+  <ul class="d">
+    <li>생명을 최우선으로 하는 안전관리 / 자율적인 안전관리 정착 / <b>현장 무재해 달성</b></li>
+    <li>고소작업(이동식비계·말비계·사다리) 시 떨어짐 사고 예방</li>
+    <li>전동공구·연삭기 사용 시 감전, 감김·끼임, 낙하물, 화재 사고 예방</li>
+    <li>이동식크레인 사용 시 정격하중 및 작업반경 준수, 전도·낙하 사고 예방</li>
+    <li>용접·용단 등 화기작업 시 불티 비산에 의한 화재·폭발 예방</li>
+  </ul>
+
+  <h4>1-4. 전체 공정표</h4>
+  <p>「별첨」 — 공정별 착수·종료일, 고위험작업 시기(화기작업·중량물 인양·고소작업)를 표시하여 첨부합니다.</p>
+</section>
+
+<section>
+  <div class="sec-h"><div class="no">2</div><h3>안전관리조직</h3></div>
+  <h4>2-1. 안전보건 조직도 (도급인 · 수급업체 통합)</h4>
+  <div class="org">
+    <div class="lv"><div class="bx top">안전보건총괄책임자<small>도급인(공장) 안전보건관리책임자</small></div></div>
+    <div class="bar"></div>
+    <div class="lv">
+      <div class="bx y">도급인 안전관리자 / 안전감독자<small>작업 승인 · 순회점검 · 합동점검</small></div>
+      <div class="bx">수급업체 현장책임자(현장소장)<small>수급업체 안전보건관리책임자</small></div>
+    </div>
+    <div class="bar"></div>
+    <div class="lv">
+      <div class="bx">관리감독자<small>공종별 관리책임자</small></div>
+      <div class="bx">관리감독자<small>공종별 관리책임자</small></div>
+      <div class="bx">관리감독자<small>공종별 관리책임자</small></div>
+    </div>
+    <div class="bar"></div>
+    <div class="lv"><div class="bx top" style="min-width:280px">전 근로자 (도급인 · 관계수급인)</div></div>
+  </div>
+  <div class="law"><b>근거</b> 산업안전보건법 제62조(안전보건총괄책임자), 제63조(도급인의 안전조치 및 보건조치), 제64조(도급에 따른 산업재해 예방조치), 제65조(정보 제공), 제66조(시정조치)<br>
+  <b>안전보건총괄책임자 지정 대상</b> 관계수급인 근로자를 포함한 상시근로자 100명 이상인 사업(선박 및 보트 건조업, 1차 금속 제조업, 토사석 광업은 50명 이상), 또는 총공사금액 20억원 이상인 건설업 — 시행령 제52조. <b>(사업장 규모에 따라 해당 여부 확인 필요)</b></div>
+  <div class="note"><b>※ 안전보건협의체</b> &nbsp;도급인은 도급인과 관계수급인 전원으로 구성된 협의체를 <b>매월 1회 이상</b> 정기 운영하고 결과를 기록·보존합니다(시행규칙 제79조). 협의사항 : 작업 시작시간, 작업장 간 연락방법, 재해 발생 위험 시 대피방법, 위험성평가 실시에 관한 사항, 작업 혼재 시 사용 기계·설비의 안전보건 점검 등.</div>
+</section>
+<section>
+  <div class="sec-h"><div class="no">3</div><h3>안전점검 계획 및 위험작업 안전대책</h3></div>
+
+  <h4>3-1. 안전점검 계획 <span style="font-size:13px;font-weight:500;color:#C25E00">(제조업 기준)</span></h4>
+  <table>
+    <tr><th style="width:13%">구분</th><th style="width:15%">실시자</th><th style="width:14%">주기</th><th>점검 항목</th><th style="width:13%">비고</th></tr>
+    <tr>
+      <td class="k">작업장<br>순회점검</td>
+      <td class="c">도급인인<br>사업주</td>
+      <td class="c"><b>2일에<br>1회 이상</b></td>
+      <td><ul class="d"><li>개인보호구 착용상태, 근로자의 휴식시간 준수 여부</li><li>작업장 내 정리정돈 상태</li><li>기계 및 장비의 이상 여부</li><li>화학물질 및 유해물질의 안전한 보관 상태</li><li>화기작업 구역의 가연물 제거 및 소화기 비치 상태</li></ul></td>
+      <td class="c">순회점검<br>결과<br>개선 요구</td>
+    </tr>
+    <tr>
+      <td class="k">합동<br>안전보건<br>점검</td>
+      <td class="c">도급인,<br>관계수급인,<br>도급인 및<br>관계수급인의<br>근로자 각 1명</td>
+      <td class="c"><b>분기에<br>1회 이상</b></td>
+      <td><ul class="d"><li>개인보호구 착용 및 활용 상태</li><li>공정별 작업장 위험요소 지적 및 조치</li><li>작업장 안전시설물 설치·변형 상태</li><li>공구, 기구, 설비의 정리 및 정돈 상태</li></ul></td>
+      <td class="c">지적사항<br>시정 및<br>기록 관리</td>
+    </tr>
+    <tr>
+      <td class="k">TBM<br>(작업 전<br>안전점검회의)</td>
+      <td class="c">수급업체<br>현장책임자,<br>관리감독자,<br>작업자</td>
+      <td class="c">매일<br>작업 전</td>
+      <td><ul class="d"><li>근로자 건강 상태 확인</li><li>작업내용, 위험요인, 안전 작업절차, 대책 공유</li><li>근로자가 TBM 내용을 숙지하였는지 확인</li><li>위험요인·불안전한 상태 발견 시 행동 요령 전달</li></ul></td>
+      <td class="c">TBM 결과를<br>기록하고<br>보관</td>
+    </tr>
+    <tr>
+      <td class="k">작업 시작 전<br>점검</td>
+      <td class="c">관리감독자</td>
+      <td class="c">작업시작 전</td>
+      <td><ul class="d"><li>양중기, 지게차, 고소작업대, 차량계 건설기계 등 안전장치의 기능</li><li>와이어로프·섬유벨트·훅 해지장치 등의 이상 유무</li><li>이동식비계 안전난간·아웃트리거, 사다리 미끄럼방지 상태</li></ul></td>
+      <td class="c">이상 발견 시<br>수리 등 조치</td>
+    </tr>
+  </table>
+  <div class="law"><b>근거 및 건설업과의 차이</b><br>
+  · <b>순회점검</b> — 산업안전보건법 제64조제1항제2호, 시행규칙 제80조제1항제1호. 제조업·건설업·토사석 광업 등은 <b>2일에 1회 이상</b>, 그 밖의 사업은 1주일에 1회 이상.<br>
+  · <b>합동 안전·보건점검</b> — 법 제64조제2항, 시행규칙 제82조제2항. <b>건설업과 선박 및 보트 건조업만 2개월에 1회 이상</b>이고, <b>그 밖의 사업(제조업 포함)은 분기에 1회 이상</b>입니다. 공장이 도급인이면 사업의 종류는 제조업이므로 <b>분기 1회 이상</b>이 법정 최소 주기입니다.</div>
+  <div class="note"><b>※ 상시 위험성평가와의 관계</b> &nbsp;「주 1회」는 합동 안전·보건점검 주기가 아니라 <b>상시 위험성평가의 요건</b>입니다. 상시평가는 월 1회 사업주·근로자대표·관리감독자 등이 참여하는 평가, 주 1회 안전·보건관리자 등의 결과 적정성 검토, 매 작업일 TBM을 모두 갖추어야 인정되며, 이를 실시하면 수시평가와 정기평가를 갈음할 수 있습니다. <b>(근거 고시의 법령 이관이 진행 중이므로 현행 조문 확인 필요)</b></div>
+
+  <h4>3-2. 위험작업 안전대책</h4>
+
+  <div class="work"><div class="wt">1. 가설공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>보양재 절단 시 칼날에 의한 베임 위험</li><li>보양재 등 운반 및 설치 시 미끄러져 넘어짐 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>보양재 절단 시 안전장갑 등 보호구 착용</li><li>운반 등 작업 시 시야 확보 및 바닥 정리정돈</li><li>공장 통로·비상구를 막지 않도록 자재 적치구역 사전 지정</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">2. 철거공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>작업순서 미준수, 지지구조물 미설치로 벽체 등 붕괴 위험</li><li>해체물·폐기물 반출 시 적재불량, 수직동선 미확보로 떨어짐 위험</li><li>기존 설비 배관·전선을 확인하지 않고 절단하여 누출·감전 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>시방서의 해체 및 철거 안전계획에 따라 작업 순서 준수</li><li>해체물·폐기물은 알맞은 크기로 반출하며 제3자의 안전에 유의</li><li>철거 전 도급인으로부터 배관·전기 계통도를 제공받아 차단·표지(LOTO) 확인</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">3. 금속공사 (용접 · 용단 등 화기작업)</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>잡철물 용접작업으로 인한 화재 위험</li><li>부재 절단 작업 시 부주의로 신체 손상 위험</li><li>공장 내 가연물·인화성 물질 주변 불티 비산으로 화재·폭발 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>용접작업 시 불티비산방지포(용접방화포) 설치 및 소화기 비치</li><li>절단공구 사용 시 날접촉예방장치 설치 및 회전속도 초과 금지</li><li><b>화기작업허가서</b>를 도급인에게 받고 <b>화재감시자</b> 배치, 작업 종료 후 30분 이상 잔불 확인</li><li>반경 11m 이내 가연물 제거 또는 방화포 덮기, 하부 개구부 밀폐</li></ul>
+    <div class="law">안전보건규칙 제232조(폭발 또는 화재 등의 예방), 제241조(화재위험작업 시의 준수사항), 제241조의2(화재감시자)</div>
+  </div></div>
+
+  <div class="work"><div class="wt">4. 목공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>목재가공용 둥근톱으로 부재 절단 작업 시 부주의로 신체 손상 등 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>목재가공용 둥근톱 사용 시 <b>반발예방장치 및 톱날접촉예방장치</b> 설치</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">5. 수장공사 (고소작업)</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>이동식사다리에서 고소작업 중 떨어짐 위험</li><li>이동식비계에서 안전난간 미설치로 떨어짐 위험</li><li>말비계 작업발판 끝부분에서 작업 중 떨어짐 위험</li></ul>
+    <div class="lab g">안전대책 — 이동식사다리 사용 시</div>
+    <ul class="d">
+      <li>작업높이 <b>1.2m 이상 ~ 2m 미만</b> : 2인 1조 작업, 최상부 발판 작업금지</li>
+      <li>작업높이 <b>2m 이상 ~ 3.5m 이하</b> : 2인 1조 작업, 최상부 및 그 하단 디딤대 작업금지</li>
+      <li>작업높이 <b>2m 이상</b> : 안전대 고정</li>
+      <li>작업높이 <b>3.5m 초과</b> : 사다리 사용금지, 이동식비계 이용 작업</li>
+    </ul>
+    <div class="lab g">안전대책 — 비계 · 말비계</div>
+    <ul class="d"><li>이동식비계에서 고소작업 시 안전난간 설치, 브레이크·쐐기로 바퀴 고정</li><li>말비계 작업발판 끝부분에서 작업하지 않도록 주의</li><li>A형 사다리 사용 시 아웃트리거 설치 및 2인 1조로 작업</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">6. 창호 및 유리공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>유리자재 반입 시 탈락·맞음·넘어짐 위험</li><li>파손방지조치 미실시로 베임·찔림 위험</li><li>유리고정상태 불량으로 전도 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>유리자재는 적재함·지지대 등에서 탈락할 위험이 없도록 안전하게 결속</li><li>파손방지 조치, 보양 및 정리정돈 실시</li><li>모든 유리는 끼운 후 창·문을 여닫는 충격에 흔들리지 않도록 고정</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">7. 도장공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>말비계 작업발판 끝부분에서 작업 중 떨어짐 위험</li><li>도료 등 인화성 물질 주변에서 화기작업 중 화재 위험</li><li>밀폐된 공간에서 유기용제 증기 흡입에 의한 중독·질식 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>말비계 작업발판 끝부분에서 작업하지 않도록 주의</li><li>인화성 물질은 환기가 되는 안전한 장소에 별도 보관하고 소화기 배치</li><li>국소배기 또는 강제환기 실시, 방독마스크 지급, MSDS 비치 및 경고표지 부착</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">8. 바닥공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>인력 운반 시 근골격계 질환, 넘어짐 위험</li><li>배합작업 시 화재·폭발, 근골격계질환, 회전날 접촉 등 위험</li><li>바탕처리 중 미끄러져 넘어짐 위험</li><li>부재 가공 작업 시 절삭도구에 의한 신체 손상</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>인력 운반 시 무릎을 굽힌 상태에서 허리를 펴고 짐을 몸 가까이 붙여 들어올림</li><li>배합용기는 정해진 용도의 것을 사용하고, 화재·폭발 우려가 있는 용기 사용금지</li><li>작업 중 물고임 부위의 물 제거 등 미끄러짐 예방</li><li>절삭도구 사용 시 절단면을 가볍게 누른 상태로 손을 가능한 멀리 잡고, 자재가 움직이지 않도록 평탄한 곳에 설치하여 1회에 한 장씩 차례차례 절단</li></ul>
+  </div></div>
+
+  <div class="work"><div class="wt">9. 타일공사</div><div class="wb">
+    <div class="lab">사고유형</div>
+    <ul class="d"><li>부재운반 시 소운반 장비의 선정 부적정으로 전도 위험</li><li>부재 절단 작업 시 부주의로 신체 손상 위험</li></ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d"><li>부재별 형상에 적합한 소운반 장비 선정, 인력운반 최소화</li><li>절단공구 사용 시 날접촉예방장치 설치 및 회전속도 초과 금지</li></ul>
+  </div></div>
+
+  <div class="work" style="border-color:#E87A00"><div class="wt" style="background:#FFF1E0;border-bottom-color:#E87A00">10. 중량물 인양 (이동식크레인 사용) — 고위험작업</div><div class="wb">
+    <div class="note" style="margin-top:0"><b>주요 위험요인</b><br>· 이동식크레인 정격하중 또는 작업반경 초과로 전도 위험<br>· 이동식크레인으로 중량물 인양 시 중량물 낙하 위험</div>
+    <div class="lab">사고유형</div>
+    <ul class="d">
+      <li>이동식크레인으로 중량물 인양 시 중량물 낙하 위험</li>
+      <li>이동식크레인 정격하중 또는 작업반경 초과로 전도 위험</li>
+      <li>바닥 불량으로 침하되면서 이동식크레인 전도 위험</li>
+      <li>중량물을 경사방향으로 인양하여 수평으로 충격하중이 가해지면서 장비 전도 위험</li>
+      <li>이동식크레인 주요 구조부 불량으로 떨어짐 등 위험</li>
+      <li>인접 특고압(22,900V)에 장비 등 접촉되어 감전 위험</li>
+    </ul>
+    <div class="lab g">안전대책</div>
+    <ul class="d">
+      <li>슬링(와이어로프, 섬유벨트 등), 훅 및 해지장치, 샤클 등의 상태 사전 점검</li>
+      <li>신호수를 배치하여 하부 출입금지 조치</li>
+      <li>아웃트리거를 모두 펼친 상태에서 정격하중 및 작업반경 준수</li>
+      <li>이동식크레인 위치 구간 바닥 지내력 확보</li>
+      <li>작업구간 작업반경 내 근로자 등 접근방지 조치</li>
+      <li>중량물 인양 시 수직으로 상승</li>
+      <li>주요 구조부(지브, 훅 블록 및 도르래, 아웃트리거, 차체 등) 점검 여부 확인</li>
+      <li>인접 특고압(22,900V) 절연용 방호구 설치</li>
+    </ul>
+    <div class="law"><b>공장에서 추가로 확인할 사항</b> · 크레인 선회반경 안에 들어오는 <b>배관랙·덕트·공장 지붕·전선로</b> 간섭 검토 · 공장 바닥(지하 피트·배관 매설 구간) 하중 허용치 확인 · 인양물 중량 산출근거(제작도·장비명판) 첨부 · <b>중량물 취급 작업계획서</b> 작성 — 안전보건규칙 제38조 및 [별표 4]</div>
+  </div></div>
+
+  <h4>3-3. 위험성평가 실시 방안</h4>
+  <ul class="d">
+    <li>산업안전보건법 제36조(위험성평가의 실시) 및 사업장 위험성평가에 관한 고시에 따라 수립 <b>(현행 고시·규칙 확인 필요)</b></li>
+    <li>작업 개시 전 <b>도급인(공장) 안전보건 담당부서에 제출하여 승인</b>을 받습니다.</li>
+    <li>위험성평가 대상 위험공종 : <b>수장자재 반입·운반 및 수장시공</b>, <b>중량물 인양(이동식크레인 사용)</b>, 화기작업</li>
+    <li>도급인은 도급인의 사업장에서 이루어지는 관계수급인 작업에 대해 위험성평가를 실시하고, 그 결과와 위험요인 정보를 수급업체에 제공합니다.</li>
+  </ul>
+</section>
+<section>
+  <div class="sec-h"><div class="no">4</div><h3>도급공사 현황관리 전산 등록 폼</h3></div>
+  <p style="font-size:14px;margin-bottom:10px">착공(작업) 전날까지 아래 항목을 공장 안전보건 담당부서의 도급공사 관리대장(전산)에 입력합니다. 화면에서 바로 입력한 뒤 인쇄하거나, 그대로 출력해 손으로 적어도 됩니다.</p>
+  <form onsubmit="return false">
+  <div class="fgrid">
+    <div class="fl">접수번호</div><div class="fv"><input type="text" placeholder="자동 부여"></div>
+    <div class="fl">등록일자 <span class="req">*</span></div><div class="fv"><input type="date"></div>
+
+    <div class="fl">공사명 <span class="req">*</span></div><div class="fv full"><input type="text" placeholder="예) ○○동 1층 사무실 인테리어 공사"></div>
+
+    <div class="fl">발주부서 <span class="req">*</span></div><div class="fv"><input type="text" placeholder="예) 생산기술팀"></div>
+    <div class="fl">작업 장소 <span class="req">*</span></div><div class="fv"><input type="text" placeholder="예) 본관동 1층 구내식당"></div>
+
+    <div class="fl">수급업체명 <span class="req">*</span></div><div class="fv"><input type="text"></div>
+    <div class="fl">현장 책임자 / 연락처</div><div class="fv"><input type="text" placeholder="성명 / 010-0000-0000"></div>
+
+    <div class="fl">공사금액(원)</div><div class="fv"><input type="text" inputmode="numeric" placeholder="예) 12,000,000"></div>
+    <div class="fl">투입 인원(명)</div><div class="fv"><input type="number" min="0" placeholder="예) 5"></div>
+
+    <div class="fl">실 착공일 <span class="req">*</span></div><div class="fv"><input type="date"></div>
+    <div class="fl">공사 종료일 <span class="req">*</span></div><div class="fv"><input type="date"></div>
+
+    <div class="fl">주요 작업내용 <span class="req">*</span></div><div class="fv full"><textarea placeholder="예) 구내식당 국솥 본체 바퀴 그라인딩 및 용접작업"></textarea></div>
+
+    <div class="fl">주요 작업설비(장비)</div><div class="fv full"><textarea placeholder="예) 핸드그라인더, 용접기, 이동식사다리, 이동식크레인(25톤)"></textarea></div>
+
+    <div class="fl">고위험작업 해당<br>(복수 선택) <span class="req">*</span></div>
+    <div class="fv full cklist">
+      <label><input type="checkbox">추락 — 2m 이상 고소작업, 비계·사다리·고소작업대 사용</label>
+      <label><input type="checkbox">화재·폭발 — 용접·용단·절단 등 화기작업, 인화성물질 취급</label>
+      <label><input type="checkbox">질식 — 맨홀·탱크·피트·저수조 등 밀폐공간 작업</label>
+      <label><input type="checkbox">중량물 인양 — 이동식크레인·지게차 등 양중작업</label>
+      <label><input type="checkbox">감전 — 활선 근접작업, 특고압 인접 장비작업</label>
+      <label><input type="checkbox">해당 없음</label>
+    </div>
+
+    <div class="fl">가동 상태 <span class="req">*</span></div>
+    <div class="fv"><select><option>선택</option><option>가동 중(생산 병행)</option><option>부분 정지</option><option>전면 정지(셧다운)</option></select></div>
+    <div class="fl">작업 시간대</div>
+    <div class="fv"><select><option>선택</option><option>주간</option><option>야간</option><option>휴일</option></select></div>
+
+    <div class="fl">안전감독자 지정 <span class="req">*</span></div><div class="fv"><input type="text" placeholder="도급인 측 담당자 성명·직위"></div>
+    <div class="fl">사전안전성 검토</div><div class="fv"><select><option>선택</option><option>대상 — 검토 완료</option><option>대상 — 검토 진행 중</option><option>비대상</option></select></div>
+
+    <div class="fl">제출 서류 확인</div>
+    <div class="fv full cklist">
+      <label><input type="checkbox">안전관리계획서</label>
+      <label><input type="checkbox">위험성평가서</label>
+      <label><input type="checkbox">작업계획서(차량계 하역운반기계·중량물 취급 등 사용 시)</label>
+      <label><input type="checkbox">작업허가서(화기·밀폐공간·고소·정전 작업 등)</label>
+      <label><input type="checkbox">근로자 명부 및 안전보건교육 이수 확인</label>
+      <label><input type="checkbox">장비 안전검사증·유자격 운전원 자격증 사본</label>
+      <label><input type="checkbox">산업재해보상보험 가입증명</label>
+    </div>
+
+    <div class="fl">특이사항</div><div class="fv full"><textarea placeholder="기존 설비 간섭, 통로 통제 구간, 인접 공정 영향 등"></textarea></div>
+  </div>
+  </form>
+  <div class="note"><b>※ 입력 시기</b> &nbsp;착공(작업) <b>전날까지</b> 입력하여 안전보건 담당부서가 고위험작업을 사전에 파악할 수 있도록 합니다. 저수조 청소, 외벽 간판 설치, 폐기물 처리 등 <b>위험작업이 따르는 물품·용역계약</b>도 같은 방식으로 통보·등록합니다.</div>
+  <div class="law"><b>사전안전성 검토 대상(예시 기준)</b> ① 공사금액 1억원 이상인 공사 ② 위험 건설기계·장비(고소작업대(차량 탑재형), 이동식크레인, 굴착기 등)를 사용하는 공사 ③ 비계 조립 및 해체작업이 필요한 공사 ④ 가연성물질·인화성 가스 등으로 화재·폭발 위험이 높은 공사 ⑤ 밀폐공간에서 작업하는 공사 ⑥ 기타 사전안전성 검토가 필요하다고 판단되는 공사 — <b>사업장 기준에 맞게 조정 필요</b></div>
+</section>
+
+<section>
+  <div class="sec-h"><div class="no">5</div><h3>현장 내 비치 서류</h3></div>
+  <div class="cklist">
+    <label><input type="checkbox">산업안전보건관리비 사용내역서 <span style="color:#777;font-size:13px">(건설공사에 해당하는 경우)</span></label>
+    <label><input type="checkbox">안전점검 및 교육 일지</label>
+    <label><input type="checkbox">안전보호구 지급대장</label>
+    <label><input type="checkbox">위험성평가 실시 결과 및 TBM 기록</label>
+    <label><input type="checkbox">작업허가서(화기·밀폐공간·고소·정전 등) 및 작업계획서</label>
+    <label><input type="checkbox">물질안전보건자료(MSDS) 및 경고표지</label>
+    <label><input type="checkbox">근로자 명부, 안전보건교육 이수 증빙</label>
+    <label><input type="checkbox">기타 산업안전보건법상 의무 비치 서류</label>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h"><div class="no">6</div><h3>안전교육 계획</h3></div>
+  <table>
+    <tr><th style="width:11%">구분</th><th style="width:24%">대상</th><th style="width:17%">최소 교육시간</th><th style="width:20%">시기</th><th>교육과목</th></tr>
+    <tr><td class="k" rowspan="2">정기교육</td><td>사무직 근로자 / 판매업무에 직접 종사하는 근로자</td><td class="c">매반기 6시간 이상</td><td class="c" rowspan="2">매반기 기준 실시</td>
+      <td rowspan="2"><ul class="d" style="margin:0"><li>산업안전 및 사고 예방</li><li>산업보건 및 직업병 예방</li><li>위험성평가</li><li>건강증진 및 질병 예방</li><li>유해·위험 작업환경 관리</li><li>산업안전보건법령 및 산업재해보상보험 제도</li><li>직무스트레스 예방 및 관리</li></ul></td></tr>
+    <tr><td>그 밖의 근로자(현장작업 근로자)</td><td class="c">매반기 12시간 이상</td></tr>
+    <tr><td class="k">관리감독자<br>교육</td><td>관리감독자 지위에 있는 사람</td><td class="c">연간 16시간 이상</td><td class="c">연간 기준 실시</td><td>위 정기교육 과목 + 관리감독자 직무 관련 사항</td></tr>
+    <tr><td class="k" rowspan="3">채용 시<br>교육</td><td>일용근로자 및 근로계약기간 1주일 이하 기간제근로자</td><td class="c">1시간 이상</td><td class="c" rowspan="3">신규 투입되는 날<br>작업시작 전</td>
+      <td rowspan="3"><ul class="d" style="margin:0"><li>산업안전 및 사고 예방 / 산업보건 및 직업병 예방</li><li>위험성평가</li><li>산업안전보건법령 및 산업재해보상보험 제도</li><li>직무스트레스 예방 및 관리</li><li>직장 내 괴롭힘, 고객의 폭언 등으로 인한 건강장해 예방 및 관리</li><li>기계·기구의 위험성과 작업의 순서 및 동선</li><li>작업 개시 전 점검 / 정리정돈 및 청소</li><li>사고 발생 시 긴급조치 / 물질안전보건자료에 관한 사항</li></ul></td></tr>
+    <tr><td>근로계약기간 1주일 초과 1개월 이하 기간제근로자</td><td class="c">4시간 이상</td></tr>
+    <tr><td>그 밖의 근로자</td><td class="c">8시간 이상</td></tr>
+    <tr><td class="k" rowspan="2">작업내용<br>변경 시 교육</td><td>일용근로자 및 근로계약기간 1주일 이하 기간제근로자</td><td class="c">1시간 이상</td><td class="c" rowspan="2">변경된 작업에<br>투입되기 전</td><td rowspan="2">채용 시 교육과 같은 내용</td></tr>
+    <tr><td>그 밖의 근로자</td><td class="c">2시간 이상</td></tr>
+    <tr><td class="k" rowspan="3">특별교육</td><td>일용근로자 및 근로계약기간 1주일 이하 기간제근로자<br><span style="font-size:12.5px;color:#666">(타워크레인 신호업무 종사자 제외)</span></td><td class="c">2시간 이상</td><td class="c" rowspan="3">작업시작 전 실시</td>
+      <td rowspan="3">· (공통) 채용 시 교육 및 작업내용 변경 시 교육과 같은 내용<br>· (개별) 해당 작업에 관한 안전보건 사항<br><span style="font-size:12.5px;color:#666">공장 도급공사 해당 작업 예 : 밀폐공간 작업, 아세틸렌 용접장치 또는 가스집합 용접장치 사용 작업, 전압 75V 이상 정전·활선 작업, 거푸집·비계 조립 해체, 크레인 사용 작업 등</span></td></tr>
+    <tr><td>일용근로자 및 1주일 이하 기간제근로자 중<br>타워크레인 신호업무 종사자</td><td class="c">8시간 이상</td></tr>
+    <tr><td>그 밖의 근로자</td><td class="c">16시간 이상<br><span style="font-size:12.5px">(최초 작업 전 4시간 이상, 나머지 12시간은 3개월 이내 분할 가능)<br>단기간·간헐적 작업은 2시간 이상</span></td></tr>
+  </table>
+  <div class="law"><b>근거</b> 산업안전보건법 제29조, 시행규칙 제26조 및 [별표 4]·[별표 5]. <b>교육 실시자</b>는 안전보건관리책임자, 관리감독자, 안전관리자, 보건관리자, 안전보건관리담당자, 산업보건의, 법정 강사요원 교육과정 이수자, 산업안전지도사·산업보건지도사 등 시행규칙에서 정한 자격자. <b>도급인은 관계수급인 근로자의 안전보건교육 장소·자료 제공 등 지원 의무</b>가 있습니다(법 제64조제1항제3호·제4호).</div>
+  <div class="note"><b>※</b> 도급 작업이 <b>건설공사</b>에 해당하면 건설 일용근로자는 <b>건설업 기초안전보건교육 4시간</b> 이수 여부를 현장 배치 전에 확인합니다. <b>(공사 성격에 따라 해당 여부 확인 필요)</b></div>
+</section>
+<section>
+  <div class="sec-h"><div class="no">7</div><h3>사고 및 비상시 조치계획</h3></div>
+  <ul class="d">
+    <li>비상연락망 상시 운영 및 운영체계 유지</li>
+    <li>인근 병원 및 119, 관할 지방고용노동관서와의 상시 가동체계 유지</li>
+    <li>도급인(공장) 안전보건 담당부서에 신속히 사고 발생을 보고하는 절차 운영</li>
+    <li>산업재해조사표를 작성하여 관할 지방고용노동관서에 제출</li>
+    <li>중대산업재해가 발생하거나 발생할 급박한 위험이 있을 경우를 대비한 다음 조치 매뉴얼을 마련(별도 수립 가능)하고, 매뉴얼에 따라 조치하는지를 <b>반기 1회 이상 점검</b>
+      <ul class="d"><li>가. 작업 중지, 근로자 대피, 위험요인 제거 등 대응조치</li><li>나. 중대산업재해를 입은 사람에 대한 구호조치</li><li>다. 추가 피해방지를 위한 조치</li></ul></li>
+    <li>도급인은 작업장 내 경보체계 운영과 대피방법 등에 관한 훈련을 실시하고, 수급업체 근로자도 참여시킵니다.</li>
+  </ul>
+  <div class="law"><b>근거</b> 중대재해처벌법 제4조제1항 및 시행령 제4조제8호(중대산업재해 대응 매뉴얼 마련 및 반기 1회 이상 점검), 산업안전보건법 제64조제1항제5호(경보체계 운영과 대피방법 훈련), 제57조(산업재해 발생 보고)</div>
+
+  <h4>비상연락망</h4>
+  <table>
+    <tr><th style="width:26%">구분</th><th style="width:30%">기관 · 부서</th><th>연락처</th></tr>
+    <tr><td class="k">수급업체 본사</td><td></td><td></td></tr>
+    <tr><td class="k">현장사무실 / 현장책임자</td><td></td><td></td></tr>
+    <tr><td class="k">도급인(공장) 안전보건 담당부서</td><td></td><td></td></tr>
+    <tr><td class="k">도급인(공장) 안전보건총괄책임자</td><td></td><td></td></tr>
+    <tr><td class="k">소방서 · 응급의료</td><td>119</td><td>119</td></tr>
+    <tr><td class="k">인근 병원</td><td></td><td></td></tr>
+    <tr><td class="k">관할 지방고용노동관서</td><td>○○고용노동지청</td><td></td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="sec-h"><div class="no">8</div><h3>기타 안전관리</h3></div>
+  <ul class="d">
+    <li>도급인(공장)의 안전보건 수칙 및 협조 사항 준수 철저</li>
+    <li>관리감독자 또는 현장책임자가 현장에 상주하여 작업지휘</li>
+    <li>해당 작업 전 위험성평가 실시 및 대책 수립</li>
+    <li>작업계획서(운행경로, 작업방법 등) 작성 및 <b>도급인 안전감독자의 사전 승인</b></li>
+    <li>고위험작업은 주말(휴일)작업을 지양하고, 부득이하게 주말(휴일)에 작업을 실시할 경우 <b>주말(휴일) 안전작업계획서</b>를 제출하고 안전감독자의 사전 승인 후 현장책임자 등이 상주하여 작업하도록 관계자에게 주지·관리</li>
+    <li>공장 출입 절차(출입증, 차량 통제, 보호구 착용 구역)와 금연·화기 통제 구역 준수</li>
+    <li>작업 종료 시 공구·자재 정리, 가설전선 차단, 화기작업 구역 잔불 확인 후 철수</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-h"><div class="no">첨</div><h3>첨부 1. 위험성 추정기준 (3×3 평가척도)</h3></div>
+  <table style="max-width:560px">
+    <tr><th rowspan="2" style="width:28%">구분</th><th colspan="3">중대성(강도)</th></tr>
+    <tr><th>대(3)</th><th>중(2)</th><th>소(1)</th></tr>
+    <tr><td class="k">가능성(빈도) 상(3)</td><td class="c lvl lv-h">높음(9)</td><td class="c lvl lv-h">높음(6)</td><td class="c lvl lv-m">보통(3)</td></tr>
+    <tr><td class="k">가능성(빈도) 중(2)</td><td class="c lvl lv-h">높음(6)</td><td class="c lvl lv-m">보통(4)</td><td class="c lvl lv-l">낮음(2)</td></tr>
+    <tr><td class="k">가능성(빈도) 하(1)</td><td class="c lvl lv-m">보통(3)</td><td class="c lvl lv-l">낮음(2)</td><td class="c lvl lv-l">낮음(1)</td></tr>
+  </table>
+
+  <h4>가능성(빈도) 기준</h4>
+  <table>
+    <tr><th style="width:9%">구분</th><th style="width:9%">점수</th><th>기준</th></tr>
+    <tr><td class="k">상</td><td class="c">3</td><td>발생 가능성이 높음(자주 발생) / 안전장치가 설치되지 않고, 안전수칙·작업표준 등이 없으며, 표시·표지가 부착되지 않음</td></tr>
+    <tr><td class="k">중</td><td class="c">2</td><td>발생 가능성이 있음(가끔 발생) / 안전장치·안전수칙 등은 마련되어 있으나, 근로자들이 작업 불편 등으로 해제하거나 안전수칙을 무시할 가능성이 있음</td></tr>
+    <tr><td class="k">하</td><td class="c">1</td><td>발생 가능성이 낮음(거의 없음, 무시할 수 있을 정도) / 방호덮개·안전장치 등이 설치되어 있으며, 근로자의 불안전한 행동에 대비한 안전조치가 전반적으로 잘 되어 있음</td></tr>
+  </table>
+
+  <h4>중대성(강도) 기준</h4>
+  <table>
+    <tr><th style="width:9%">구분</th><th style="width:9%">점수</th><th>기준</th></tr>
+    <tr><td class="k">대</td><td class="c">3</td><td>사망, 실명, 장애 등을 초래할 수 있는 사고 / 화학물질·분진 등의 노출기준(권고기준) 50% 초과 / 발암성·변이원성·생식독성 물질 취급 / 직업병 유소견자 발생</td></tr>
+    <tr><td class="k">중</td><td class="c">2</td><td>업무복귀가 가능하고 완치할 수 있는 상해를 초래할 수 있는 사고 / 의료기관의 치료를 요하는 사고 / 노출기준(권고기준) 10% 초과 ~ 50% 이하</td></tr>
+    <tr><td class="k">소</td><td class="c">1</td><td>아차사고를 초래할 수 있는 경우 / 노출기준(권고기준) 10% 이하</td></tr>
+  </table>
+
+  <h4>위험성 관리기준</h4>
+  <table style="max-width:460px">
+    <tr><th style="width:30%">위험성 수준</th><th style="width:25%">판정</th><th>관리수준</th></tr>
+    <tr><td class="c lv-l">1 ~ 2</td><td class="c lvl">낮음</td><td class="c">현재상태 유지</td></tr>
+    <tr><td class="c lv-m">3 ~ 4</td><td class="c lvl">보통</td><td class="c">개선</td></tr>
+    <tr><td class="c lv-h">6 ~ 9</td><td class="c lvl">높음</td><td class="c">즉시개선</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="sec-h"><div class="no">첨</div><h3>첨부 2. 위험성평가 예시 — 실내 인테리어(수장) 작업</h3></div>
+  <p style="font-size:13.5px;color:#444;margin-bottom:6px">공정명 : 실내 인테리어 작업 &nbsp;|&nbsp; 평가일시 : 20○○-○○-○○ &nbsp;|&nbsp; 결재 : 담당 / 부장 / 대표</p>
+  <div class="rt-wrap"><table class="rt">
+    <tr>
+      <th rowspan="2" style="width:70px">세부작업명</th><th rowspan="2" style="width:52px">위험분류</th><th rowspan="2" style="width:190px">위험발생 상황 및 결과</th>
+      <th rowspan="2" style="width:120px">관련근거(법적기준)</th><th rowspan="2" style="width:105px">현재의 안전보건조치</th>
+      <th colspan="3">현재위험성</th><th rowspan="2" style="width:200px">위험성 감소대책</th><th rowspan="2" style="width:58px">개선후<br>위험성</th>
+    </tr>
+    <tr><th style="width:42px">가능성</th><th style="width:42px">중대성</th><th style="width:56px">위험성</th></tr>
+
+    <tr><td>수장자재 반입 및 운반</td><td class="c">기계적</td><td>화물자동차에서 자재 하역작업 시 적재함에서 근로자 떨어짐 위험</td><td>안전보건규칙 제86조<br>[탑승의 제한]</td><td>적재함에 추락방지용 울 설치</td><td class="c">1</td><td class="c">2</td><td class="c lvl lv-l">2 낮음</td><td>－</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장자재 반입 및 운반</td><td class="c">기계적</td><td>화물자동차 브레이크 불량으로 경사지에서 밀리면서 근로자 부딪힘 위험</td><td>안전보건규칙 제172조<br>[접촉의 방지]</td><td>화물자동차 유도원 미배치</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>화물자동차 브레이크 고정상태 확인 및 밀림방지 쐐기 설치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장자재 반입 및 운반</td><td class="c">기계적</td><td>자재를 경사진 바닥에 과적재하여 편심하중에 의한 무너짐 위험</td><td>안전보건규칙 제393조<br>[화물의 적재]</td><td>자재 적재장소 장애물 존재</td><td class="c">2</td><td class="c">3</td><td class="c lvl lv-h">6 높음</td><td>1. 편평한 바닥에 자재 적재<br>2. 불안정한 높이로 적재 금지</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장자재 반입 및 운반</td><td class="c">기계적</td><td>지게차로 자재 하역·운반작업 시 지게차에 부딪힘 위험</td><td>안전보건규칙 제179조<br>[전조등 등의 설치]</td><td>후진경보기 미설치</td><td class="c">3</td><td class="c">3</td><td class="c lvl lv-h">9 높음</td><td>1. 지게차에 후진경보기·경광등·후방감지기 설치<br>2. 작업지휘자 또는 유도자 배치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장자재 반입 및 운반</td><td class="c">기계적</td><td>자재를 계단에서 운반 중 떨어짐 위험</td><td>안전보건규칙 제43조<br>[개구부 등의 방호조치]</td><td>계단단부 안전난간 설치</td><td class="c">2</td><td class="c">1</td><td class="c lvl lv-l">2 낮음</td><td>－</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>말비계를 경사진 바닥에 놓고 수장 작업 중 떨어짐 위험</td><td>안전보건규칙 제67조<br>[말비계]</td><td>말비계 주변 장애물 정리</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>1. 말비계를 편평한 위치에서 사용 및 주변 장애물 제거<br>2. 말비계 양측 끝부분에서 작업금지</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>이동식비계에 안전난간 및 승강용 사다리 미설치 상태에서 수장 작업 중 떨어짐 위험</td><td>안전보건규칙 제68조<br>[이동식 비계]</td><td>이동식비계 아웃트리거 미설치</td><td class="c">3</td><td class="c">3</td><td class="c lvl lv-h">9 높음</td><td>1. 이동식비계에 안전난간 및 승강용 사다리 견고하게 설치<br>2. 브레이크·쐐기 등으로 바퀴를 고정</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>이동식사다리에서 수장작업 중 실족하거나 사다리가 넘어지면서 떨어짐 위험</td><td>안전보건규칙 제24조<br>[사다리식 통로 등의 구조]</td><td>A형 사다리 하단 미끄럼방지 조치 미실시</td><td class="c">3</td><td class="c">3</td><td class="c lvl lv-h">9 높음</td><td>1. 이동식사다리 사용 지양, 부득이하게 A형 사다리 사용 시 아웃트리거 설치 및 2인 1조로 작업<br>2. 일자형 사다리 여장(60cm) 확보, 미끄럼 방지 조치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>창문·발코니 등 측면 개구부 주변에서 말비계를 사용하여 수장 작업 중 개구부로 떨어짐 위험</td><td>안전보건규칙 제43조<br>[개구부 등의 방호조치]</td><td>측면 개구부 방호조치</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>1. 측면 개구부에 말비계 높이에 따라 안전난간 설치<br>2. 안전대부착설비 설치하여 안전대 착용 후 작업</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>타정총·타카건 사용 시 못이 튀기거나 못에 찔릴 위험</td><td>안전보건규칙 제32조<br>[보호구의 지급 등]</td><td>보안경 미지급</td><td class="c">3</td><td class="c">2</td><td class="c lvl lv-h">6 높음</td><td>1. 타정면과 직각으로 밀착된 것을 확인 후 타정<br>2. 안전장갑 및 보안경 착용</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>자재 절단·용접·용단 작업 시 불꽃이 주변 가연성 물질에 튀어 화재 위험</td><td>안전보건규칙 제241조<br>[화재위험작업 시의 준수사항]</td><td>화재감시자 미지정</td><td class="c">2</td><td class="c">3</td><td class="c lvl lv-h">6 높음</td><td>1. 용접불티 비산방지덮개·용접방화포 등 비산방지 조치<br>2. 소화기 비치 및 주변 가연성물질 제거</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">기계적</td><td>둥근톱·핸드그라인더로 자재 절단 시 회전날에 접촉되어 베임·절단 위험</td><td>안전보건규칙 제106조<br>[둥근톱기계의 톱날접촉예방장치]</td><td>핸드그라인더 방호덮개 미설치</td><td class="c">2</td><td class="c">3</td><td class="c lvl lv-h">6 높음</td><td>1. 목재가공용 둥근톱기계 톱날접촉예방장치 설치<br>2. 핸드그라인더에 방호덮개 설치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">전기적</td><td>수장작업으로 전기드릴 사용 시 누전으로 감전 위험</td><td>안전보건규칙 제304조<br>[누전차단기에 의한 감전방지]</td><td>인출전기 접지형 콘센트 사용</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>1. 인출전기 누전차단기 경유 및 접지 실시<br>2. 가설전선 절연피복 손상 여부 확인</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">작업환경</td><td>이동 중 작업장 주변 정리정돈 미실시로 자재 등에 걸려 넘어짐 위험</td><td>안전보건규칙 제3조<br>[작업장의 청결]</td><td>작업장 주변 정리정돈 상태 유지</td><td class="c">1</td><td class="c">2</td><td class="c lvl lv-l">2 낮음</td><td>－</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>수장시공<br>(내부 칸막이 등)</td><td class="c">작업환경</td><td>개인보호구 미착용하고 작업 중 떨어짐·맞음·부딪힘 위험</td><td>안전보건규칙 제32조<br>[보호구의 지급 등]</td><td>개인보호구 지급</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>보호구(안전모, 안전대, 안전화 등) 지급 및 착용</td><td class="c lvl lv-l">2</td></tr>
+  </table></div>
+  <div class="note"><b>※</b> 개선 예정일 · 완료일 · 담당자 칸은 현장에서 직접 적습니다. 위험성이 「보통」 이상인 항목은 반드시 감소대책과 완료일을 기재합니다.</div>
+</section>
+<section>
+  <div class="sec-h"><div class="no">첨</div><h3>첨부 3. 위험성평가 예시 — 중량물 인양(이동식크레인 사용)</h3></div>
+  <p style="font-size:13.5px;color:#444;margin-bottom:6px">공정명 : ○○ 중량물 인양(이동식크레인 사용) &nbsp;|&nbsp; 평가일시 : 20○○-○○-○○ &nbsp;|&nbsp; 결재 : 담당 / 부장 / 대표</p>
+  <div class="rt-wrap"><table class="rt">
+    <tr>
+      <th rowspan="2" style="width:70px">세부작업명</th><th rowspan="2" style="width:52px">위험분류</th><th rowspan="2" style="width:190px">위험발생 상황 및 결과</th>
+      <th rowspan="2" style="width:120px">관련근거(법적기준)</th><th rowspan="2" style="width:105px">현재의 안전보건조치</th>
+      <th colspan="3">현재위험성</th><th rowspan="2" style="width:200px">위험성 감소대책</th><th rowspan="2" style="width:58px">개선후<br>위험성</th>
+    </tr>
+    <tr><th style="width:42px">가능성</th><th style="width:42px">중대성</th><th style="width:56px">위험성</th></tr>
+
+    <tr><td>자재 반입, 운반</td><td class="c">기계적</td><td>화물자동차에서 자재 하역작업 시 적재함에서 근로자 떨어짐 위험</td><td>안전보건규칙 제86조<br>[탑승의 제한]</td><td>적재함에 추락방지용 울 설치</td><td class="c">1</td><td class="c">2</td><td class="c lvl lv-l">2 낮음</td><td>－</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>자재 반입, 운반</td><td class="c">기계적</td><td>화물자동차 브레이크 불량으로 경사지에서 밀리면서 근로자 부딪힘 위험</td><td>안전보건규칙 제172조<br>[접촉의 방지]</td><td>화물자동차 유도원 미배치</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>화물자동차 브레이크 고정상태 확인 및 밀림방지 쐐기 설치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>자재 반입, 운반</td><td class="c">기계적</td><td>자재를 경사진 바닥에 과적재하여 편심하중에 의한 무너짐 위험</td><td>안전보건규칙 제393조<br>[화물의 적재]</td><td>자재 적재장소 장애물 존재</td><td class="c">2</td><td class="c">3</td><td class="c lvl lv-h">6 높음</td><td>1. 편평한 바닥에 자재 적재<br>2. 불안정한 높이로 적재 금지</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">기계적</td><td>이동식크레인으로 중량물 인양 시 중량물 낙하 위험</td><td>안전보건규칙 제146조<br>[크레인 작업 시의 조치]</td><td>훅 해지장치 파손</td><td class="c">3</td><td class="c">2</td><td class="c lvl lv-h">6 높음</td><td>1. 슬링(와이어로프, 섬유벨트 등), 훅 및 해지장치, 샤클 등의 상태 사전 점검<br>2. 신호수를 배치하여 하부 출입금지 조치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">기계적</td><td>이동식크레인 정격하중 또는 작업반경 초과로 전도 위험</td><td>안전보건규칙 제148조<br>[경사각의 제한]</td><td>이동식크레인 작업반경 초과</td><td class="c">2</td><td class="c">3</td><td class="c lvl lv-h">6 높음</td><td>이동식크레인 아웃트리거를 모두 펼친 상태에서 정격하중 및 작업반경 준수</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">기계적</td><td>바닥 불량으로 침하되면서 이동식크레인 전도 위험</td><td>안전보건규칙 제141조<br>[조립 등의 작업 시 조치사항]</td><td>이동식크레인이 위치하는 장소의 지반 다짐 부족</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>1. 이동식크레인 위치 구간 바닥 지내력 확보<br>2. 작업구간 작업반경 내 근로자 등 접근방지 조치</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">기계적</td><td>중량물을 경사방향으로 인양하여 수평으로 충격하중이 가해지면서 장비 전도 위험</td><td>안전보건규칙 제141조<br>[조립 등의 작업 시 조치사항]</td><td>중량물 인양 시 수직으로 상승</td><td class="c">2</td><td class="c">1</td><td class="c lvl lv-l">2 낮음</td><td>－</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">기계적</td><td>이동식크레인 주요 구조부 불량으로 떨어짐 등 위험</td><td>안전보건규칙 제147조<br>[설계기준 준수]</td><td>노후화된 장비 사용</td><td class="c">3</td><td class="c">2</td><td class="c lvl lv-h">6 높음</td><td>이동식크레인 주요 구조부(지브, 훅 블록 및 도르래, 아웃트리거, 차체 등) 점검 여부 확인</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">기계적</td><td>인접 특고압(22,900V)에 장비 등 접촉되어 감전 위험</td><td>안전보건규칙 제321조<br>[충전전로에서의 전기작업]</td><td>인접 특고압(22,900V) 절연용 방호구 설치되어 있음</td><td class="c">1</td><td class="c">2</td><td class="c lvl lv-l">2 낮음</td><td>－</td><td class="c lvl lv-l">2</td></tr>
+    <tr><td>중량물 인양</td><td class="c">작업환경</td><td>개인보호구 미착용하고 작업 중 떨어짐·맞음·부딪힘 위험</td><td>안전보건규칙 제32조<br>[보호구의 지급 등]</td><td>개인보호구 미지급</td><td class="c">2</td><td class="c">2</td><td class="c lvl lv-m">4 보통</td><td>보호구(안전모, 안전대, 안전화 등) 지급 및 착용</td><td class="c lvl lv-l">2</td></tr>
+  </table></div>
+  <div class="note"><b>※ 원자료와 달라진 점</b> &nbsp;원자료에서 「이동식크레인 주요 구조부 불량」 항목의 위험성이 6점인데 판정이 「보통」으로 적혀 있었습니다. 관리기준(6~9 = 높음)에 맞춰 <b>높음</b>으로 바로잡았습니다.</div>
+</section>
+
+<footer>
+  <b>261228_제조_공장도급공사_안전관리계획서</b><br>
+  원자료 : 2024년 배포 「안전관리계획 및 위험성평가」 양식 2종(실내 인테리어 작업 / 이동식크레인 사용 작업)을 제조업 사업장 도급공사용으로 재구성<br>
+  근거 법령 : 산업안전보건법 제29조·제36조·제62조~제66조, 같은 법 시행령 제52조, 시행규칙 제26조·제79조·제80조·제82조 및 [별표 4]·[별표 5], 산업안전보건기준에 관한 규칙, 중대재해처벌법 제4조 및 시행령 제4조<br>
+  <b>※ 조문 번호와 교육시간은 2026.12월 기준으로 정리했습니다. 제출 전 법제처 국가법령정보센터의 현행 조문과 대조해 주세요. (법률 검토 필요)</b>
+</footer>
+
+</div>
+</body>
+</html>

@@ -277,7 +277,7 @@ let rows=[],cat="전체",page=1;
 const mq=matchMedia("(max-width:600px)");let PER=mq.matches?10:20;
 mq.addEventListener("change",()=>{PER=mq.matches?10:20;page=1;render()});
 const n=c=>c==="전체"?rows.length:rows.filter(r=>r.category===c).length;
-const href=r=>esc(r.file||r.link);const ppt=r=>r.ppt?` <a class="open" href="${esc(r.ppt)}" download>PPT 다운로드</a>`:"";
+const href=r=>esc(r.file||r.link);const ppt=r=>(r.ppt?` <a class="open" href="${esc(r.ppt)}" download>PPT 다운로드</a>`:"")+((r.extra||[]).map(x=>` <a class="open" href="${esc(x.file)}" download>${esc(x.label)}</a>`).join(""));
 function setCat(c,scroll){cat=c;page=1;render();if(scroll)$("#all").scrollIntoView({behavior:"smooth"})}
 function render(){if(rows.length)LINKS[0].s="모든 자료 한 화면 "+rows.length+"건";
   $("#menu").innerHTML=["전체",...CATS.map(x=>x.c)].map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${c==="전체"?"홈":esc(c)}</button>`).join("");
