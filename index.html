@@ -269,7 +269,7 @@ const CATS=[
  {c:"안전보건관리체계 교육",s:"체계·산안위·도급",i:"sys"},
  {c:"특별교육",s:"39개 작업",i:"spec"},
  {c:"점검표 · 서식",s:"점검표·계획서",i:"form"},
- {c:"중대재해처벌법 판례집",s:"판결·양형·재발방지",i:"acc",cls:"hot"}
+ {c:"재해사례 판례집",s:"판결·양형·재발방지",i:"acc",cls:"hot"}
 ];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -284,7 +284,7 @@ function render(){if(rows.length)LINKS[0].s="모든 자료 한 화면 "+rows.len
   $("#cards").innerHTML=CATS.map(x=>`<button class="card ${x.cls||""}" data-c="${esc(x.c)}"${n(x.c)?"":" disabled"}><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.c.replace(" · ","·"))}</b><small>${esc(x.s)}</small><span class="n">${n(x.c)?n(x.c)+"건":"준비 중"}</span></button>`).join("")
     +LINKS.map(x=>`<a class="card lk ${x.cls||""}" href="${esc(x.u)}"${x.u.startsWith("http")?' target="_blank" rel="noopener"':""}><svg viewBox="0 0 24 24">${ICON[x.i]}</svg><b>${esc(x.t)}</b><small>${esc(x.s)}</small><span class="n">${esc(x.n)}</span></a>`).join("");
   const latest=[...rows].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.no||"").localeCompare(a.no||"")).slice(0,6);
-  $("#news").innerHTML=latest.map(r=>`<a class="post" href="${href(r)}" target="_blank" rel="noopener"><div class="thumb"><span>${esc(r.type||"PDF")}</span><em class="badge ${r.category==="중대재해처벌법 판례집"?"r":""}">${esc(r.category.replace(" · ","·"))}</em></div><div class="tx"><b>${esc(r.title)}</b><small>${r.no?esc(r.no)+" · ":""}${esc(r.date)} · ${esc(r.industry)}</small></div></a>`).join("");
+  $("#news").innerHTML=latest.map(r=>`<a class="post" href="${href(r)}" target="_blank" rel="noopener"><div class="thumb"><span>${esc(r.type||"PDF")}</span><em class="badge ${r.category==="재해사례 판례집"?"r":""}">${esc(r.category.replace(" · ","·"))}</em></div><div class="tx"><b>${esc(r.title)}</b><small>${r.no?esc(r.no)+" · ":""}${esc(r.date)} · ${esc(r.industry)}</small></div></a>`).join("");
   $("#rank").innerHTML=CATS.map(x=>({...x,k:n(x.c)})).filter(x=>x.k).sort((a,b)=>b.k-a.k).slice(0,5).map((x,i)=>`<li><i>${i+1}</i><span>${esc(x.c)}</span><em>${x.k}건</em></li>`).join("");
   const tools=rows.filter(r=>r.type==="웹도구").length;$("#cnt").textContent=rows.length-tools;$("#tcnt").textContent=tools;
   $("#alltitle").textContent=cat==="전체"?"전체 자료":cat;
