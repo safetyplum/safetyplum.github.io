@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="img/favicon.png?v=2">
 <meta name="description" content="산업안전보건법 · 중대재해처벌법 실무 양식, 점검표, 교육자료, 웹도구를 무료로 공유하는 안전자료실">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eaf4fb;--panel:#ffffff;--ink:#111111;--sub:#4a5560;--line:#c9dcea;--sky:#cfe6f6;--sky2:#dcefff;
 --yel:#ffd400;--org:#c45a00;--grn:#1f8a4c;--focus:#0b5cad}
@@ -127,6 +127,15 @@ select,.tools input{font:inherit;color:var(--ink);background:var(--panel);border
 .notice{border:1px solid var(--org);color:var(--org);border-radius:10px;padding:12px 16px;font-size:14px;margin:22px 0;background:var(--panel)}
 footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;line-height:1.8;padding:20px 0}
 .m .no{font-weight:700;color:#2E6DA4;letter-spacing:.02em}
+/* 2027 산업안전 총정리 최상단 카드 */
+.feature{background:var(--panel);border:2px solid var(--yel);border-radius:14px;padding:16px 18px;margin:14px 0 4px;box-shadow:0 4px 14px rgba(11,61,107,.10)}
+.feature .tag{display:inline-block;background:var(--org);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.feature h2{margin:0 0 6px;font-size:clamp(18px,2.4vw,23px);font-weight:900;line-height:1.35;color:var(--ink);background:none;padding:0;border:0;border-radius:0}
+.feature p{margin:0 0 12px;font-size:14.5px;line-height:1.65;color:var(--sub)}
+.feature .flinks{display:flex;flex-wrap:wrap;gap:8px}
+.feature .flinks a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #111;background:var(--yel);color:#111;font-weight:700;text-decoration:none;font-size:14.5px}
+.feature .flinks a.ghost{background:#fff;border-color:var(--line);color:#0b3d6b}
+.feature .flinks a.main{background:#0b3d6b;border-color:#0b3d6b;color:#fff}
 </style>
 <link rel="canonical" href="https://safetyplum.github.io/">
 <meta property="og:type" content="website">
@@ -184,6 +193,16 @@ footer{background:var(--sky);border-top:1px solid var(--line);font-size:14px;lin
 <nav class="menu" aria-label="분류 메뉴"><div class="wrap" id="menu"></div></nav>
 
 <main class="wrap">
+<section class="feature" aria-label="2027 산업안전 총정리">
+  <span class="tag">오늘(2027.1.1.) 시행 · 원문 검증판</span>
+  <h2>2027 산업안전 총정리 (2027.1.1. 시행)</h2>
+  <p>위험성평가 과태료 시행·한파 작업 보호조치 즉시 적용, 2027년 법령·고시 로드맵과 대법원 2026도7102 판결 시사점, 현장 체크리스트 9항목까지 원문으로 대조해 정리했습니다.</p>
+  <div class="flinks">
+    <a class="main" href="files/270101_common_2027_safety_overview.html">상세 페이지 보기</a>
+    <a class="ghost" href="https://safetyplum.blogspot.com/2027/01/2027-11-2027.html" target="_blank" rel="noopener">구글 블로그</a>
+    <a class="ghost" href="https://koshanet.tistory.com/60" target="_blank" rel="noopener">티스토리</a>
+  </div>
+</section>
   <div class="top">
     <div class="cards" id="cards"></div>
     <aside class="box">
